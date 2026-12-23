@@ -24,12 +24,23 @@ LATER = [  # form, variants, kind, gloss, page, note
  ("stebese", "", "noun", "their mother", 49, "REM 1044"), ("widebese", "", "noun", "their brother or brothers", 48, "REM 1044"), ("apotebese", "", "noun", "their envoy", 32, "REM 1003"),
  ("arese", "", "function", "your (one god)", 56, ""), ("debse", "", "function", "your (several gods)", 56, ""),
 ]
+# Accepted in Rilly 2003 (page given); first proposed by the scholar named, mostly in the Meroitic Newsletter (MN).
+HARVEST = [  # form, variants, kind, gloss, Rilly page, proposer
+ ("tbo", "", "number", "two", 226, "Millet 1969"), ("hrw", "", "noun", "the north, northwards", 93, "Griffith 1912"), ("tenekelxe", "", "noun", "to the west", 232, "Griffith 1912"),
+ ("sedew", "", "adjective", "abundant", 203, "Hintze 1960"), ("semle", "", "noun", "wife", 205, "Millet, MN 30"), ("qoresemle", "", "title", "royal consort", 192, "Griffith 1911"), ("ssorlh", "", "title", "great scribe", 221, "Griffith 1922"),
+ ("kbx", "", "verb", "seize, plunder", 98, "Millet, MN 13"), ("nle", "", "function", "before, in the presence of", 156, "Griffith 1912"), ("dik", "", "function", "all the way", 71, "Trigger 1964"), ("mtr", "", "noun", "boundary (?)", 149, "Zyhlarz 1956; Millet, MN 13"),
+ ("tebwe", "", "place", "the Abaton", 230, "Griffith 1912"), ("adereke", "", "place", "from or to Adere", 17, "Millet, MN 30"), ("pilqoke", "", "place", "from or to Philae", 174, "Millet, MN 30"), ("pilqoyte", "", "place", "as far as Philae", 174, "Rilly; Millet reads 'from Philae'"),
+ ("seleleke", "", "place", "from or to Selele", 204, "Millet, MN 30"), ("seleleyte", "", "place", "as far as Selele", 204, "Rilly; Millet reads 'from Selele'"), ("boqxw", "", "place", "from Boq", 59, "Carrier, MN 28"),
+ ("mlkeyose", "", "title", "mlkeyose (title)", 132, "Hofmann, MN 14"), ("mseqorose", "", "title", "mseqorose (title)", 145, "Hofmann, MN 14"), ("pelmetreyose", "", "title", "pelmetreyose (title)", 167, "Hofmann, MN 14"),
+ ("pelmosneyi", "", "title", "general", 167, "Griffith 1911"), ("pwide", "", "noun", "pwide (epithet of the king)", 179, "Hintze 1955"), ("atepo", "", "noun", "offerings", 47, "Macadam 1950"),
+]
 CONTEXT = {"REM_0094": [("wse", "wsi,wese", "function", "his or her", 50, "Rilly: a late variant of qese; Millet 2003 also reads 'his, her, its'")]}
 def row(f, v, k, g, cite): return {"form": f, "variants": v, "kind": k, "gloss": g, "status": "proposed", "citation": cite}
 def install(LEX):
     for table, src in ((ADD, "Rilly 2003 II, p. "), (LATER, R20)):
         for f, v, k, g, p, n in table:
             for x in [f] + [y for y in v.split(",") if y]: LEX.setdefault(x, row(f, v, k, g, f"{src}{p}"))
+    for f, v, k, g, p, who in HARVEST: LEX.setdefault(f, row(f, v, k, g, f"Rilly 2003 II, p. {p} ({who})"))
 class context:
     """with context(LEX, id): the meanings that hold only in this text"""
     def __init__(s, LEX, i): s.L, s.new = LEX, {x: row(f, v, k, g, f"{R20}{p}") for f, v, k, g, p, n in CONTEXT.get(i, []) for x in [f] + v.split(",")}

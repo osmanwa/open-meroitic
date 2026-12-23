@@ -2540,6 +2540,12 @@
       <data key="d4" />
       <data key="d5">U</data>
     </node>
+    <node id="word:adereke">
+      <data key="d0">place</data>
+      <data key="d1">adereke</data>
+      <data key="d4">from or to Adere</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:adol">
       <data key="d0">word</data>
       <data key="d1">adol</data>
@@ -2635,6 +2641,12 @@
       <data key="d1">apote</data>
       <data key="d4">envoy</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:apotebese">
+      <data key="d0">noun</data>
+      <data key="d1">apotebese</data>
+      <data key="d4">their envoy</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:apotelh">
       <data key="d0">title</data>
@@ -2742,6 +2754,12 @@
       <data key="d0">title</data>
       <data key="d1">atepedemo</data>
       <data key="d4">atepedemo (title, perhaps linked to Primis)</data>
+      <data key="d5">B</data>
+    </node>
+    <node id="word:atepo">
+      <data key="d0">noun</data>
+      <data key="d1">atepo</data>
+      <data key="d4">offerings</data>
       <data key="d5">B</data>
     </node>
     <node id="word:athe">
@@ -2857,6 +2875,12 @@
       <data key="d1">bke</data>
       <data key="d4" />
       <data key="d5">U</data>
+    </node>
+    <node id="word:boqxw">
+      <data key="d0">place</data>
+      <data key="d1">boqxw</data>
+      <data key="d4">from Boq</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:bqo">
       <data key="d0">verb</data>
@@ -3014,6 +3038,12 @@
       <data key="d4" />
       <data key="d5">U</data>
     </node>
+    <node id="word:eqebesewit">
+      <data key="d0">function</data>
+      <data key="d1">eqebesewit</data>
+      <data key="d4">their</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:erikelo">
       <data key="d0">formula</data>
       <data key="d1">erikelo</data>
@@ -3025,6 +3055,12 @@
       <data key="d1">erikelowi</data>
       <data key="d4">begotten by</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:ertd">
+      <data key="d0">verb</data>
+      <data key="d1">ertd</data>
+      <data key="d4">take or capture</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:esebe">
       <data key="d0">word</data>
@@ -3133,6 +3169,12 @@
       <data key="d1">k</data>
       <data key="d4" />
       <data key="d5">U</data>
+    </node>
+    <node id="word:kbx">
+      <data key="d0">verb</data>
+      <data key="d1">kbx</data>
+      <data key="d4">seize, plunder</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:kdi">
       <data key="d0">noun</data>
@@ -3398,6 +3440,12 @@
       <data key="d4">mleyose (priestly title)</data>
       <data key="d5">B</data>
     </node>
+    <node id="word:mlkeyose">
+      <data key="d0">title</data>
+      <data key="d1">mlkeyose</data>
+      <data key="d4">mlkeyose (title)</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:mlo">
       <data key="d0">adjective</data>
       <data key="d1">mlo</data>
@@ -3471,10 +3519,10 @@
       <data key="d5">B</data>
     </node>
     <node id="word:mseqorose">
-      <data key="d0">word</data>
+      <data key="d0">title</data>
       <data key="d1">mseqorose</data>
-      <data key="d4" />
-      <data key="d5">U</data>
+      <data key="d4">mseqorose (title)</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:mso">
       <data key="d0">word</data>
@@ -3537,10 +3585,10 @@
       <data key="d5">B</data>
     </node>
     <node id="word:nle">
-      <data key="d0">word</data>
+      <data key="d0">function</data>
       <data key="d1">nle</data>
-      <data key="d4" />
-      <data key="d5">U</data>
+      <data key="d4">before, in the presence of</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:nlote">
       <data key="d0">place</data>
@@ -3644,11 +3692,23 @@
       <data key="d4">may you (gods) let this person drink</data>
       <data key="d5">B</data>
     </node>
+    <node id="word:pelmetreyose">
+      <data key="d0">title</data>
+      <data key="d1">pelmetreyose</data>
+      <data key="d4">pelmetreyose (title)</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:pelmos">
       <data key="d0">title</data>
       <data key="d1">pelmos</data>
       <data key="d4">general</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:pelmosneyi">
+      <data key="d0">title</data>
+      <data key="d1">pelmosneyi</data>
+      <data key="d4">general</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:penn">
       <data key="d0">noun</data>
@@ -3709,6 +3769,18 @@
       <data key="d1">pilqe</data>
       <data key="d4">Philae</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:pilqoke">
+      <data key="d0">place</data>
+      <data key="d1">pilqoke</data>
+      <data key="d4">from or to Philae</data>
+      <data key="d5">B</data>
+    </node>
+    <node id="word:pilqoyte">
+      <data key="d0">place</data>
+      <data key="d1">pilqoyte</data>
+      <data key="d4">as far as Philae</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:pisih">
       <data key="d0">blessing verb</data>
@@ -4106,6 +4178,12 @@
       <data key="d4">Lord (ptroti)</data>
       <data key="d5">B</data>
     </node>
+    <node id="word:pwide">
+      <data key="d0">noun</data>
+      <data key="d1">pwide</data>
+      <data key="d4">pwide (epithet of the king)</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:pwrite">
       <data key="d0">noun</data>
       <data key="d1">pwrite</data>
@@ -4203,10 +4281,10 @@
       <data key="d5">B</data>
     </node>
     <node id="word:qoresemle">
-      <data key="d0">word</data>
+      <data key="d0">title</data>
       <data key="d1">qoresemle</data>
-      <data key="d4" />
-      <data key="d5">U</data>
+      <data key="d4">royal consort</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:qoreyi">
       <data key="d0">word</data>
@@ -4262,10 +4340,28 @@
       <data key="d4">and (?)</data>
       <data key="d5">B</data>
     </node>
+    <node id="word:sedew">
+      <data key="d0">adjective</data>
+      <data key="d1">sedew</data>
+      <data key="d4">abundant</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:sekesekine">
       <data key="d0">title</data>
       <data key="d1">sekesekine</data>
       <data key="d4">sekesekine (title)</data>
+      <data key="d5">B</data>
+    </node>
+    <node id="word:seleleke">
+      <data key="d0">place</data>
+      <data key="d1">seleleke</data>
+      <data key="d4">from or to Selele</data>
+      <data key="d5">B</data>
+    </node>
+    <node id="word:seleleyte">
+      <data key="d0">place</data>
+      <data key="d1">seleleyte</data>
+      <data key="d4">as far as Selele</data>
       <data key="d5">B</data>
     </node>
     <node id="word:sem">
@@ -4279,6 +4375,12 @@
       <data key="d1">semeti</data>
       <data key="d4" />
       <data key="d5">U</data>
+    </node>
+    <node id="word:semle">
+      <data key="d0">noun</data>
+      <data key="d1">semle</data>
+      <data key="d4">wife</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:sete">
       <data key="d0">noun</data>
@@ -4406,6 +4508,12 @@
       <data key="d4">scribe</data>
       <data key="d5">A</data>
     </node>
+    <node id="word:ssorlh">
+      <data key="d0">title</data>
+      <data key="d1">ssorlh</data>
+      <data key="d4">great scribe</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:st">
       <data key="d0">noun</data>
       <data key="d1">st</data>
@@ -4417,6 +4525,12 @@
       <data key="d1">ste</data>
       <data key="d4">mother (or tutor)</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:stebese">
+      <data key="d0">noun</data>
+      <data key="d1">stebese</data>
+      <data key="d4">their mother</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:stmdese">
       <data key="d0">title</data>
@@ -4449,10 +4563,10 @@
       <data key="d5">U</data>
     </node>
     <node id="word:tbo">
-      <data key="d0">word</data>
+      <data key="d0">number</data>
       <data key="d1">tbo</data>
-      <data key="d4" />
-      <data key="d5">U</data>
+      <data key="d4">two</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:tbqo">
       <data key="d0">title</data>
@@ -4628,6 +4742,12 @@
       <data key="d4">west</data>
       <data key="d5">A</data>
     </node>
+    <node id="word:tenekelxe">
+      <data key="d0">noun</data>
+      <data key="d1">tenekelxe</data>
+      <data key="d4">to the west</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:teoriikelowi">
       <data key="d0">formula</data>
       <data key="d1">teoriikelowi</data>
@@ -4772,6 +4892,12 @@
       <data key="d4">adoration</data>
       <data key="d5">A</data>
     </node>
+    <node id="word:tk">
+      <data key="d0">verb</data>
+      <data key="d1">tk</data>
+      <data key="d4">seize</data>
+      <data key="d5">B</data>
+    </node>
     <node id="word:tketore">
       <data key="d0">place</data>
       <data key="d1">tketore</data>
@@ -4892,12 +5018,6 @@
       <data key="d4" />
       <data key="d5">U</data>
     </node>
-    <node id="word:wese">
-      <data key="d0">word</data>
-      <data key="d1">wese</data>
-      <data key="d4" />
-      <data key="d5">U</data>
-    </node>
     <node id="word:wete">
       <data key="d0">word</data>
       <data key="d1">wete</data>
@@ -4921,6 +5041,12 @@
       <data key="d1">wi</data>
       <data key="d4">brother</data>
       <data key="d5">A</data>
+    </node>
+    <node id="word:widebese">
+      <data key="d0">noun</data>
+      <data key="d1">widebese</data>
+      <data key="d4">their brother or brothers</data>
+      <data key="d5">B</data>
     </node>
     <node id="word:wido">
       <data key="d0">function</data>
@@ -4959,9 +5085,9 @@
       <data key="d5">B</data>
     </node>
     <node id="word:wse">
-      <data key="d0">noun</data>
+      <data key="d0">function</data>
       <data key="d1">wse</data>
-      <data key="d4">land</data>
+      <data key="d4">his or her</data>
       <data key="d5">B</data>
     </node>
     <node id="word:wte">
@@ -12936,6 +13062,11 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:adereke" target="text:REM_0094" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">2x</data>
+    </edge>
     <edge source="word:adol" target="text:REM_0284" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -13637,6 +13768,11 @@
       <data key="d10">1x</data>
     </edge>
     <edge source="word:apote" target="text:Sh_6" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:apotebese" target="text:REM_1003" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -14627,6 +14763,11 @@
       <data key="d10">1x</data>
     </edge>
     <edge source="word:atepedemo" target="text:REM_0290" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:atepo" target="text:Sh_19" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -15826,10 +15967,15 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:boqxw" target="text:REM_0247" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:bqo" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
-      <data key="d10">3x</data>
+      <data key="d10">6x</data>
     </edge>
     <edge source="word:brtoye" target="text:REM_0251" id="0">
       <data key="d8">occurs in</data>
@@ -16201,12 +16347,22 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:eqebesewit" target="text:REM_1003" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">4x</data>
+    </edge>
     <edge source="word:erikelo" target="text:REM_0520" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
     <edge source="word:erikelowi" target="text:REM_0085" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:ertd" target="text:REM_1003" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -16607,6 +16763,11 @@
       <data key="d10">1x</data>
     </edge>
     <edge source="word:k" target="text:REM_1044_B" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:kbx" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -18421,6 +18582,11 @@
       <data key="d9">B</data>
       <data key="d10">REM_0504</data>
     </edge>
+    <edge source="word:mlkeyose" target="text:REM_0131" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:mlo" target="text:Meroe_25" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -19521,6 +19687,11 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:pelmetreyose" target="text:REM_0131" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:pelmos" target="text:REM_0088" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -19590,6 +19761,11 @@
       <data key="d8">title attached to</data>
       <data key="d9">A</data>
       <data key="d10">REM_0089</data>
+    </edge>
+    <edge source="word:pelmosneyi" target="text:REM_0092" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
     </edge>
     <edge source="word:penn" target="text:REM_0089" id="0">
       <data key="d8">occurs in</data>
@@ -20060,6 +20236,16 @@
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">3x</data>
+    </edge>
+    <edge source="word:pilqoke" target="text:REM_0094" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:pilqoyte" target="text:REM_0094" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">2x</data>
     </edge>
     <edge source="word:pisih" target="text:REM_0310" id="0">
       <data key="d8">occurs in</data>
@@ -21466,6 +21652,11 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:pwide" target="text:REM_0408" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:pwrite" target="text:Meroe_51" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -22391,7 +22582,22 @@
       <data key="d9">A</data>
       <data key="d10">3x</data>
     </edge>
+    <edge source="word:sedew" target="text:REM_1044_E" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:sekesekine" target="text:REM_0278" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:seleleke" target="text:REM_0094" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:seleleyte" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -22477,6 +22683,11 @@
       <data key="d10">1x</data>
     </edge>
     <edge source="word:semeti" target="text:REM_0117" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:semle" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -23901,6 +24112,11 @@
       <data key="d9">A</data>
       <data key="d10">REM_0289</data>
     </edge>
+    <edge source="word:ssorlh" target="text:REM_0503" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:st" target="text:REM_0112" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -23962,6 +24178,11 @@
       <data key="d10">3x</data>
     </edge>
     <edge source="word:ste" target="text:REM_0407" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:stebese" target="text:REM_1044_E" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -25111,6 +25332,11 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:tenekelxe" target="text:REM_1003" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">2x</data>
+    </edge>
     <edge source="word:teoriikelowi" target="text:REM_0221" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -25906,6 +26132,26 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
+    <edge source="word:tk" target="text:REM_0094" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:tk" target="text:REM_0521" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
+    <edge source="word:tk" target="text:REM_1003" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">3x</data>
+    </edge>
+    <edge source="word:tk" target="text:REM_1044_E" id="0">
+      <data key="d8">occurs in</data>
+      <data key="d9">A</data>
+      <data key="d10">1x</data>
+    </edge>
     <edge source="word:tketore" target="text:REM_0129" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -26146,16 +26392,6 @@
       <data key="d9">A</data>
       <data key="d10">1x</data>
     </edge>
-    <edge source="word:wese" target="text:REM_0094" id="0">
-      <data key="d8">occurs in</data>
-      <data key="d9">A</data>
-      <data key="d10">1x</data>
-    </edge>
-    <edge source="word:wese" target="text:REM_0101" id="0">
-      <data key="d8">occurs in</data>
-      <data key="d9">A</data>
-      <data key="d10">1x</data>
-    </edge>
     <edge source="word:wete" target="text:D_O_1" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
@@ -26301,7 +26537,7 @@
       <data key="d9">A</data>
       <data key="d10">2x</data>
     </edge>
-    <edge source="word:wi" target="text:REM_1044_E" id="0">
+    <edge source="word:widebese" target="text:REM_1044_E" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
       <data key="d10">1x</data>
@@ -26424,7 +26660,7 @@
     <edge source="word:wosi" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
-      <data key="d10">2x</data>
+      <data key="d10">1x</data>
     </edge>
     <edge source="word:wosi" target="text:REM_0095" id="0">
       <data key="d8">occurs in</data>
@@ -27384,7 +27620,7 @@
     <edge source="word:wse" target="text:REM_0094" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
-      <data key="d10">6x</data>
+      <data key="d10">8x</data>
     </edge>
     <edge source="word:wse" target="text:REM_1003" id="0">
       <data key="d8">occurs in</data>
@@ -28274,7 +28510,7 @@
     <edge source="word:yerki" target="text:REM_1003" id="0">
       <data key="d8">occurs in</data>
       <data key="d9">A</data>
-      <data key="d10">2x</data>
+      <data key="d10">3x</data>
     </edge>
     <edge source="word:yerki" target="text:REM_1044_B" id="0">
       <data key="d8">occurs in</data>

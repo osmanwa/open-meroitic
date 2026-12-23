@@ -2,7 +2,7 @@
 import csv, itertools
 import networkx as nx, pandas as pd
 from src.preprocessing.corpus import *
-from src.translation.additions import ADD
+from src.translation.additions import ADD, LATER, HARVEST
 from src.validation.registry import R as REG
 def dump(name, rows):
     with open(DATA / name, "w", newline="", encoding="utf-8") as f: w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
@@ -20,7 +20,7 @@ def cognates():
             out.append({"meroitic": MER[k], "meaning": g, "branch": br, "reconstructed_forms": " ".join("*" + f for f in fs), "similarity_0_to_1.5": round(s, 2), "rank_of_this_meaning": rank, "out_of_meanings": len(L), "verdict": "best match for its meaning" if rank <= 1.5 else "among the closest 5%" if rank <= .05 * len(L) else "no better than other meanings", "status": "published comparison; not independently confirmed here", "source": "reconstructions: Rilly 2010 as listed on Wiktionary (CC BY-SA), via richardsondx/meroitic-decipherment"})
     return out
 def main():
-    T = pd.read_parquet(DATA / "tokens.parquet"); C = pd.read_parquet(DATA / "normalized_corpus.parquet"); core_t = T[T.core]; cat = {w: r for r in csv.DictReader(open(REP / "category_predictions.csv")) for w in re.findall(r"([a-z]+)\(", r["forms"])}; addf = {a[0]: a for a in ADD}
+    T = pd.read_parquet(DATA / "tokens.parquet"); C = pd.read_parquet(DATA / "normalized_corpus.parquet"); core_t = T[T.core]; cat = {w: r for r in csv.DictReader(open(REP / "category_predictions.csv")) for w in re.findall(r"([a-z]+)\(", r["forms"])}; addf = {x: a for a in ADD + LATER + HARVEST for x in [a[0]] + (a[1].split(",") if a[1] else [])}
     lex = []
     for b, g in core_t[~core_t.damaged & ~core_t.status.isin(["name", "number", "damaged"])].groupby("base"):
         t = g.iloc[0]; k = g["class"].mode()[0]; c = next((cat[w] for w in [b, *[x.replace("?", "") for x in g.form]] if w in cat), None); m = next((x for x in g["meaning"] if x), ""); m = re.sub(r"^(in|of) (?=\w)", "", m)
@@ -70,6 +70,6 @@ def main():
         M[tag] = {"tokens": len(old), "established_tokens_pct": [round(100 * st["established"] / len(old), 1), round(100 * ns["established"] / len(new), 1)], "names_tokens_pct": [round(100 * st["name"] / len(old), 1), round(100 * ns["name"] / len(new), 1)], "established_plus_published_proposals_pct": [round(100 * (st["established"] + st["proposed"]) / len(old), 1), round(100 * (ns["established"] + ns["proposed"]) / len(new), 1)],
                   "vocabulary": len(words), "established_vocabulary": [len(est), len(set(new[new.status == "established"].base))], "proposed_vocabulary": [len(prop0), len(prop1)], "unknown_vocabulary": [len(words - est - prop0), len(set(new[(new.status == "unknown") & ~new.damaged].base))]}
     lay = {r["id"]: r for r in json.load(open(REP / "layers.json"))}; dead = [i for i, g in B.items() if not any(w["status"] in ("established", "name") for w in g["words"])]; new = [i for i in dead if lay[i]["quality"] != "ocr" and (any(t[3] in "AB" and t[2] for t in lay[i]["tokens"]))]
-    M["other"] = {"inscriptions_analysed": len(B), "used_for_inference": int(C.in_core_corpus.sum()), "nothing_recognised_before": len(dead), "of_those_now_with_a_published_reading": new, "new_word_meanings_established": 0, "words_given_a_class_guess_only": sum(r["class"] == "D" for r in lex), "published_meanings_added": len(ADD), "claims": collections.Counter(c["class"] for c in REG), "hypotheses_rejected": sum(c["class"] == "X" for c in REG)}
+    M["other"] = {"inscriptions_analysed": len(B), "used_for_inference": int(C.in_core_corpus.sum()), "nothing_recognised_before": len(dead), "of_those_now_with_a_published_reading": new, "new_word_meanings_established": 0, "words_given_a_class_guess_only": sum(r["class"] == "D" for r in lex), "published_meanings_added": len(ADD) + len(LATER) + len(HARVEST), "claims": collections.Counter(c["class"] for c in REG), "hypotheses_rejected": sum(c["class"] == "X" for c in REG)}
     save("metrics", M); print(n); print(json.dumps(M, indent=0, default=str))
 if __name__ == "__main__": main()

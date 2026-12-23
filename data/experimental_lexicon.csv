@@ -1,6 +1,6 @@
 word,forms,tokens,texts,class,meaning,word_class_guess,kind,evidence,added_in_this_study,example_texts
 mhe,m?h?o? mhe mhese mho mholi mxe,301,165,A,abundant,,adjective,"Rilly 2003 II, p. 124; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_26 Meroe_46 Meroe_47 REM_0085 REM_0087 REM_0094 REM_0129
-wosi,wis wisi wos wosi wosse wosselo wosselowi woste,239,199,A,O Isis,,invocation,"Rilly 2003 II, p. 259; Rilly 2016 (UEE), p. 8",False,Meroe_36 Meroe_44 Meroe_51 REM_0049 REM_0073 REM_0075 REM_0085 REM_0087
+wosi,wis wisi wos wosi wosse wosselo wosselowi woste,238,199,A,O Isis,,invocation,"Rilly 2003 II, p. 259; Rilly 2016 (UEE), p. 8",False,Meroe_36 Meroe_44 Meroe_51 REM_0049 REM_0073 REM_0075 REM_0085 REM_0087
 soreyi,aserise aseriyi asoreyi asori asoriyi qoreyi sorei sorese,202,182,A,O Osiris,,invocation,"Rilly 2003 II, p. 44; Rilly 2003 II, p. 217",False,F_O_20 Meroe_44 Meroe_51 REM_0049 REM_0085 REM_0087 REM_0089 REM_0101
 ato,ato yeto,174,167,A,water,,noun,"Rilly 2003 II, p. 49; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_25 Meroe_26 Meroe_27 Meroe_28 Meroe_29 Meroe_40 Meroe_41
 at,at atto,160,150,A,bread,,noun,"Rilly 2003 II, p. 46; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_26 Meroe_27 Meroe_28 Meroe_46 REM_0049 REM_0073 REM_0085
@@ -15,10 +15,10 @@ amni,amn amn? amni amnise amnitowi mni mnise mniselo,31,28,A,Amun,,god,"Rilly 20
 ant,an ani ant antli,31,22,A,priest,,title,"Rilly 2003 II, p. 29; Rilly 2016 (UEE), p. 7",False,REM_0088 REM_0089 REM_0097 REM_0117 REM_0215 REM_0219 REM_0221 REM_0247
 tedxeli,tedxeli,28,25,A,born of,,formula,,False,REM_0130 REM_0131 REM_0136 REM_0206 REM_0218 REM_0222 REM_0225 REM_0229
 yetmdelo,yetmdelo,28,15,A,nephew or niece of,,formula,,False,REM_0087 REM_0089 REM_0122 REM_0130 REM_0203 REM_0221 REM_0227 REM_0247
-wi,wi wide widelo widelowi wilebkwi wilowi,24,19,A,brother,,noun,"Rilly 2003 II, p. 254; Rilly 2016 (UEE), p. 9",False,B_O_3 F_O_18 F_O_19 F_O_20 REM_0078 REM_0096 REM_0101 REM_0210
 pqr,pqorl pqorleb pqr pqrl pqrleb pqrli pqrlo,23,20,A,prince,,title,"Rilly 2016 (UEE), p. 8",False,REM_0203 REM_0217 REM_0223 REM_0225 REM_0229 REM_0247 REM_0253 REM_0254
 qowi,qewi qowi,23,22,A,this is,,function,"Rilly 2003 II, p. 195; Rilly 2016 (UEE), p. 9",False,REM_0203 REM_0205 REM_0213 REM_0267 REM_0293 REM_0298 REM_0299 REM_0301
 tedxlowi,tedxlowi,23,23,A,born of,,formula,,False,REM_0204 REM_0208 REM_0240 REM_0264 REM_0271 REM_0272 REM_0277 REM_0288
+wi,wi wide widelo widelowi wilebkwi wilowi,23,18,A,brother,,noun,"Rilly 2003 II, p. 254; Rilly 2016 (UEE), p. 9",False,B_O_3 F_O_18 F_O_19 F_O_20 REM_0078 REM_0096 REM_0101 REM_0210
 kdise,kdiselo kdiselowi kditebkwi kdito kditowi,22,14,A,sister,,noun,"Rilly 2003 II, p. 100; Rilly 2016 (UEE), p. 9",False,REM_0208 REM_0236 REM_0254 REM_0259 REM_0267 REM_0279 REM_0289 REM_0298
 pelmos,pelmo pelmos pelmosl pelmosleb plmos,18,13,A,general,,title,"Rilly 2003 II, p. 167; Rilly 2016 (UEE), p. 9",False,REM_0088 REM_0089 REM_0097 REM_0098 REM_0104 REM_0105 REM_0107 REM_0112
 qore,qore qoreli qorete qoro,18,12,A,ruler,,title,"Rilly 2003 II, p. 189; Rilly 2016 (UEE), p. 9",False,B_O_6 REM_0094 REM_0097 REM_0119 REM_0129 REM_0407 REM_0408 REM_0409
@@ -36,11 +36,11 @@ kroro,?krorolowi kroro krorolo krorolowi,11,8,A,kroro (title),,title,"Rilly 2003
 ssor,ssor ssorl ssorleb ssorli ssorlito,11,11,A,scribe,,title,"Rilly 2003 II, p. 221; Rilly 2016 (UEE), p. 9",False,REM_0208 REM_0211 REM_0219 REM_0270 REM_0289 REM_0301 REM_0311 REM_0507
 amnpte,amnpte mnpte,10,7,A,Amun of Napata,,god,"Rilly 2003 II, p. 27; Rilly 2003 II, p. 139",False,REM_0094 REM_0407 REM_1003 REM_1044_B REM_1044_C REM_1044_D REM_1044_E
 ns,ns nse,10,5,A,offering,,noun,"Rilly 2003 II, p. 159",False,F_O_40 REM_0093 REM_0412 REM_1001 REM_1003
+qor,qor qori qorte,10,5,A,the ruler,,title,"Rilly 2003 II, p. 188",False,REM_0046 REM_0327 REM_0521 REM_1003 REM_1044_E
 terikeli,terikeli,10,9,A,begotten by,,formula,,False,REM_0130 REM_0131 REM_0133 REM_0225 REM_0272 REM_0275 REM_0281 REM_0286
 yetmdelebkwi,yetmdelebkwi,10,5,A,nephew or niece of,,formula,,False,REM_0131 REM_0223 REM_0229 REM_0260 REM_0264
 apote,apote,9,8,A,envoy,,title,"Rilly 2003 II, p. 31; Rilly 2016 (UEE), p. 8",False,REM_0095 REM_0096 REM_0121 REM_0123 REM_0129 REM_1003 Sh_19 Sh_6
 pwrite,pwrit pwrite,9,9,A,life,,noun,"Rilly 2003 II, p. 179; Rilly 2016 (UEE), p. 7",False,Meroe_51 REM_0001 REM_0007 REM_0008 REM_0013 REM_0014 REM_0015 REM_0016
-qor,qor qori,9,4,A,the ruler,,title,"Rilly 2003 II, p. 188",False,REM_0046 REM_0327 REM_0521 REM_1003
 snte,asente senete sente senteleb snte,9,8,A,senior priest (snte),,title,"Rilly 2003 II, p. 215",False,REM_0219 REM_0227 REM_0228 REM_0259 REM_0287 REM_0289 REM_0317 REM_1003
 soni,soni,9,7,A,priest (soni),,title,"Rilly 2003 II, p. 216",False,REM_0229 REM_0244 REM_0245 REM_0289 REM_0302 REM_0323 REM_0326
 abr,abr br brleb,8,4,A,man,,noun,"Rilly 2003 II, p. 14; Rilly 2016 (UEE), p. 9",False,REM_0094 REM_0229 REM_1003 REM_1039
@@ -70,7 +70,7 @@ tewiseti,tewiseti,6,6,A,adoration,,noun,"Rilly 2003 II, p. 234; Rilly 2016 (UEE)
 xbxne,xbxene xbxne,6,6,A,official of the royal household (xbxne),,title,"Rilly 2003 II, p. 84",False,REM_0097 REM_0099 REM_0101 REM_0102 REM_0122 REM_0125
 asr,asr sr,5,3,A,"meat, animal",,noun,"Rilly 2016 (UEE), p. 9",False,F_O_40 REM_1003 REM_1044_E
 deseke,dseke,5,5,A,priest (deseke),,title,"Rilly 2003 II, p. 69",False,Meroe_14 REM_0209 REM_0237 REM_0294 REM_0303
-dik,dik,5,2,A,all the way,,function,"Rilly 2003 II, p. 71",False,REM_0094 REM_0247
+dik,dik,5,2,A,all the way,,function,"Rilly 2003 II, p. 71",True,REM_0094 REM_0247
 ntkmni,ntkmni,5,5,A,Natakamani,,person,"Rilly 2003 II, p. 161",False,REM_0005 REM_0034 REM_0041 REM_0084 REM_0126
 terikelebkwi,terikelebkwi,5,5,A,begotten by,,formula,,False,REM_0131 REM_0135 REM_0229 REM_0242 REM_0245
 terikelo,terikelo,5,5,A,begotten by,,formula,,False,REM_0132 REM_0238 REM_0504 REM_0525 REM_0526
@@ -199,25 +199,28 @@ qorene,qorene qorenel qorenelowi,12,11,B,qorene official,,title,"Rilly 2003 II, 
 nsedoke,nsedoke nsedokel nsedokeli,11,11,B,fine offering,,noun,"Rilly 2003 II, p. 159",False,REM_0094 REM_0129 REM_0218 REM_0225 REM_0250 REM_0261 REM_0272 REM_0279
 pisihte,pisihte,11,10,B,may you (gods) let this person drink,,blessing verb,,False,REM_0208 REM_0213 REM_0238 REM_0248 REM_0258 REM_0300 REM_0301 REM_0307
 psihekete,psihekete,11,11,B,may you (gods) let this person drink,,blessing verb,,False,REM_0133 REM_0217 REM_0257 REM_0266 REM_0297 Sh_10 Sh_13 Sh_15
+wse,wese wse wsel wsi,10,2,B,his or her,,function,"Rilly 2020 (Dotawo 7), p. 50",False,REM_0094 REM_1003
 xlhl,xlhl xlhle,10,10,B,great meal,,noun,"Rilly 2003 II, p. 85",False,REM_0212 REM_0229 REM_0237 REM_0259 REM_0261 REM_0279 REM_0284 REM_0289
 akine,akinetelebkwi akinetelo akinetelowi,9,6,B,Akine (northern Nubia),,place,"Rilly 2003 II, p. 20",False,REM_0229 REM_0247 REM_0277 REM_0278 REM_0287 REM_0521
-tebwe,tebwe tebwete tebwetel tebweteli,9,4,B,the Abaton (Biggeh),,place,"Rilly 2003 II, p. 230",False,REM_0101 REM_0123 REM_0247 REM_0407
+tebwe,tebwe tebwete tebwetel tebweteli,9,4,B,the Abaton (Biggeh),,place,"Rilly 2003 II, p. 230",True,REM_0101 REM_0123 REM_0247 REM_0407
 kene,kene,8,7,B,and (?),,function,"Rilly 2003 II, p. 106",True,F_O_10 F_O_11 F_O_6 F_O_7 F_O_8 F_O_9 REM_0101
 psoh,psoh,8,7,B,may you (gods) let this person drink,,blessing verb,,False,REM_0203 REM_0214 REM_0260 REM_0268 REM_0269 REM_0309 Sh_16
-wse,wse wsel,8,2,B,land,,noun,"Rilly 2003 II, p. 261",False,REM_0094 REM_1003
 aritene,aritene aritenel aritenelise,7,5,B,Aritene (divine name or epithet),,god,"Rilly 2003 II, p. 38",False,REM_0024 REM_0034 REM_0037 REM_0084 REM_0094
 pl,pl,7,2,B,lord or lady (pl),,noun,"Rilly 2003 II, p. 174",True,REM_0407 REM_1003
 psixr,psixr,7,7,B,may you (gods) let this person eat,,blessing verb,,False,REM_0269 REM_0292 REM_0303 REM_0309 REM_0322 REM_0513 Sh_12
 xrpxe,xrpxe xrpxel xrpxelw,7,2,B,command,,verb,"Rilly 2003 II, p. 87",False,REM_0094 REM_1003
 yesebohe,yesebohe yesebohetowi,7,4,B,"beloved of, or blessed by",,verb,"Rilly 2003 II, p. 270",False,REM_0094 REM_0407 REM_0409 Sh_3
+bqo,bqobte bqobx bqok bqol wbqobte,6,1,B,control (a territory),,verb,"Rilly 2003 II, p. 63",True,REM_0094
 do,do dote,6,5,B,do (unit of weight),,noun,"Rilly 2003 II, p. 74",False,F_O_1 F_O_23 F_O_29 REM_0101 Sh_18
 mleyose,mlewose mleyose mloyose,6,6,B,mleyose (priestly title),,title,"Rilly 2003 II, p. 131",False,F_O_1 F_O_2 REM_0129 REM_0241 REM_0256 REM_0504
 mlowi,mlowi,6,5,B,health or beauty,,noun,"Rilly 2003 II, p. 134",False,REM_0007 REM_0008 REM_0087 REM_0327 Sh_6
+tk,etkbxi etkbxt tkbte tkbxelo tkto yetkbxi,6,4,B,seize,,verb,"Rilly 2020 (Dotawo 7), p. 40",True,REM_0094 REM_0521 REM_1003 REM_1044_E
 yed,yed,6,3,B,silver,,noun,"Rilly 2003 II, p. 266",False,REM_0081 REM_0094 REM_1003
+yerki,erk ertd werk yerki,6,3,B,take or enslave,,verb,"Rilly 2003 II, p. 269; Rilly 2020 (Dotawo 7), p. 42",False,REM_1003 REM_1044_B REM_1044_E
 arbte,arbte,5,5,B,artaba (grain measure),,noun,"Rilly 2003 II, p. 34",True,B_O_3 F_O_1 F_O_14 F_O_3 F_O_7
 attx,atetx attx,5,5,B,offering (attx),,noun,"Rilly 2003 II, p. 52",True,REM_0087 REM_0089 REM_0137 REM_0214 Sh_14
 dkretri,dkretri dkrtri,5,5,B,dkretri (honorific),,title,"Rilly 2003 II, p. 73",False,REM_0087 REM_0229 REM_0277 REM_0324 REM_0329
-hrw,hrese hrw,5,2,B,north,,noun,"Rilly 2003 II, p. 93",False,REM_0094 REM_1044_E
+hrw,hrese hrw,5,2,B,north,,noun,"Rilly 2003 II, p. 93",True,REM_0094 REM_1044_E
 mdese,mdese mdesel medesel,5,3,B,descendant (of a god),,noun,"Rilly 2003 II, p. 120",False,REM_0034 REM_0084 REM_0094
 mno,mno mnose,5,3,B,Amun of Napata (Mno),,god,"Rilly 2003 II, p. 138",True,F_O_2 REM_1003 REM_1044_B
 nete,nete netese netesel,5,4,B,father or divine gift,,noun,"Rilly 2003 II, p. 153",False,F_O_17 REM_1003 REM_1044_C REM_1044_D
@@ -227,14 +230,14 @@ psohete,psohete,5,5,B,may you (gods) let this person drink,,blessing verb,,False
 ptroti,ptroti ptrotise,5,5,B,Lord (ptroti),,god,"Rilly 2003 II, p. 178",False,REM_0101 REM_0102 REM_0103 REM_0268 Sh_14
 ssimete,ssim?etelowi ssimete,5,5,B,ssimete (temple office),,title,"Rilly 2003 II, p. 220",False,REM_0085 REM_0129 REM_0131 REM_0278 REM_0504
 womnith,womneth womnith,5,5,B,chief priest of Amun,,title,"Rilly 2003 II, p. 259",False,REM_0044 REM_0097 REM_0247 REM_0272 REM_0275
-yemoqe,emoq emoqe yemoqe,5,1,B,belongings,,noun,"Rilly 2020 (Dotawo 7), p. 49",False,REM_1003
-yerki,erk ertd werk yerki,5,3,B,take or enslave,,verb,"Rilly 2003 II, p. 269; Rilly 2020 (Dotawo 7), p. 42",False,REM_1003 REM_1044_B REM_1044_E
+yemoqe,emoq emoqe yemoqe,5,1,B,belongings,,noun,"Rilly 2020 (Dotawo 7), p. 49",True,REM_1003
 yeso,tiso yeso,5,5,B,made by,,verb,"Rilly 2003 II, p. 271",False,REM_0095 REM_0096 REM_0116 REM_0121 REM_0123
 atepedemo,atepedemo atepedemoleb,4,4,B,"atepedemo (title, perhaps linked to Primis)",,title,"Rilly 2003 II, p. 47",True,REM_0227 REM_0268 REM_0287 REM_0290
+eqebesewit,eqebesewit qebesewi qebesewit,4,1,B,their,,function,"Rilly 2020 (Dotawo 7), p. 48",True,REM_1003
 medo,medo,4,4,B,"medo (title, clergy of Amanap)",,title,"Rilly 2003 II, p. 122",False,REM_0305 REM_0538 Sh_12 Sh_6
 mreperi,mreperi,4,4,B,official of the royal household (mreperi),,title,"Rilly 2003 II, p. 142",False,REM_0217 REM_0249 REM_0253 REM_0328
 mt,mt mttowi,4,4,B,Mut,,god,"Rilly 2003 II, p. 146",False,REM_0269 REM_1001 REM_1044_B REM_1221
-mtr,mtr,4,1,B,frontier,,noun,"Rilly 2003 II, p. 149",False,REM_0094
+mtr,mtr,4,1,B,frontier,,noun,"Rilly 2003 II, p. 149",True,REM_0094
 penn,penn,4,2,B,"year, or rising of a star",,noun,"Rilly 2003 II, p. 169",False,REM_0089 REM_0094
 pisohekete,pisohekete,4,3,B,may you (gods) let this person drink,,blessing verb,,False,REM_0281 REM_0314 REM_0315
 pisohte,pisohte,4,4,B,may you (gods) let this person drink,,blessing verb,,False,REM_0234 REM_0236 REM_0294 REM_0308
@@ -248,7 +251,6 @@ tmot,tmot,4,2,B,indeed,,function,"Rilly 2003 II, p. 242",False,REM_0094 REM_1003
 wetrri,qetrri wetrri,4,3,B,life-giver,,epithet,"Rilly 2003 II, p. 253",False,REM_0085 REM_0129 REM_0504
 yihekete,yihekete,4,4,B,may you (gods) let this person drink,,blessing verb,,False,REM_0129 REM_0136 REM_0253 REM_0502
 yireqe,ireqw yereqe yireqw,4,2,B,south,,noun,"Rilly 2003 II, p. 274",False,REM_0028 REM_0094
-bqo,bqo bqok bqol,3,1,B,control (a territory),,verb,"Rilly 2003 II, p. 63",False,REM_0094
 ksbne,ksbne,3,3,B,ksbne (eternally renewed?),,epithet,"Rilly 2003 II, p. 110",False,REM_0111 REM_0122 REM_0123
 mesen,mesen mesenli,3,2,B,senior priest (mesen),,title,"Rilly 2003 II, p. 123",True,REM_0305 REM_0534
 mkesxe,mkesxe,3,3,B,senior priest (mkesxe),,title,"Rilly 2003 II, p. 129",False,REM_0241 REM_0244 REM_0269
@@ -262,13 +264,15 @@ pisixrkete,pisixrkete,3,3,B,may you (gods) let this person eat,,,,False,REM_0130
 psitxkete,psitxkete,3,3,B,may you (gods) let this person present,,,,False,REM_0087 REM_0289 REM_0535
 psohebxekete,psohebxekete,3,3,B,may you (gods) let them drink,,blessing verb,,False,REM_0206 REM_0229 REM_0242
 sxi,sxi,3,3,B,small or young,,adjective,"Rilly 2003 II, p. 208",False,REM_0114 REM_0116 REM_0117
+tbo,tbo,3,3,B,two,,number,"Rilly 2003 II, p. 226 (Millet 1969)",True,REM_0101 REM_0123 REM_0247
 temey,temey temeyli temeyyes,3,1,B,temey (a hostile people?),,noun,"Rilly 2003 II, p. 232",False,REM_0094
 wetneyineqeli,qetneyineli wetneyineqeli,3,3,B,powerful one,,epithet,"Rilly 2003 II, p. 252",False,REM_0085 REM_0133 REM_0504
-wkbte,kbbte wkbte,3,2,B,seize,,verb,"Rilly 2020 (Dotawo 7), p. 49",False,REM_0094 REM_1003
+wkbte,kbbte wkbte,3,2,B,seize,,verb,"Rilly 2020 (Dotawo 7), p. 49",True,REM_0094 REM_1003
 womnise,womnise,3,3,B,priest of Amun,,title,"Rilly 2003 II, p. 258",False,REM_0129 REM_0254 REM_0277
 wosqer,wosqer wosqerlo,3,3,B,servant of Isis (wosqer),,title,"Rilly 2003 II, p. 260",True,REM_0102 REM_0109 REM_0111
 yetxkese,yetxkese,3,2,B,may you (gods) let this person present,,blessing verb,,False,REM_0261 Sh_19
 yixrkete,yixrkete,3,3,B,may you (gods) let this person eat,,blessing verb,,False,REM_0136 REM_0253 REM_0529
+adereke,adereke,2,1,B,from or to Adere,,place,"Rilly 2003 II, p. 17 (Millet, MN 30)",True,REM_0094
 hlite,hlitetelowi,2,1,B,Hlite,,place,"Rilly 2003 II, p. 92",True,REM_0129
 holbxekete,holbxekete,2,2,B,may you (gods) let them present,,blessing verb,,False,REM_0229 REM_0242
 holbxte,holbxte,2,2,B,may you (gods) let them present,,blessing verb,,False,REM_0237 REM_0267
@@ -276,8 +280,11 @@ holkese,holkese,2,2,B,may you (gods) let this person present,,blessing verb,,Fal
 holketese,holketese,2,2,B,may you (gods) let this person present,,,,False,REM_0129 REM_0233
 mdek,mdek,2,2,B,priest (mdek),,title,"Rilly 2003 II, p. 119",False,REM_0269 REM_0288
 mene,menetel menetelowi,2,2,B,Mene,,place,"Rilly 2003 II, p. 122",True,B_O_3 REM_0518
+mseqorose,mseqorose,2,2,B,mseqorose (title),,title,"Rilly 2003 II, p. 145 (Hofmann, MN 14)",True,REM_0291 REM_0332
+nle,nle,2,2,B,"before, in the presence of",,function,"Rilly 2003 II, p. 156 (Griffith 1912)",True,REM_0094 REM_1003
 nmlo,nmlolo nmlotelo,2,2,B,Nmlo,,place,"Rilly 2003 II, p. 156",True,REM_0328 REM_0544
 ntk,ntkl ntkte,2,2,B,strong,,adjective,"Rilly 2003 II, p. 160",False,REM_1044_B REM_1044_D
+pilqoyte,pilqoyte,2,1,B,as far as Philae,,place,"Rilly 2003 II, p. 174 (Rilly; Millet reads 'from Philae')",True,REM_0094
 pqrtr,pkrtrl pqrtrlo,2,2,B,great prince,,title,"Rilly 2003 II, p. 177",False,REM_0005 REM_0078
 psihekese,psihekese,2,2,B,may you (gods) let this person drink,,blessing verb,,False,REM_0261 Sh_19
 psixrbxte,psixrbxte,2,2,B,may you (gods) let them eat,,blessing verb,,False,REM_0237 REM_0267
@@ -286,22 +293,33 @@ psoheto,psoheto,2,2,B,may you (gods) let this person drink,,blessing verb,,False
 psxr,psxr,2,2,B,may you (gods) let this person eat,,blessing verb,,False,REM_0203 Sh_16
 qorenelh,qorenelh qorenelhlo,2,2,B,great qorene official,,title,"Rilly 2003 II, p. 191",False,REM_0521 Sh_3
 qoresem,qoresem qoresemleb,2,2,B,royal spouse,,title,"Rilly 2003 II, p. 192",False,REM_0089 REM_0217
+qoresemle,qoresemle,2,2,B,royal consort,,title,"Rilly 2003 II, p. 192 (Griffith 1911)",True,REM_0057 REM_0247
 sdose,sdosetel sdoseteleb,2,2,B,Sdose,,place,"Rilly 2003 II, p. 200",True,REM_0129 REM_0256
 sete,seteli setelowi,2,2,B,father,,noun,"Rilly 2003 II, p. 207",False,REM_0309 REM_0528
 ss,ss ssleb,2,2,B,child or old person,,noun,"Rilly 2003 II, p. 220",False,REM_0094 REM_1044_C
+tenekelxe,tenekelxe,2,1,B,to the west,,noun,"Rilly 2003 II, p. 232 (Griffith 1912)",True,REM_1003
 tketore,tketorete tketoreteleb,2,2,B,Tketore,,place,"Rilly 2003 II, p. 238",True,REM_0129 REM_0504
 wido,wido,2,1,B,wido (unclear particle),,function,"Rilly 2003 II, p. 256",False,REM_0094
 yixrkte,yixrkte,2,2,B,may you (gods) let this person eat,,blessing verb,,False,REM_0301 REM_0509
+apotebese,apotebese,1,1,B,their envoy,,noun,"Rilly 2020 (Dotawo 7), p. 32",True,REM_1003
 ase,ase,1,1,B,girl,,noun,"Rilly 2003 II, p. 43",False,REM_0408
+atepo,atepo,1,1,B,offerings,,noun,"Rilly 2003 II, p. 47 (Macadam 1950)",True,Sh_19
 beqe,beqetelo,1,1,B,Beqe (Qubban?),,place,"Rilly 2003 II, p. 59",True,REM_0510
+boqxw,boqxw,1,1,B,from Boq,,place,"Rilly 2003 II, p. 59 (Carrier, MN 28)",True,REM_0247
 bsiheto,bsiheto,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0201
 bsxrto,bsxrto,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0201
 dltbqo,dltbqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0503
+ertd,erbxi,1,1,B,take or capture,,verb,"Rilly 2020 (Dotawo 7), p. 41",True,REM_1003
+kbx,kbx,1,1,B,"seize, plunder",,verb,"Rilly 2003 II, p. 98 (Millet, MN 13)",True,REM_0094
+mlkeyose,mlkeyose,1,1,B,mlkeyose (title),,title,"Rilly 2003 II, p. 132 (Hofmann, MN 14)",True,REM_0131
 nob,nob,1,1,B,Nubian or slave,,noun,"Rilly 2003 II, p. 157; Rilly 2016 (UEE), p. 9",False,REM_0075
 peishekete,peishekete,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0545
+pelmetreyose,pelmetreyose,1,1,B,pelmetreyose (title),,title,"Rilly 2003 II, p. 167 (Hofmann, MN 14)",True,REM_0131
+pelmosneyi,pelmosneyi,1,1,B,general,,title,"Rilly 2003 II, p. 167 (Griffith 1911)",True,REM_0092
 pesixrkete,pesixrkete,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0296
 pholb,pholb,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0292
 pholbxte,pholbxte,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0264
+pilqoke,pilqoke,1,1,B,from or to Philae,,place,"Rilly 2003 II, p. 174 (Millet, MN 30)",True,REM_0094
 pisih,pisih,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0310
 pisihbxte,pisihbxte,1,1,B,may you (gods) let them drink,,blessing verb,,False,REM_0267
 pisihekete,pisihekete,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_1024
@@ -331,14 +349,22 @@ psxrk,psxrk,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0
 psxrke,psxrke,1,1,B,may you (gods) let this person eat,,blessing verb,,False,Meroe_24
 psxrketese,psxrketese,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0209
 psxrkse,psxrkse,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0284
+pwide,pwide,1,1,B,pwide (epithet of the king),,noun,"Rilly 2003 II, p. 179 (Hintze 1955)",True,REM_0408
 pxrkte,pxrkte,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0330
+sedew,sedew,1,1,B,abundant,,adjective,"Rilly 2003 II, p. 203 (Hintze 1960)",True,REM_1044_E
 sekesekine,sekesekine,1,1,B,sekesekine (title),,title,"Rilly 2003 II, p. 203",False,REM_0278
+seleleke,seleleke,1,1,B,from or to Selele,,place,"Rilly 2003 II, p. 204 (Millet, MN 30)",True,REM_0094
+seleleyte,seleleyte,1,1,B,as far as Selele,,place,"Rilly 2003 II, p. 204 (Rilly; Millet reads 'from Selele')",True,REM_0094
+semle,semle,1,1,B,wife,,noun,"Rilly 2003 II, p. 205 (Millet, MN 30)",True,REM_0094
 snmdese,snemdese,1,1,B,official of the viceroy (snmdese),,title,"Rilly 2003 II, p. 214",False,REM_0279
+ssorlh,ssorlh,1,1,B,great scribe,,title,"Rilly 2003 II, p. 221 (Griffith 1922)",True,REM_0503
+stebese,stebese,1,1,B,their mother,,noun,"Rilly 2020 (Dotawo 7), p. 49",True,REM_1044_E
 tbqo,tbqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0247
 tdemdese,tdemdeselo,1,1,B,tdemdese (title),,title,"Rilly 2003 II, p. 228",True,REM_0520
 tmitebqo,tmitebqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0541
 tmne,tmnetelo,1,1,B,Tmne,,place,"Rilly 2003 II, p. 241",False,REM_0247
 tr,tr,1,1,B,great,,adjective,"Rilly 2003 II, p. 246",False,F_O_1
+widebese,widebese,1,1,B,their brother or brothers,,noun,"Rilly 2020 (Dotawo 7), p. 48",True,REM_1044_E
 wte,wtelo,1,1,B,divine gift (wte),,noun,"Rilly 2003 II, p. 262",False,Meroe_14
 wyekite,wyekite,1,1,B,wyekite (title),,title,"Rilly 2003 II, p. 263",False,REM_0406
 xs,xstowi,1,1,B,Khonsu,,god,"Rilly 2003 II, p. 89",False,REM_0269
@@ -407,7 +433,6 @@ plw,plw,3,2,U,,,,,False,REM_0094 REM_1044_E
 pste,pste,3,3,U,,,blessing verb,,False,REM_0277 REM_0311 REM_0324
 qesewi,qesewi,3,2,U,,,,,False,REM_0074 REM_0406
 si,si,3,3,U,,,,,False,REM_0054 REM_0249 REM_0300
-tbo,tbo,3,3,U,,,,,False,REM_0101 REM_0123 REM_0247
 teqride,teqride,3,3,U,,,,,False,REM_0408 REM_0409 REM_0410
 tese,tese,3,2,U,,,,,False,Meroe_24 REM_0528
 tni,tni,3,3,U,,,,,False,REM_0132 REM_0219 REM_0289
@@ -421,7 +446,6 @@ ad,ad adlito,2,2,U,,,,,False,REM_0104 REM_0113
 adblelx,adblelx,2,1,U,,,,,False,REM_1003
 adblelxe,adblelxe,2,1,U,,,,,False,REM_1003
 adeqe,adeqe,2,2,U,,,,,False,F_O_1 F_O_6
-adereke,adereke,2,1,U,,,,,False,REM_0094
 adol,adol,2,2,U,,,,,False,REM_0284 REM_1044_B
 ahrrb,ah?rrb ahrrb?,2,1,U,,,,,False,REM_0521
 aloh,aloh,2,2,U,,,,,False,F_O_1 F_O_4
@@ -472,17 +496,14 @@ mn,mn mntowi,2,2,U,,,,,False,F_O_1 REM_0244
 mr,mr mrselo,2,2,U,,,,,False,B_O_2 REM_0324
 mrm,mrm,2,1,U,,,,,False,REM_1044_B
 mrmrlw,mrmrlw,2,1,U,,,,,False,REM_1044_C
-mseqorose,mseqorose,2,2,U,,,,,False,REM_0291 REM_0332
 mso,mso,2,2,U,,,,,False,REM_0259 REM_0270
 msqorose,msqorose,2,1,U,,,,,False,REM_0503
 mtm,mtmtelowi,2,2,U,,,,,False,REM_0272 REM_0275
-nle,nle,2,2,U,,,,,False,REM_0094 REM_1003
 notete,notete,2,2,U,,,,,False,REM_0023 REM_0037
 nxbres,nxbres,2,1,U,,,,,False,REM_0094
 p,p,2,2,U,,,blessing verb,,False,REM_0073 REM_0542
 pdhose,pdhose,2,1,U,,,,,False,REM_0094
 pidelke,pidelke,2,1,U,,,,,False,REM_1003
-pilqoyte,pilqoyte,2,1,U,,,,,False,REM_0094
 pisitxkte,pisitxkte,2,2,U,,,,,False,REM_0236 REM_0327
 psi,psi,2,2,U,,,blessing verb,,False,REM_0297 REM_0528
 pteno,pteno,2,1,U,,,,,False,REM_1044_B
@@ -490,7 +511,6 @@ ptpotekye,ptpotekye,2,1,U,,,,,False,REM_0094
 qeper,qeper,2,2,U,,,,,False,REM_1003 REM_1044_B
 qomlise,qomlise,2,2,U,,,,,False,REM_0023 REM_0037
 qoredek,qoredeklo,2,2,U,,,,,False,REM_0247 REM_0520
-qoresemle,qoresemle,2,2,U,,,,,False,REM_0057 REM_0247
 qoreyi,qoreyi,2,2,U,,,,,False,REM_0094 REM_1003
 re,re,2,2,U,,,,,False,B_O_3 REM_0112
 rte,rte,2,2,U,,,,,False,REM_1044_C REM_1044_D
@@ -499,6 +519,7 @@ sebl,sebl,2,1,U,,,,,False,REM_1044_C
 sebwi,sebwi,2,1,U,,,,,False,REM_1003
 semeti,semeti,2,2,U,,,,,False,REM_0116 REM_0117
 senbote,senbote,2,1,U,,,,,False,REM_1044_C
+simlok,simlok,2,1,U,,,,,False,REM_0094
 skte,skte,2,1,U,,,,,False,REM_1003
 sl,sl sl?,2,2,U,,,,,False,REM_1221 Sh_18
 so,so,2,2,U,,,,,False,REM_0311 REM_0546
@@ -507,7 +528,6 @@ sqteseneli,s?qteseneli,2,1,U,,,,,False,REM_1003
 swido,s?wido swido,2,1,U,,,,,False,REM_1003
 tbi,tbi,2,2,U,,,,,False,REM_1044_B REM_1044_C
 tbrete,tbrete,2,1,U,,,,,False,REM_1003
-tenekelxe,tenekelxe,2,1,U,,,,,False,REM_1003
 teperet,teperet,2,2,U,,,,,False,B_O_1 F_O_1
 tepke,tepke,2,1,U,,,,,False,REM_0094
 ti,ti,2,1,U,,,,,False,REM_0101
@@ -519,7 +539,6 @@ tqnel,tqnel,2,2,U,,,,,False,REM_1044_B REM_1044_E
 tx,tx,2,1,U,,,,,False,REM_0094
 txneyi,txneyi,2,1,U,,,,,False,REM_0094
 ty,ty,2,2,U,,,,,False,B_O_3 D_O_1
-wese,wese,2,2,U,,,,,False,REM_0094 REM_0101
 wete,wete,2,2,U,,,,,False,D_O_1 REM_0097
 wlbrte,wlbrte wlbrte?,2,1,U,,,,,False,REM_1003
 xi,xi,2,2,U,,,,,False,REM_0093 REM_1003
@@ -610,7 +629,6 @@ apette,apette,1,1,U,,,,,False,REM_1044_B
 apile,apile,1,1,U,,,,,False,REM_0074
 apnewke,apnewke,1,1,U,,,,,False,REM_1044_B
 apod,apod,1,1,U,,,,,False,D_O_1
-apotebese,apotebese,1,1,U,,,,,False,REM_1003
 apotelw,apotelw,1,1,U,,,,,False,REM_0129
 apoteoleb,apoteoleb,1,1,U,,,,,False,REM_0130
 apoteye,apoteye,1,1,U,,,,,False,REM_0221
@@ -672,7 +690,6 @@ asitbre,asitbre,1,1,U,,,,,False,F_O_4
 asrmeke,asrmeke,1,1,U,,,,,False,REM_1044_E
 asxdose,asxdose,1,1,U,,,,,False,REM_1044_E
 atbelw,atbelw,1,1,U,,,,,False,REM_0410
-atepo,atepo,1,1,U,,,,,False,Sh_19
 aterekeboketqttolw,aterekeboketqttolw,1,1,U,,,,,False,REM_0075
 athemehlw,athemehlw,1,1,U,,,,,False,REM_0059
 athemhelw,athemhelw,1,1,U,,,,,False,REM_0060
@@ -758,12 +775,9 @@ bo,bo,1,1,U,,,,,False,D_O_1
 bod,bod,1,1,U,,,,,False,REM_0331
 bohlekw,bohlekw,1,1,U,,,,,False,REM_0103
 boqe,boqe,1,1,U,,,,,False,F_O_19
-boqxw,boqxw,1,1,U,,,,,False,REM_0247
 borhtedx,borhtedx,1,1,U,,,,,False,REM_0410
 boryxi,boryxi,1,1,U,,,,,False,D_O_1
 bowid,bowidlo,1,1,U,,,,,False,REM_0407
-bqobte,bqobte,1,1,U,,,,,False,REM_0094
-bqobxsimlok,bqobxsimlok,1,1,U,,,,,False,REM_0094
 brtr,brtrlowi,1,1,U,,,,,False,REM_0242
 brtre,brtre,1,1,U,,,,,False,REM_0289
 brtrl,brtrl,1,1,U,,,,,False,REM_0219
@@ -773,12 +787,10 @@ bsix,bsix,1,1,U,,,blessing verb,,False,REM_0254
 bsokete,bsokete,1,1,U,,,blessing verb,,False,REM_0254
 bto,bto,1,1,U,,,,,False,REM_0111
 bwetele,bwetele,1,1,U,,,,,False,REM_0125
-bx,bx,1,1,U,,,,,False,REM_0094
 byekelx,byekelx,1,1,U,,,,,False,REM_0094
 dblilx,dblilx,1,1,U,,,,,False,REM_0094
 de,de,1,1,U,,,,,False,F_O_24
 deb,deb,1,1,U,,,,,False,REM_1044_E
-debese,debese,1,1,U,,,,,False,REM_1044_E
 dek,dektelowi,1,1,U,,,,,False,REM_0503
 deke,deke,1,1,U,,,,,False,REM_0304
 derepehi,derepehilowi,1,1,U,,,,,False,REM_0242
@@ -846,7 +858,6 @@ epbxobe,epbxo?be,1,1,U,,,,,False,REM_1039
 epsohebkete,epsohebkete,1,1,U,,,,,False,REM_0304
 eptereqetesdtqt,eptereqetesdtqt,1,1,U,,,,,False,REM_0075
 eqe,eqe,1,1,U,,,,,False,REM_1044_B
-eqebesewit,eqebesewit,1,1,U,,,,,False,REM_1003
 eqelbxe,eqelbxe,1,1,U,,,,,False,REM_1003
 eqelipep,eqelipe?p?,1,1,U,,,,,False,REM_1039
 eqelohe,eqelohe,1,1,U,,,,,False,REM_1044_B
@@ -861,7 +872,6 @@ eqetxno,eqetxno,1,1,U,,,,,False,REM_0075
 eqexmde,eqexmde,1,1,U,,,,,False,REM_1044_B
 eqexrpxnewit,eqexrpxnewit,1,1,U,,,,,False,REM_1044_B
 er,er,1,1,U,,,,,False,REM_1044_C
-erbxi,erbxi,1,1,U,,,,,False,REM_1003
 erese,erese,1,1,U,,,,,False,REM_1044_D
 ereweselisewi,erewese?lisewi,1,1,U,,,,,False,REM_1044_E
 erewke,erewke,1,1,U,,,,,False,REM_1044_D
@@ -879,8 +889,6 @@ ete,ete,1,1,U,,,,,False,Meroe_44
 etewie,etewieto,1,1,U,,,,,False,REM_1001
 etewwite,etewwite,1,1,U,,,,,False,REM_1003
 eti,eti,1,1,U,,,,,False,F_O_26
-etkbxi,etkbxi,1,1,U,,,,,False,REM_1003
-etkbxt,etkbxt,1,1,U,,,,,False,REM_1003
 etkkte,etkkte,1,1,U,,,,,False,REM_1001
 etktetewi,etktetewi,1,1,U,,,,,False,REM_0412
 etometese,etom?etese,1,1,U,,,,,False,REM_0045
@@ -947,7 +955,6 @@ ittmi,ittmito,1,1,U,,,,,False,REM_1044_C
 itwd,itwdto,1,1,U,,,,,False,REM_1044_B
 ixht,ixhtto,1,1,U,,,,,False,REM_1044_B
 ixrkte,ixrkte,1,1,U,,,blessing verb,,False,REM_0543
-kbx,kbx,1,1,U,,,,,False,REM_0094
 kd,kd,1,1,U,,,,,False,REM_0092
 kdem,kdem,1,1,U,,,,,False,REM_0127
 kdeylk,kdeylk,1,1,U,,,,,False,REM_1003
@@ -1071,7 +1078,6 @@ mleselkealeqesewide,mleselkealeqesewidelo,1,1,U,,,,,False,REM_1003
 mlewye,mlewye,1,1,U,,,,,False,REM_0137
 mleyo,mleyotowi,1,1,U,,,,,False,REM_0129
 mlisxi,mlisxilo,1,1,U,,,,,False,REM_0510
-mlkeyose,mlkeyose,1,1,U,,,,,False,REM_0131
 mlm,mlm?,1,1,U,,,,,False,REM_0521
 mlne,mlne,1,1,U,,,,,False,REM_0212
 mlnetel,mlnetel,1,1,U,,,,,False,REM_0087
@@ -1200,8 +1206,6 @@ pedekeselke,pedekeselke,1,1,U,,,,,False,REM_1003
 pedelmotbr,pedelmotbr,1,1,U,,,,,False,REM_0230
 pedemeyoti,pedemeyotito,1,1,U,,,,,False,REM_0247
 pedemoke,pedemokelowi,1,1,U,,,,,False,REM_0252
-pelmetreyose,pelmetreyose,1,1,U,,,,,False,REM_0131
-pelmosneyi,pelmosneyi,1,1,U,,,,,False,REM_0092
 pelxel,pelxel,1,1,U,,,,,False,REM_1044_C
 peml,peml,1,1,U,,,,,False,Sh_18
 penselitomdeno,pense?litomdeno?,1,1,U,,,,,False,REM_0122
@@ -1230,7 +1234,6 @@ pidtd,pidtd,1,1,U,,,,,False,REM_0412
 pikedelwi,pikedelwi,1,1,U,,,,,False,REM_0094
 pikl,pikl,1,1,U,,,,,False,REM_0102
 pikn,pikn,1,1,U,,,,,False,REM_0102
-pilqoke,pilqoke,1,1,U,,,,,False,REM_0094
 pisidokte,pisidokte,1,1,U,,,blessing verb,,False,REM_0248
 pisihoolto,pisihoolto,1,1,U,,,blessing verb,,False,REM_0212
 pisiklekte,pisiklekte,1,1,U,,,,,False,REM_0299
@@ -1299,7 +1302,6 @@ ptrilise,ptrilise,1,1,U,,,,,False,REM_1044_C
 ptrq,ptrq,1,1,U,,,,,False,REM_0103
 ptside,ptside,1,1,U,,,,,False,REM_0094
 ptwdkete,ptwdkete,1,1,U,,,,,False,REM_0060
-pwide,pwide,1,1,U,,,,,False,REM_0408
 pwihte,pwihte,1,1,U,,,blessing verb,,False,REM_0325
 pwixrto,pwixrto,1,1,U,,,blessing verb,,False,REM_0222
 pwore,pwore,1,1,U,,,,,False,REM_1044_D
@@ -1312,10 +1314,7 @@ pxtotne,pxtotne,1,1,U,,,,,False,REM_1044_B
 py,py,1,1,U,,,,,False,REM_0094
 pyesi,pyesi,1,1,U,,,,,False,REM_0088
 pyk,pyk,1,1,U,,,,,False,REM_0094
-qebesewi,qebesewi,1,1,U,,,,,False,REM_1003
-qebesewit,qebesewit,1,1,U,,,,,False,REM_1003
 qebesewite,qebesewite,1,1,U,,,,,False,REM_1003
-qebesewiyerki,qebesewiyerki,1,1,U,,,,,False,REM_1003
 qebr,qebr,1,1,U,,,,,False,REM_0210
 qebt,qebtselowi,1,1,U,,,,,False,REM_0329
 qedetiroh,qedetiro?h,1,1,U,,,,,False,REM_0092
@@ -1396,15 +1395,11 @@ seblx,seblx,1,1,U,,,,,False,REM_1003
 seblxe,seblxe,1,1,U,,,,,False,REM_1003
 seblxenoke,seblxenoke,1,1,U,,,,,False,REM_1044_D
 sebqesewi,sebqesewi,1,1,U,,,,,False,REM_1001
-sedew,sedew,1,1,U,,,,,False,REM_1044_E
 sekese,sekese,1,1,U,,,,,False,F_O_25
 sel,sel,1,1,U,,,,,False,REM_1044_D
-seleleke,seleleke,1,1,U,,,,,False,REM_0094
-seleleyte,seleleyte,1,1,U,,,,,False,REM_0094
 seli,seli,1,1,U,,,,,False,REM_1039
 semekeke,semekeke,1,1,U,,,,,False,REM_0326
 semldolh,semldolh,1,1,U,,,,,False,REM_0313
-semle,semle,1,1,U,,,,,False,REM_0094
 semsti,semsti,1,1,U,,,,,False,REM_0114
 seqe,seqe,1,1,U,,,,,False,Meroe_44
 ser,ser,1,1,U,,,,,False,F_O_24
@@ -1421,7 +1416,6 @@ sibwi,sibwi,1,1,U,,,,,False,REM_0129
 silwdetetetewi,silwdetetetewi,1,1,U,,,,,False,REM_0045
 sime,simeto,1,1,U,,,,,False,F_O_14
 siml,simltelowi,1,1,U,,,,,False,REM_0211
-simlok,simlok,1,1,U,,,,,False,REM_0094
 simlotest,simlotestto,1,1,U,,,,,False,REM_0328
 sipesiye,sipesiye,1,1,U,,,,,False,REM_0089
 siqyete,siqyete,1,1,U,,,,,False,REM_0409
@@ -1478,9 +1472,7 @@ ssihe,ssihetelo,1,1,U,,,,,False,REM_0137
 ssihete,ssihete,1,1,U,,,,,False,REM_0406
 ssimetele,ssimetele,1,1,U,,,,,False,F_O_18
 ssinoli,ssinoli,1,1,U,,,,,False,Meroe_27
-ssorlh,ssorlh,1,1,U,,,,,False,REM_0503
 stebe,stebetowi,1,1,U,,,,,False,REM_0325
-stebese,stebese,1,1,U,,,,,False,REM_1044_E
 stedebte,s?tedebte,1,1,U,,,,,False,REM_1003
 stmd,stmd,1,1,U,,,,,False,REM_0544
 stmde,stmdetowi,1,1,U,,,,,False,REM_0288
@@ -1570,9 +1562,6 @@ tinnki,tinnki,1,1,U,,,,,False,REM_1003
 tiselke,tiselke,1,1,U,,,,,False,REM_0076
 tit,tit,1,1,U,,,,,False,REM_0230
 tiy,tiy,1,1,U,,,,,False,REM_0116
-tk,tkto,1,1,U,,,,,False,REM_1044_E
-tkbte,tkbte,1,1,U,,,,,False,REM_0094
-tkbxe,tkbxelo,1,1,U,,,,,False,REM_0521
 tkid,tkid,1,1,U,,,,,False,F_O_18
 tkidemni,tkidemni,1,1,U,,,,,False,REM_0060
 tkinelw,tkinelw,1,1,U,,,,,False,F_O_3
@@ -1632,7 +1621,6 @@ txeb,txebto,1,1,U,,,,,False,REM_0101
 txeneye,txeneye,1,1,U,,,,,False,REM_0094
 txne,txne,1,1,U,,,,,False,REM_1044_B
 wbl,wbl,1,1,U,,,,,False,REM_1044_D
-wbqobte,wbqobte,1,1,U,,,,,False,REM_0094
 wdeplke,wdeplke,1,1,U,,,,,False,REM_0409
 wdtoartde,wdtoartde,1,1,U,,,,,False,REM_1044_E
 wdtr,wdtr,1,1,U,,,,,False,F_O_17
@@ -1640,6 +1628,7 @@ weakidd,weakidd,1,1,U,,,,,False,REM_0092
 webxlit,webxlit,1,1,U,,,,,False,REM_0407
 wedi,wedi,1,1,U,,,,,False,REM_0094
 wene,wene,1,1,U,,,,,False,REM_0094
+wese,wese,1,1,U,,,,,False,REM_0101
 wetelxe,wetelxe,1,1,U,,,,,False,REM_1003
 weteya,weteyato,1,1,U,,,,,False,REM_0409
 wetneyinoqeli,wetneyinoqeli,1,1,U,,,,,False,REM_0276
@@ -1747,7 +1736,6 @@ yete,yete,1,1,U,,,,,False,F_O_10
 yetebxe,yetebxe,1,1,U,,,,,False,REM_0101
 yeteneye,yeteneye,1,1,U,,,,,False,REM_0537
 yetetke,yetetke,1,1,U,,,,,False,REM_0097
-yetkbxi,yetkbxi,1,1,U,,,,,False,REM_1003
 yetlw,yetlw,1,1,U,,,,,False,Meroe_51
 yetmdeqebl,yetmdeqebltowi,1,1,U,,,,,False,REM_0544
 yetmetlhl,yetmetlhl,1,1,U,,,,,False,REM_0217
