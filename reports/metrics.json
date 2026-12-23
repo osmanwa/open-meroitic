@@ -1,0 +1,96 @@
+{
+ "all 773": {
+  "tokens": 13052,
+  "established_tokens_pct": [
+   22.1,
+   22.1
+  ],
+  "names_tokens_pct": [
+   8.9,
+   8.8
+  ],
+  "established_plus_published_proposals_pct": [
+   25.9,
+   26.6
+  ],
+  "vocabulary": 3254,
+  "established_vocabulary": [
+   209,
+   209
+  ],
+  "proposed_vocabulary": [
+   75,
+   93
+  ],
+  "unknown_vocabulary": [
+   2980,
+   2957
+  ]
+ },
+ "393 reliable texts": {
+  "tokens": 6472,
+  "established_tokens_pct": [
+   38.5,
+   38.4
+  ],
+  "names_tokens_pct": [
+   11.3,
+   11.2
+  ],
+  "established_plus_published_proposals_pct": [
+   44.9,
+   46.0
+  ],
+  "vocabulary": 1832,
+  "established_vocabulary": [
+   190,
+   190
+  ],
+  "proposed_vocabulary": [
+   73,
+   91
+  ],
+  "unknown_vocabulary": [
+   1579,
+   1557
+  ]
+ },
+ "other": {
+  "inscriptions_analysed": 773,
+  "used_for_inference": 393,
+  "nothing_recognised_before": 265,
+  "of_those_now_with_a_published_reading": [
+   "REM_0044",
+   "REM_0059",
+   "F_O_1",
+   "F_O_16",
+   "F_O_2",
+   "F_O_22",
+   "F_O_23",
+   "F_O_24",
+   "F_O_25",
+   "F_O_26",
+   "F_O_28",
+   "F_O_29",
+   "F_O_3",
+   "F_O_33",
+   "F_O_37",
+   "F_O_39",
+   "F_O_4",
+   "F_O_5",
+   "Meroe_31",
+   "Meroe_37",
+   "Sh_18"
+  ],
+  "new_word_meanings_established": 0,
+  "words_given_a_class_guess_only": 12,
+  "published_meanings_added": 18,
+  "claims": {
+   "B": 8,
+   "D": 3,
+   "E": 1,
+   "X": 8
+  },
+  "hypotheses_rejected": 8
+ }
+}

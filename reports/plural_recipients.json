@@ -1,0 +1,25 @@
+{
+ "several_deceased": {
+  "with_b": 11,
+  "without": 7
+ },
+ "one_deceased": {
+  "with_b": 4,
+  "without": 131
+ },
+ "odds_ratio": 51.464285714285715,
+ "p": 1.9326706703299723e-09,
+ "exceptions": [
+  "REM_0131",
+  "REM_0208",
+  "REM_0209",
+  "REM_0228",
+  "REM_0231",
+  "REM_0236",
+  "REM_0242",
+  "REM_0260",
+  "REM_0294",
+  "REM_0301",
+  "REM_0304"
+ ]
+}

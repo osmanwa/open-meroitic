@@ -34,9 +34,13 @@ Share of words by how reliable the reading of the text is:
 | Machine reading only | 366 | 6,439 | 5% | 7% | 0% | 1% | 58% | 29% |
 
 - The person-checked group scores low because it holds the long royal texts, which are the hardest.
-- The machine readings have errors (their author estimates 80 to 95% of signs right), so matches there are less safe.
+- The machine readings are poor. Their author estimates 80 to 95% of signs right, but against printed editions about 25% of signs are wrong where the machine read, and only 31% of words match. An earlier version of this page repeated the author's figure. The entries themselves still carry it.
 - 265 texts have no word that can be translated or identified as a name. Their entries say so or show only gaps.
 - "Established" counts grammar words and titles too. Some titles are known only as "a kind of priest" or "a kind of official".
+
+## Research branch
+
+`research/decipherment` adds a study of what the corpus can and cannot show. **It deciphered no new word.** Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md), or open `dashboard/index.html` in a browser. Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything.
 
 ## Checks, and where this disagrees with others
 

@@ -1,0 +1,1825 @@
+word,forms,tokens,texts,class,meaning,word_class_guess,kind,evidence,added_in_this_study,example_texts
+mhe,m?h?o? mhe mhese mho mholi mxe,301,165,A,abundant,,adjective,"Rilly 2003 II, p. 124; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_26 Meroe_46 Meroe_47 REM_0085 REM_0087 REM_0094 REM_0129
+wosi,wis wisi wos wosi wosse wosselo wosselowi woste,239,199,A,O Isis,,invocation,"Rilly 2003 II, p. 259; Rilly 2016 (UEE), p. 8",False,Meroe_36 Meroe_44 Meroe_51 REM_0049 REM_0073 REM_0075 REM_0085 REM_0087
+soreyi,aserise aseriyi asoreyi asori asoriyi qoreyi sorei sorese,202,182,A,O Osiris,,invocation,"Rilly 2003 II, p. 44; Rilly 2003 II, p. 217",False,F_O_20 Meroe_44 Meroe_51 REM_0049 REM_0085 REM_0087 REM_0089 REM_0101
+ato,ato yeto,174,167,A,water,,noun,"Rilly 2003 II, p. 49; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_25 Meroe_26 Meroe_27 Meroe_28 Meroe_29 Meroe_40 Meroe_41
+at,at atto,160,150,A,bread,,noun,"Rilly 2003 II, p. 46; Rilly 2016 (UEE), p. 9",False,Meroe_24 Meroe_26 Meroe_27 Meroe_28 Meroe_46 REM_0049 REM_0073 REM_0085
+terikelowi,terikelowi,104,97,A,begotten by,,formula,,False,REM_0088 REM_0129 REM_0130 REM_0133 REM_0201 REM_0204 REM_0206 REM_0208
+tedxelowi,tedxelowi,99,89,A,born of,,formula,,False,REM_0087 REM_0088 REM_0130 REM_0133 REM_0136 REM_0206 REM_0209 REM_0210
+yetmdelowi,yetmdelowi,74,41,A,nephew or niece of,,formula,,False,REM_0088 REM_0129 REM_0211 REM_0217 REM_0219 REM_0221 REM_0222 REM_0227
+qo,qe qo,66,58,A,this,,function,"Rilly 2003 II, p. 185; Rilly 2016 (UEE), p. 8",False,B_O_1 F_O_10 F_O_11 F_O_12 F_O_14 F_O_15 F_O_17 F_O_18
+peseto,peseto pesetol pesetoleb pesetoli pesetolise pesetolito pesetolitowi pesetolo,52,43,A,viceroy,,title,"Rilly 2003 II, p. 170; Rilly 2003 II, p. 171",False,REM_0098 REM_0106 REM_0203 REM_0209 REM_0212 REM_0217 REM_0223 REM_0225
+amnp,a?m?n?p? amnp amnptowi mnp mnpi mnpse mnpselo mnpselowi,51,31,A,Amanap (Amun of Thebes),,god,"Rilly 2003 II, p. 27; Rilly 2003 II, p. 138; Rilly 2016 (UEE), p. 8",False,REM_0091C REM_0201 REM_0203 REM_0206 REM_0213 REM_0219 REM_0221 REM_0223
+mlo,m?lo mlo mlol mloli mlolo mlolowi mlotelowi,50,42,A,good,,adjective,"Rilly 2003 II, p. 132; Rilly 2016 (UEE), p. 9",False,Meroe_25 Meroe_26 Meroe_27 Meroe_28 Meroe_29 Meroe_49 REM_0049 REM_0073
+amni,amn amn? amni amnise amnitowi mni mnise mniselo,31,28,A,Amun,,god,"Rilly 2003 II, p. 25; Rilly 2003 II, p. 136; Rilly 2016 (UEE), p. 4",False,Meroe_14 REM_0001 REM_0023 REM_0024 REM_0029 REM_0034 REM_0037 REM_0049
+ant,an ani ant antli,31,22,A,priest,,title,"Rilly 2003 II, p. 29; Rilly 2016 (UEE), p. 7",False,REM_0088 REM_0089 REM_0097 REM_0117 REM_0215 REM_0219 REM_0221 REM_0247
+tedxeli,tedxeli,28,25,A,born of,,formula,,False,REM_0130 REM_0131 REM_0136 REM_0206 REM_0218 REM_0222 REM_0225 REM_0229
+yetmdelo,yetmdelo,28,15,A,nephew or niece of,,formula,,False,REM_0087 REM_0089 REM_0122 REM_0130 REM_0203 REM_0221 REM_0227 REM_0247
+wi,wi wide widelo widelowi wilebkwi wilowi,24,19,A,brother,,noun,"Rilly 2003 II, p. 254; Rilly 2016 (UEE), p. 9",False,B_O_3 F_O_18 F_O_19 F_O_20 REM_0078 REM_0096 REM_0101 REM_0210
+pqr,pqorl pqorleb pqr pqrl pqrleb pqrli pqrlo,23,20,A,prince,,title,"Rilly 2016 (UEE), p. 8",False,REM_0203 REM_0217 REM_0223 REM_0225 REM_0229 REM_0247 REM_0253 REM_0254
+qowi,qewi qowi,23,22,A,this is,,function,"Rilly 2003 II, p. 195; Rilly 2016 (UEE), p. 9",False,REM_0203 REM_0205 REM_0213 REM_0267 REM_0293 REM_0298 REM_0299 REM_0301
+tedxlowi,tedxlowi,23,23,A,born of,,formula,,False,REM_0204 REM_0208 REM_0240 REM_0264 REM_0271 REM_0272 REM_0277 REM_0288
+kdise,kdiselo kdiselowi kditebkwi kdito kditowi,22,14,A,sister,,noun,"Rilly 2003 II, p. 100; Rilly 2016 (UEE), p. 9",False,REM_0208 REM_0236 REM_0254 REM_0259 REM_0267 REM_0279 REM_0289 REM_0298
+pelmos,pelmo pelmos pelmosl pelmosleb plmos,18,13,A,general,,title,"Rilly 2003 II, p. 167; Rilly 2016 (UEE), p. 9",False,REM_0088 REM_0089 REM_0097 REM_0098 REM_0104 REM_0105 REM_0107 REM_0112
+qore,qore qoreli qorete qoro,18,12,A,ruler,,title,"Rilly 2003 II, p. 189; Rilly 2016 (UEE), p. 9",False,B_O_6 REM_0094 REM_0097 REM_0119 REM_0129 REM_0407 REM_0408 REM_0409
+sem,semlo semlowi smlo,18,15,A,wife,,noun,"Rilly 2003 II, p. 205; Rilly 2016 (UEE), p. 9",False,REM_0051 REM_0052 REM_0097 REM_0229 REM_0230 REM_0232 REM_0254 REM_0261
+beloloke,amelolokel beliloke belilokel beloloke belolokel belolokeleb,17,15,A,senior priest (beloloke),,title,"Rilly 2003 II, p. 58",False,REM_0129 REM_0203 REM_0217 REM_0223 REM_0230 REM_0246 REM_0277 REM_0279
+mte,mete metel meteli metelowi mte mtelo mtelowi,17,14,A,child,,noun,"Rilly 2016 (UEE), p. 9",False,D_O_1 F_O_21 F_O_40 Meroe_23 REM_0094 REM_0098 REM_0101 REM_0116
+qes,qes qes? qesli qesto,15,5,A,Kush,,place,"Rilly 2003 II, p. 183",False,REM_1003 REM_1044_B REM_1044_C REM_1044_D REM_1044_E
+kdi,kdi kdil kdileb kdilowi,14,10,A,woman,,noun,"Rilly 2003 II, p. 98; Rilly 2016 (UEE), p. 9",False,REM_0087 REM_0094 REM_0247 REM_0279 REM_0329 REM_0534 REM_1003 REM_1039
+ked,eked ekedbto ekedeto ekedtd ked kedd kedebx kedebxe,14,6,A,kill,,verb,"Rilly 2003 II, p. 104; Rilly 2016 (UEE), p. 9; Rilly 2020 (Dotawo 7), p. 42",False,REM_0093 REM_0094 REM_1003 REM_1039 REM_1044_B REM_1044_E
+ste,ste steli stelo stelowi,14,9,A,mother (or tutor),,noun,"Rilly 2003 II, p. 222; Rilly 2016 (UEE), p. 9",False,REM_0094 REM_0097 REM_0209 REM_0219 REM_0279 REM_0289 REM_0325 REM_0327
+pilqe,pelqete pileqe pileqete pileqetel pileqeteli pileqetelo pilqetel pilqeteleb,13,8,A,Philae,,place,"Rilly 2003 II, p. 173",False,REM_0095 REM_0097 REM_0101 REM_0117 REM_0121 REM_0122 REM_0123 REM_0407
+slhs,slhs slhsleb,13,13,A,priest (slhs),,title,"Rilly 2003 II, p. 211",False,REM_0206 REM_0208 REM_0210 REM_0211 REM_0217 REM_0223 REM_0232 REM_0249
+mk,meke mk mke mkleb mkli,12,9,A,god,,noun,"Rilly 2003 II, p. 126; Rilly 2016 (UEE), p. 7",False,REM_0077 REM_0094 REM_0126 REM_0407 REM_1001 REM_1003 REM_1044_B REM_1044_C
+kroro,?krorolowi kroro krorolo krorolowi,11,8,A,kroro (title),,title,"Rilly 2003 II, p. 21; Rilly 2003 II, p. 110",False,REM_0098 REM_0106 REM_0107 REM_0129 REM_0254 REM_0277 REM_0278 REM_0502
+ssor,ssor ssorl ssorleb ssorli ssorlito,11,11,A,scribe,,title,"Rilly 2003 II, p. 221; Rilly 2016 (UEE), p. 9",False,REM_0208 REM_0211 REM_0219 REM_0270 REM_0289 REM_0301 REM_0311 REM_0507
+amnpte,amnpte mnpte,10,7,A,Amun of Napata,,god,"Rilly 2003 II, p. 27; Rilly 2003 II, p. 139",False,REM_0094 REM_0407 REM_1003 REM_1044_B REM_1044_C REM_1044_D REM_1044_E
+ns,ns nse,10,5,A,offering,,noun,"Rilly 2003 II, p. 159",False,F_O_40 REM_0093 REM_0412 REM_1001 REM_1003
+terikeli,terikeli,10,9,A,begotten by,,formula,,False,REM_0130 REM_0131 REM_0133 REM_0225 REM_0272 REM_0275 REM_0281 REM_0286
+yetmdelebkwi,yetmdelebkwi,10,5,A,nephew or niece of,,formula,,False,REM_0131 REM_0223 REM_0229 REM_0260 REM_0264
+apote,apote,9,8,A,envoy,,title,"Rilly 2003 II, p. 31; Rilly 2016 (UEE), p. 8",False,REM_0095 REM_0096 REM_0121 REM_0123 REM_0129 REM_1003 Sh_19 Sh_6
+pwrite,pwrit pwrite,9,9,A,life,,noun,"Rilly 2003 II, p. 179; Rilly 2016 (UEE), p. 7",False,Meroe_51 REM_0001 REM_0007 REM_0008 REM_0013 REM_0014 REM_0015 REM_0016
+qor,qor qori,9,4,A,the ruler,,title,"Rilly 2003 II, p. 188",False,REM_0046 REM_0327 REM_0521 REM_1003
+snte,asente senete sente senteleb snte,9,8,A,senior priest (snte),,title,"Rilly 2003 II, p. 215",False,REM_0219 REM_0227 REM_0228 REM_0259 REM_0287 REM_0289 REM_0317 REM_1003
+soni,soni,9,7,A,priest (soni),,title,"Rilly 2003 II, p. 216",False,REM_0229 REM_0244 REM_0245 REM_0289 REM_0302 REM_0323 REM_0326
+abr,abr br brleb,8,4,A,man,,noun,"Rilly 2003 II, p. 14; Rilly 2016 (UEE), p. 9",False,REM_0094 REM_0229 REM_1003 REM_1039
+abrsel,abrsel abrselw,8,3,A,each man,,noun,"Rilly 2003 II, p. 14; Rilly 2020 (Dotawo 7), p. 41",False,REM_1003 REM_1044_B REM_1044_E
+atiye,atiye atiyete atiyetel atiyeteleb atiyetelo,8,4,A,Sedeinga,,place,"Rilly 2003 II, p. 49",False,REM_0129 REM_0256 REM_0407 REM_0504
+bedewi,bedewete bedewetel bedewi bedewiteliselo mdewi medewi medewitel medewiteli,8,6,A,Meroe,,place,"Rilly 2003 II, p. 121; Rilly 2016 (UEE), p. 6",False,REM_0089 REM_0103 REM_0521 REM_1003 REM_1044_D Sh_3
+kdisel,kdisel kdiselw,8,3,A,each woman,,noun,"Rilly 2003 II, p. 98; Rilly 2020 (Dotawo 7), p. 41",False,REM_1003 REM_1044_B REM_1044_E
+lbxte,lbxte,8,6,A,give them,,verb,"Rilly 2016 (UEE), p. 7",False,REM_0013 REM_0015 REM_0016 REM_0018 REM_0019 REM_0084
+phrse,phrse phrsete phrsetel phrsetelo phrsetelowi,8,8,A,Faras,,place,"Rilly 2003 II, p. 172",False,REM_0094 REM_0129 REM_0230 REM_0247 REM_0297 REM_0503 REM_0532 REM_0541
+qorise,qorise qorisel qoriselo,8,7,A,royal,,title,"Rilly 2003 II, p. 194",False,REM_0088 REM_0101 REM_0122 REM_0137 REM_0247 REM_0291 REM_0544
+stmdese,stmdese stmdeselo,8,8,A,high official of the viceroy (stmdese),,title,"Rilly 2003 II, p. 222",False,REM_0078 REM_0217 REM_0221 REM_0227 REM_0256 REM_0268 REM_0534 REM_0538
+tdxelowi,tdxelowi,8,6,A,born of,,formula,,False,REM_0129 REM_0201 REM_0236 REM_0268 REM_0512 Sh_14
+xrpxene,xrpxene xrpxne xrpxne?,8,7,A,governor,,title,"Rilly 2003 II, p. 88",False,REM_0081 REM_0126 REM_0129 REM_0247 REM_0330 REM_0501 REM_1003
+apedemk,apedemki pdmk pedemk,7,7,A,Apedemak,,god,"Rilly 2003 II, p. 30; Rilly 2003 II, p. 167",False,REM_0018 REM_0021 REM_0405 REM_0407 REM_0408 REM_0409 REM_0410
+mklh,mklh mklhli,7,7,A,great god,,epithet,"Rilly 2003 II, p. 115; Rilly 2003 II, p. 126",False,REM_0129 REM_0130 REM_0131 REM_0236 REM_0255 REM_0504 Sh_3
+teter,teter tetere teterl,7,6,A,priest (teter),,title,"Rilly 2003 II, p. 234",False,REM_0254 REM_0261 REM_0269 REM_0270 REM_0309 REM_0510
+tkk,tkk,7,2,A,plunder or seize,,verb,"Rilly 2003 II, p. 239; Rilly 2020 (Dotawo 7), p. 42",False,REM_1003 REM_1044_E
+ar,ar,6,4,A,boy,,noun,"Rilly 2003 II, p. 33; Rilly 2016 (UEE), p. 9",False,REM_0101 REM_0407 REM_1044_C REM_1221
+lh,lh lhleb,6,6,A,great,,adjective,"Rilly 2003 II, p. 115; Rilly 2016 (UEE), p. 9",False,REM_0024 REM_0037 REM_0065 REM_0081 REM_0083 REM_0094
+mnitore,amnitore mnitore,6,6,A,Amanitore,,person,"Rilly 2003 II, p. 137",False,REM_0005 REM_0034 REM_0041 REM_0084 REM_0126 REM_1221
+nlote,nlotetelowi,6,6,A,Karanog,,place,"Rilly 2003 II, p. 156",False,REM_0217 REM_0259 REM_0273 REM_0281 REM_0297 REM_0298
+npte,npte nptel nptetel npteteli nptetelowi,6,5,A,Napata,,place,"Rilly 2003 II, p. 158",False,REM_0277 REM_0316 REM_0325 REM_0534 REM_1044_E
+perite,perite piritel prite,6,5,A,agent (temple official),,title,"Rilly 2003 II, p. 169",False,REM_0088 REM_0089 REM_0099 REM_0111 REM_1003
+tedxli,tedxli,6,6,A,born of,,formula,,False,REM_0211 REM_0271 REM_0272 REM_0275 REM_0295 REM_0314
+teneke,tene tenekel tenetelowi,6,5,A,west,,noun,"Rilly 2003 II, p. 232; Rilly 2016 (UEE), p. 9",False,F_O_27 REM_1003 Sh_19 Sh_3 Sh_6
+tewiseti,tewiseti,6,6,A,adoration,,noun,"Rilly 2003 II, p. 234; Rilly 2016 (UEE), p. 9",False,REM_0095 REM_0096 REM_0121 REM_0122 REM_0123 REM_0125
+xbxne,xbxene xbxne,6,6,A,official of the royal household (xbxne),,title,"Rilly 2003 II, p. 84",False,REM_0097 REM_0099 REM_0101 REM_0102 REM_0122 REM_0125
+asr,asr sr,5,3,A,"meat, animal",,noun,"Rilly 2016 (UEE), p. 9",False,F_O_40 REM_1003 REM_1044_E
+deseke,dseke,5,5,A,priest (deseke),,title,"Rilly 2003 II, p. 69",False,Meroe_14 REM_0209 REM_0237 REM_0294 REM_0303
+dik,dik,5,2,A,all the way,,function,"Rilly 2003 II, p. 71",False,REM_0094 REM_0247
+ntkmni,ntkmni,5,5,A,Natakamani,,person,"Rilly 2003 II, p. 161",False,REM_0005 REM_0034 REM_0041 REM_0084 REM_0126
+terikelebkwi,terikelebkwi,5,5,A,begotten by,,formula,,False,REM_0131 REM_0135 REM_0229 REM_0242 REM_0245
+terikelo,terikelo,5,5,A,begotten by,,formula,,False,REM_0132 REM_0238 REM_0504 REM_0525 REM_0526
+tqi,ateqi atewi tqi,5,5,A,priest (tqi),,title,"Rilly 2003 II, p. 246",False,REM_0129 REM_0222 REM_0256 REM_0294 REM_0309
+xlbine,xlbene xlbine,5,4,A,official of the viceroy (xlbine),,title,"Rilly 2003 II, p. 86",False,REM_0129 REM_0132 REM_0209 REM_0518
+are,are arelo,4,4,A,"take, receive",,verb,"Rilly 2003 II, p. 34; Rilly 2003 II, p. 73; Rilly 2016 (UEE), p. 9",False,REM_0210 REM_0258 REM_0302 REM_0521
+kelw,kelw,4,3,A,also,,function,"Rilly 2003 II, p. 105",False,REM_0064 REM_0406 REM_1044_C
+nlw,nl nlw,4,4,A,before,,function,"Rilly 2003 II, p. 156",False,REM_0095 REM_0121 REM_0124 REM_1003
+qoli,qoli,4,4,A,this,,function,"Rilly 2003 II, p. 187",False,B_O_3 Meroe_44 Meroe_51 REM_0076
+sleqene,sleqel sleqene sleqenelo,4,4,A,official (sleqene),,title,"Rilly 2003 II, p. 210",False,REM_0283 REM_0289 REM_0296 REM_0510
+st,stqo stqoleb,4,4,A,feet,,noun,"Rilly 2016 (UEE), p. 9",False,REM_0112 REM_0113 REM_0114 REM_0116
+tedxel,tedxel,4,4,A,born of,,formula,,False,REM_0252 REM_0253 REM_0281 REM_0296
+tedxelebkwi,tedxelebkwi,4,4,A,born of,,formula,,False,REM_0131 REM_0229 REM_0260 REM_0524
+trtekese,trtekese,4,3,A,priest of Apedemak (trtekese),,title,"Rilly 2003 II, p. 248",False,REM_0129 REM_0260 REM_0504
+yeterikelowi,yeterikelowi,4,4,A,begotten by,,formula,,False,REM_0252 REM_0507 Sh_12 Sh_17
+adb,adblito,3,3,A,land,,noun,"Rilly 2003 II, p. 16",False,REM_0098 REM_0107 REM_0132
+amnote,mnote mnotel mnoteli,3,3,A,Amun of Thebes (Amnote),,god,"Rilly 2003 II, p. 26",False,REM_0094 REM_0219 REM_0289
+apotelh,apotelh,3,3,A,great envoy,,title,"Rilly 2003 II, p. 32",False,REM_0129 REM_0256 Sh_3
+dime,dime dimel dimelise,3,3,A,cow,,noun,"Rilly 2003 II, p. 72; Rilly 2016 (UEE), p. 9",False,REM_0064 REM_0076 REM_0408
+dxelowi,dxelowi,3,3,A,born of,,formula,,False,REM_0085 REM_0244 REM_0262
+slh,slh,3,3,A,priest (slh),,title,"Rilly 2003 II, p. 211",False,REM_0305 REM_0310 REM_0328
+tedxelo,tedxelo,3,3,A,born of,,formula,,False,REM_0214 REM_0312 REM_0510
+tolkte,tolktete tolktetel,3,3,A,Naga,,place,"Rilly 2003 II, p. 245; Rilly 2016 (UEE), p. 6",False,REM_0024 REM_0034 REM_0037
+xre,xr,3,3,A,meal,,noun,"Rilly 2003 II, p. 83; Rilly 2016 (UEE), p. 9",False,F_O_14 F_O_9 REM_0092
+yerikelowi,yerikelowi,3,2,A,begotten by,,formula,,False,REM_0211 REM_0301
+arette,arette,2,2,A,Harendotes (arette),,god,"Rilly 2003 II, p. 36",False,REM_0094 REM_0125
+athe,athe,2,2,A,bread and beer,,noun,"Rilly 2003 II, p. 48",False,Meroe_40 REM_0292
+berekel,berekel,2,2,A,begotten by,,formula,,False,REM_0051 REM_0052
+ktke,kdweli ktwe,2,2,A,Candace,,title,"Rilly 2003 II, p. 110; Rilly 2016 (UEE), p. 8",False,REM_1003 REM_1221
+lxte,lxte,2,2,A,give him or her,,verb,"Rilly 2016 (UEE), p. 7",False,REM_0045 REM_1001
+mnitke,mnitke mnitkel,2,2,A,mnitke (epithet built on Amun),,epithet,"Rilly 2003 II, p. 137",False,REM_0001 REM_0094
+pedeme,pedemeteleb pedemeteli,2,2,A,Primis (Qasr Ibrim or Amara),,place,"Rilly 2003 II, p. 166",False,REM_0129 REM_0325
+qebese,qebese,2,1,A,their,,function,"Rilly 2003 II, p. 181",False,REM_1003
+snptete,sneptete snptete,2,2,A,Napatan,,epithet,"Rilly 2003 II, p. 214",False,REM_0008 REM_0089
+tdxe,tdxe,2,2,A,born of,,formula,,False,REM_0101 REM_1001
+tdxlowi,tdxlowi,2,2,A,born of,,formula,,False,REM_0324 REM_0325
+tedlowi,tedlowi,2,2,A,born of,,formula,,False,REM_0275 Sh_15
+tedxeloi,tedxeloi,2,2,A,born of,,formula,,False,REM_0257 REM_0274
+teorikelowi,teorikelowi,2,2,A,begotten by,,formula,,False,REM_0222 REM_0248
+terikel,terikel,2,2,A,begotten by,,formula,,False,REM_0296 REM_0318
+tneyidmni,tneyidmni,2,2,A,Taneyidamani,,person,"Rilly 2003 II, p. 241",False,REM_0127 REM_1044_B
+xlbi,xlbi,2,2,A,bull,,noun,"Rilly 2003 II, p. 85; Rilly 2016 (UEE), p. 9",False,REM_0064 REM_0094
+yenmdelowi,yenmdelowi,2,2,A,nephew or niece of,,formula,,False,REM_0261 REM_0319
+yerikelo,yerikelo,2,2,A,begotten by,,formula,,False,REM_0098 REM_0509
+yetedxelo,yetedxelo,2,2,A,born of,,formula,,False,REM_0212 REM_0227
+yetemdelo,yetemdelo,2,2,A,nephew or niece of,,formula,,False,REM_0112 REM_0300
+yetmde,yetmde,2,2,A,nephew or niece,,noun,"Rilly 2003 II, p. 272",False,REM_0123 REM_0225
+amnbse,amnbsi,1,1,A,Amun of Pnubs,,god,"Rilly 2003 II, p. 24",False,REM_0010
+amnirense,amnirense,1,1,A,Amanirenas,,person,"Rilly 2016 (UEE), p. 8",False,REM_1003
+amnisxeto,amnisxetoqo,1,1,A,Amanishakheto,,person,"Rilly 2003 II, p. 26; Rilly 2016 (UEE), p. 8",False,REM_0055
+aqese,qese,1,1,A,his or her,,function,"Rilly 2003 II, p. 33; Rilly 2003 II, p. 184",False,Meroe_51
+arikxror,arikxrorqo,1,1,A,Arikankharor,,person,"Rilly 2003 II, p. 38",False,REM_0005
+arkxtni,arkxtni,1,1,A,Arikakahtani,,person,"Rilly 2003 II, p. 39",False,REM_0034
+arome,aromelitowi,1,1,A,Rome,,place,"Rilly 2003 II, p. 41",False,REM_0129
+berkelo,berkelo,1,1,A,begotten by,,formula,,False,REM_0121
+dxeleb,dxeleb,1,1,A,born of,,formula,,False,REM_1044_E
+dxelosi,dxelosi,1,1,A,born of,,formula,,False,REM_0248
+edxelowi,edxelowi,1,1,A,born of,,formula,,False,REM_0234
+erikelo,erikelo,1,1,A,begotten by,,formula,,False,REM_0520
+erikelowi,erikelowi,1,1,A,begotten by,,formula,,False,REM_0085
+mkdi,mkde,1,1,A,goddess,,noun,"Rilly 2003 II, p. 127; Rilly 2016 (UEE), p. 7",False,REM_1003
+mkedeke,mkedekel,1,1,A,Mkedeke,,god,"Rilly 2003 II, p. 128",False,REM_0084
+nbr,nbr,1,1,A,gold,,noun,"Rilly 2016 (UEE), p. 9",False,REM_0278
+oyetmdlowi,oyetmdlowi,1,1,A,nephew or niece of,,formula,,False,REM_0256
+rikelowi,rikelowi,1,1,A,begotten by,,formula,,False,REM_0284
+snkdxete,snkdxete,1,1,A,Shanakdakhete,,person,"Rilly 2003 II, p. 213; Rilly 2016 (UEE), p. 4",False,REM_0039
+sorkror,sorkror,1,1,A,Sherkaror,,person,"Rilly 2003 II, p. 217",False,REM_0084
+sye,syetelowi,1,1,A,Sai,,place,"Rilly 2003 II, p. 223",False,REM_0268
+tdxel,tdxel,1,1,A,born of,,formula,,False,REM_1001
+tdxelebkwi,tdxelebkwi,1,1,A,born of,,formula,,False,REM_0135
+tdxelo,tdxelo,1,1,A,born of,,formula,,False,REM_0132
+tedelowi,tedelowi,1,1,A,born of,,formula,,False,REM_0282
+tedxe,tedxe,1,1,A,born of,,formula,,False,REM_0220
+tedxellwi,tedxellwi,1,1,A,born of,,formula,,False,REM_0253
+tedxelow,tedxelow,1,1,A,born of,,formula,,False,REM_0533
+tedxeowi,tedxeowi,1,1,A,born of,,formula,,False,REM_0319
+tedxlebkwi,tedxlebkwi,1,1,A,born of,,formula,,False,REM_0264
+tedxlo,tedxlo,1,1,A,born of,,formula,,False,REM_0525
+tekelowi,tekelowi,1,1,A,begotten by,,formula,,False,REM_0129
+teoriikelowi,teoriikelowi,1,1,A,begotten by,,formula,,False,REM_0221
+terekelo,terekelo,1,1,A,begotten by,,formula,,False,REM_0323
+terielowi,terielowi,1,1,A,begotten by,,formula,,False,Sh_14
+terike,terike,1,1,A,begotten by,,formula,,False,REM_0505
+terikeliowi,terikeliowi,1,1,A,begotten by,,formula,,False,REM_0275
+terikell,terikell,1,1,A,begotten by,,formula,,False,REM_0312
+terikelwi,terikelwi,1,1,A,begotten by,,formula,,False,REM_0527
+terikeoliwi,terikeoliwi,1,1,A,begotten by,,formula,,False,REM_0209
+terikeowi,terikeowi,1,1,A,begotten by,,formula,,False,REM_0515
+terikselowi,terikselowi,1,1,A,begotten by,,formula,,False,Sh_10
+terilowi,terilowi,1,1,A,begotten by,,formula,,False,Sh_13
+terkelo,terkelo,1,1,A,begotten by,,formula,,False,REM_0282
+tre,tre,1,1,A,offer,,verb,"Rilly 2003 II, p. 246; Rilly 2016 (UEE), p. 8",False,REM_1044_B
+trikelo,trikelo,1,1,A,begotten by,,formula,,False,REM_0543
+ttne,ttne,1,1,A,official of the royal household (ttne),,title,"Rilly 2003 II, p. 248",False,REM_0406
+xrmdoye,xrmdoye,1,1,A,Kharamadoye,,person,"Rilly 2003 II, p. 87",False,REM_0094
+yedxeli,yedxeli,1,1,A,born of,,formula,,False,REM_0296
+yelxeleb,yelxeleb,1,1,A,born of,,formula,,False,REM_0346
+yemdelowi,yemdelowi,1,1,A,nephew or niece of,,formula,,False,REM_0275
+yer,yeritowi,1,1,A,milk,,noun,"Rilly 2003 II, p. 267; Rilly 2016 (UEE), p. 9",False,REM_0407
+yerikeelowi,yerikeelowi,1,1,A,begotten by,,formula,,False,REM_0224
+yerikeli,yerikeli,1,1,A,begotten by,,formula,,False,REM_0211
+yeriklowi,yeriklowi,1,1,A,begotten by,,formula,,False,REM_0296
+yetedxelowi,yetedxelowi,1,1,A,born of,,formula,,False,REM_1024
+yetekelo,yetekelo,1,1,A,begotten by,,formula,,False,REM_0089
+yeterikelo,yeterikelo,1,1,A,begotten by,,formula,,False,REM_0212
+yetmdlo,yetmdlo,1,1,A,nephew or niece of,,formula,,False,REM_0312
+yetmdolowi,yetmdolowi,1,1,A,nephew or niece of,,formula,,False,REM_0288
+yetmetl,yetmetl,1,1,A,nephew or niece of,,formula,,False,REM_0297
+ytmdelowi,ytmdelowi,1,1,A,nephew or niece of,,formula,,False,REM_0215
+xmlol,xblol xmlol xmlole xmloli xmlolili xmlolw,94,88,B,fine meal,,noun,"Rilly 2003 II, p. 86",False,Meroe_23 Meroe_24 Meroe_31 Meroe_37 Meroe_42 Meroe_46 REM_0059 REM_0129
+psxrkete,psxrkete,29,29,B,may you (gods) let this person eat,,blessing verb,,False,Meroe_40 REM_0129 REM_0202 REM_0206 REM_0210 REM_0211 REM_0218 REM_0224
+holkete,holkete,25,25,B,may you (gods) let this person present,,,,False,Meroe_23 Meroe_45 Meroe_46 REM_0050 REM_0059 REM_0129 REM_0210 REM_0216
+mlomrse,mlomrse mlomrtowi,24,24,B,native (mlomrse),,title,"Rilly 2003 II, p. 133",False,REM_0217 REM_0227 REM_0229 REM_0241 REM_0247 REM_0249 REM_0259 REM_0261
+psihte,psihte,24,23,B,may you (gods) let this person drink,,blessing verb,,False,REM_0225 REM_0227 REM_0250 REM_0263 REM_0270 REM_0279 REM_0290 REM_0294
+pholkete,pholkete,19,17,B,may you (gods) let this person present,,,,False,Meroe_37 REM_0060 REM_0211 REM_0222 REM_0231 REM_0252 REM_0264 REM_0272
+holkte,holkte,18,17,B,may you (gods) let this person present,,,,False,Meroe_31 Meroe_42 REM_0049 REM_0061 REM_0218 REM_0238 REM_0239 REM_0250
+psohte,psohte,18,17,B,may you (gods) let this person drink,,blessing verb,,False,REM_0224 REM_0233 REM_0239 REM_0240 REM_0262 REM_0264 REM_0271 REM_0275
+seb,seb sebto,18,6,B,and (?),,,,True,REM_0122 REM_0123 REM_1003 REM_1044_C REM_1044_D REM_1044_E
+psixrkete,psixrkete,17,17,B,may you (gods) let this person eat,,blessing verb,,False,REM_0133 REM_0134 REM_0204 REM_0217 REM_0227 REM_0234 REM_0257 REM_0263
+psohekete,psohekete,17,16,B,may you (gods) let this person drink,,blessing verb,,False,REM_0204 REM_0210 REM_0211 REM_0216 REM_0231 REM_0259 REM_0265 REM_0273
+psixrkte,psixrkte,14,14,B,may you (gods) let this person eat,,blessing verb,,False,REM_0085 REM_0250 REM_0279 REM_0290 REM_0305 REM_0316 REM_0318 REM_0319
+dole,dole dolek dolekw doli,13,12,B,dole (good quality?),,adjective,"Rilly 2003 II, p. 75",False,F_O_37 REM_0094 REM_0129 REM_0218 REM_0225 REM_0250 REM_0261 REM_0272
+ms,msse mstowi,13,9,B,Mash (sun god?),,god,"Rilly 2003 II, p. 143",False,REM_0237 REM_0238 REM_0244 REM_0250 REM_0256 REM_0260 REM_0269 REM_0294
+qoleb,qoleb,12,6,B,these,,function,"Rilly 2003 II, p. 187",False,F_O_5 REM_0111 REM_0408 REM_1003 REM_1044_B REM_1044_E
+qorene,qorene qorenel qorenelowi,12,11,B,qorene official,,title,"Rilly 2003 II, p. 191",False,REM_0088 REM_0089 REM_0100 REM_0111 REM_0122 REM_0129 REM_0237 REM_0238
+nsedoke,nsedoke nsedokel nsedokeli,11,11,B,fine offering,,noun,"Rilly 2003 II, p. 159",False,REM_0094 REM_0129 REM_0218 REM_0225 REM_0250 REM_0261 REM_0272 REM_0279
+pisihte,pisihte,11,10,B,may you (gods) let this person drink,,blessing verb,,False,REM_0208 REM_0213 REM_0238 REM_0248 REM_0258 REM_0300 REM_0301 REM_0307
+psihekete,psihekete,11,11,B,may you (gods) let this person drink,,blessing verb,,False,REM_0133 REM_0217 REM_0257 REM_0266 REM_0297 Sh_10 Sh_13 Sh_15
+xlhl,xlhl xlhle,10,10,B,great meal,,noun,"Rilly 2003 II, p. 85",False,REM_0212 REM_0229 REM_0237 REM_0259 REM_0261 REM_0279 REM_0284 REM_0289
+akine,akinetelebkwi akinetelo akinetelowi,9,6,B,Akine (northern Nubia),,place,"Rilly 2003 II, p. 20",False,REM_0229 REM_0247 REM_0277 REM_0278 REM_0287 REM_0521
+tebwe,tebwe tebwete tebwetel tebweteli,9,4,B,the Abaton (Biggeh),,place,"Rilly 2003 II, p. 230",False,REM_0101 REM_0123 REM_0247 REM_0407
+kene,kene,8,7,B,and (?),,function,"Rilly 2003 II, p. 106",True,F_O_10 F_O_11 F_O_6 F_O_7 F_O_8 F_O_9 REM_0101
+psoh,psoh,8,7,B,may you (gods) let this person drink,,blessing verb,,False,REM_0203 REM_0214 REM_0260 REM_0268 REM_0269 REM_0309 Sh_16
+wse,wse wsel,8,2,B,land,,noun,"Rilly 2003 II, p. 261",False,REM_0094 REM_1003
+aritene,aritene aritenel aritenelise,7,5,B,Aritene (divine name or epithet),,god,"Rilly 2003 II, p. 38",False,REM_0024 REM_0034 REM_0037 REM_0084 REM_0094
+pl,pl,7,2,B,lord or lady (pl),,noun,"Rilly 2003 II, p. 174",True,REM_0407 REM_1003
+psixr,psixr,7,7,B,may you (gods) let this person eat,,blessing verb,,False,REM_0269 REM_0292 REM_0303 REM_0309 REM_0322 REM_0513 Sh_12
+xrpxe,xrpxe xrpxel xrpxelw,7,2,B,command,,verb,"Rilly 2003 II, p. 87",False,REM_0094 REM_1003
+yesebohe,yesebohe yesebohetowi,7,4,B,"beloved of, or blessed by",,verb,"Rilly 2003 II, p. 270",False,REM_0094 REM_0407 REM_0409 Sh_3
+do,do dote,6,5,B,do (unit of weight),,noun,"Rilly 2003 II, p. 74",False,F_O_1 F_O_23 F_O_29 REM_0101 Sh_18
+mleyose,mlewose mleyose mloyose,6,6,B,mleyose (priestly title),,title,"Rilly 2003 II, p. 131",False,F_O_1 F_O_2 REM_0129 REM_0241 REM_0256 REM_0504
+mlowi,mlowi,6,5,B,health or beauty,,noun,"Rilly 2003 II, p. 134",False,REM_0007 REM_0008 REM_0087 REM_0327 Sh_6
+yed,yed,6,3,B,silver,,noun,"Rilly 2003 II, p. 266",False,REM_0081 REM_0094 REM_1003
+arbte,arbte,5,5,B,artaba (grain measure),,noun,"Rilly 2003 II, p. 34",True,B_O_3 F_O_1 F_O_14 F_O_3 F_O_7
+attx,atetx attx,5,5,B,offering (attx),,noun,"Rilly 2003 II, p. 52",True,REM_0087 REM_0089 REM_0137 REM_0214 Sh_14
+dkretri,dkretri dkrtri,5,5,B,dkretri (honorific),,title,"Rilly 2003 II, p. 73",False,REM_0087 REM_0229 REM_0277 REM_0324 REM_0329
+hrw,hrese hrw,5,2,B,north,,noun,"Rilly 2003 II, p. 93",False,REM_0094 REM_1044_E
+mdese,mdese mdesel medesel,5,3,B,descendant (of a god),,noun,"Rilly 2003 II, p. 120",False,REM_0034 REM_0084 REM_0094
+mno,mno mnose,5,3,B,Amun of Napata (Mno),,god,"Rilly 2003 II, p. 138",True,F_O_2 REM_1003 REM_1044_B
+nete,nete netese netesel,5,4,B,father or divine gift,,noun,"Rilly 2003 II, p. 153",False,F_O_17 REM_1003 REM_1044_C REM_1044_D
+pisixr,pisixr,5,5,B,may you (gods) let this person eat,,blessing verb,,False,REM_0208 REM_0258 REM_0294 REM_0307 REM_0522
+pisixrkte,pisixrkte,5,5,B,may you (gods) let this person eat,,blessing verb,,False,REM_0208 REM_0238 REM_0300 REM_0327 REM_0332
+psohete,psohete,5,5,B,may you (gods) let this person drink,,blessing verb,,False,REM_0207 REM_0209 REM_0288 REM_0293 REM_0528
+ptroti,ptroti ptrotise,5,5,B,Lord (ptroti),,god,"Rilly 2003 II, p. 178",False,REM_0101 REM_0102 REM_0103 REM_0268 Sh_14
+ssimete,ssim?etelowi ssimete,5,5,B,ssimete (temple office),,title,"Rilly 2003 II, p. 220",False,REM_0085 REM_0129 REM_0131 REM_0278 REM_0504
+womnith,womneth womnith,5,5,B,chief priest of Amun,,title,"Rilly 2003 II, p. 259",False,REM_0044 REM_0097 REM_0247 REM_0272 REM_0275
+yemoqe,emoq emoqe yemoqe,5,1,B,belongings,,noun,"Rilly 2020 (Dotawo 7), p. 49",False,REM_1003
+yerki,erk ertd werk yerki,5,3,B,take or enslave,,verb,"Rilly 2003 II, p. 269; Rilly 2020 (Dotawo 7), p. 42",False,REM_1003 REM_1044_B REM_1044_E
+yeso,tiso yeso,5,5,B,made by,,verb,"Rilly 2003 II, p. 271",False,REM_0095 REM_0096 REM_0116 REM_0121 REM_0123
+atepedemo,atepedemo atepedemoleb,4,4,B,"atepedemo (title, perhaps linked to Primis)",,title,"Rilly 2003 II, p. 47",True,REM_0227 REM_0268 REM_0287 REM_0290
+medo,medo,4,4,B,"medo (title, clergy of Amanap)",,title,"Rilly 2003 II, p. 122",False,REM_0305 REM_0538 Sh_12 Sh_6
+mreperi,mreperi,4,4,B,official of the royal household (mreperi),,title,"Rilly 2003 II, p. 142",False,REM_0217 REM_0249 REM_0253 REM_0328
+mt,mt mttowi,4,4,B,Mut,,god,"Rilly 2003 II, p. 146",False,REM_0269 REM_1001 REM_1044_B REM_1221
+mtr,mtr,4,1,B,frontier,,noun,"Rilly 2003 II, p. 149",False,REM_0094
+penn,penn,4,2,B,"year, or rising of a star",,noun,"Rilly 2003 II, p. 169",False,REM_0089 REM_0094
+pisohekete,pisohekete,4,3,B,may you (gods) let this person drink,,blessing verb,,False,REM_0281 REM_0314 REM_0315
+pisohte,pisohte,4,4,B,may you (gods) let this person drink,,blessing verb,,False,REM_0234 REM_0236 REM_0294 REM_0308
+psholkete,psholkete,4,4,B,may you (gods) let this person present,,blessing verb,,False,REM_0240 REM_0271 REM_0288 REM_0295
+psixrbxekete,psixrbxekete,4,4,B,may you (gods) let them eat,,blessing verb,,False,REM_0228 REM_0229 REM_0242 REM_0255
+psohe,psohe,4,4,B,may you (gods) let this person drink,,,,False,Meroe_24 REM_0221 REM_0291 REM_0527
+psxrkte,psxrkte,4,4,B,may you (gods) let this person eat,,blessing verb,,False,REM_0239 REM_0262 REM_0278 REM_0317
+simlo,simlotelo simlotelowi,4,4,B,Simlo (Qasr Ibrim?),,place,"Rilly 2003 II, p. 208",False,REM_0217 REM_0238 REM_0292 REM_0332
+sor,sor sorse,4,3,B,book,,noun,"Rilly 2003 II, p. 217",False,REM_0089 REM_1044_B REM_1044_C
+tmot,tmot,4,2,B,indeed,,function,"Rilly 2003 II, p. 242",False,REM_0094 REM_1003
+wetrri,qetrri wetrri,4,3,B,life-giver,,epithet,"Rilly 2003 II, p. 253",False,REM_0085 REM_0129 REM_0504
+yihekete,yihekete,4,4,B,may you (gods) let this person drink,,blessing verb,,False,REM_0129 REM_0136 REM_0253 REM_0502
+yireqe,ireqw yereqe yireqw,4,2,B,south,,noun,"Rilly 2003 II, p. 274",False,REM_0028 REM_0094
+bqo,bqo bqok bqol,3,1,B,control (a territory),,verb,"Rilly 2003 II, p. 63",False,REM_0094
+ksbne,ksbne,3,3,B,ksbne (eternally renewed?),,epithet,"Rilly 2003 II, p. 110",False,REM_0111 REM_0122 REM_0123
+mesen,mesen mesenli,3,2,B,senior priest (mesen),,title,"Rilly 2003 II, p. 123",True,REM_0305 REM_0534
+mkesxe,mkesxe,3,3,B,senior priest (mkesxe),,title,"Rilly 2003 II, p. 129",False,REM_0241 REM_0244 REM_0269
+mleke,mleke,3,3,B,priest of Mash (mleke),,title,"Rilly 2003 II, p. 130",True,REM_0237 REM_0238 REM_0294
+mse,mse,3,2,B,child or son,,noun,"Rilly 2003 II, p. 144",False,REM_1044_B REM_1044_D
+mtese,mteto,3,1,B,dependant (mtese),,noun,"Rilly 2003 II, p. 147",False,REM_0247
+nk,nk nkli nkto,3,3,B,nk (high office),,title,"Rilly 2003 II, p. 155",False,REM_0247 REM_0282 REM_1003
+ntki,ntke ntki,3,3,B,strength,,noun,"Rilly 2003 II, p. 161",False,REM_0015 REM_0016 REM_0018
+phol,phol,3,3,B,may you (gods) let this person present,,blessing verb,,False,Meroe_24 REM_0214 REM_1044_D
+pisixrkete,pisixrkete,3,3,B,may you (gods) let this person eat,,,,False,REM_0130 REM_0314 REM_1024
+psitxkete,psitxkete,3,3,B,may you (gods) let this person present,,,,False,REM_0087 REM_0289 REM_0535
+psohebxekete,psohebxekete,3,3,B,may you (gods) let them drink,,blessing verb,,False,REM_0206 REM_0229 REM_0242
+sxi,sxi,3,3,B,small or young,,adjective,"Rilly 2003 II, p. 208",False,REM_0114 REM_0116 REM_0117
+temey,temey temeyli temeyyes,3,1,B,temey (a hostile people?),,noun,"Rilly 2003 II, p. 232",False,REM_0094
+wetneyineqeli,qetneyineli wetneyineqeli,3,3,B,powerful one,,epithet,"Rilly 2003 II, p. 252",False,REM_0085 REM_0133 REM_0504
+wkbte,kbbte wkbte,3,2,B,seize,,verb,"Rilly 2020 (Dotawo 7), p. 49",False,REM_0094 REM_1003
+womnise,womnise,3,3,B,priest of Amun,,title,"Rilly 2003 II, p. 258",False,REM_0129 REM_0254 REM_0277
+wosqer,wosqer wosqerlo,3,3,B,servant of Isis (wosqer),,title,"Rilly 2003 II, p. 260",True,REM_0102 REM_0109 REM_0111
+yetxkese,yetxkese,3,2,B,may you (gods) let this person present,,blessing verb,,False,REM_0261 Sh_19
+yixrkete,yixrkete,3,3,B,may you (gods) let this person eat,,blessing verb,,False,REM_0136 REM_0253 REM_0529
+hlite,hlitetelowi,2,1,B,Hlite,,place,"Rilly 2003 II, p. 92",True,REM_0129
+holbxekete,holbxekete,2,2,B,may you (gods) let them present,,blessing verb,,False,REM_0229 REM_0242
+holbxte,holbxte,2,2,B,may you (gods) let them present,,blessing verb,,False,REM_0237 REM_0267
+holkese,holkese,2,2,B,may you (gods) let this person present,,blessing verb,,False,REM_0261 REM_0284
+holketese,holketese,2,2,B,may you (gods) let this person present,,,,False,REM_0129 REM_0233
+mdek,mdek,2,2,B,priest (mdek),,title,"Rilly 2003 II, p. 119",False,REM_0269 REM_0288
+mene,menetel menetelowi,2,2,B,Mene,,place,"Rilly 2003 II, p. 122",True,B_O_3 REM_0518
+nmlo,nmlolo nmlotelo,2,2,B,Nmlo,,place,"Rilly 2003 II, p. 156",True,REM_0328 REM_0544
+ntk,ntkl ntkte,2,2,B,strong,,adjective,"Rilly 2003 II, p. 160",False,REM_1044_B REM_1044_D
+pqrtr,pkrtrl pqrtrlo,2,2,B,great prince,,title,"Rilly 2003 II, p. 177",False,REM_0005 REM_0078
+psihekese,psihekese,2,2,B,may you (gods) let this person drink,,blessing verb,,False,REM_0261 Sh_19
+psixrbxte,psixrbxte,2,2,B,may you (gods) let them eat,,blessing verb,,False,REM_0237 REM_0267
+psixrkese,psixrkese,2,2,B,may you (gods) let this person eat,,blessing verb,,False,REM_0261 Sh_19
+psoheto,psoheto,2,2,B,may you (gods) let this person drink,,blessing verb,,False,REM_0222 REM_0251
+psxr,psxr,2,2,B,may you (gods) let this person eat,,blessing verb,,False,REM_0203 Sh_16
+qorenelh,qorenelh qorenelhlo,2,2,B,great qorene official,,title,"Rilly 2003 II, p. 191",False,REM_0521 Sh_3
+qoresem,qoresem qoresemleb,2,2,B,royal spouse,,title,"Rilly 2003 II, p. 192",False,REM_0089 REM_0217
+sdose,sdosetel sdoseteleb,2,2,B,Sdose,,place,"Rilly 2003 II, p. 200",True,REM_0129 REM_0256
+sete,seteli setelowi,2,2,B,father,,noun,"Rilly 2003 II, p. 207",False,REM_0309 REM_0528
+ss,ss ssleb,2,2,B,child or old person,,noun,"Rilly 2003 II, p. 220",False,REM_0094 REM_1044_C
+tketore,tketorete tketoreteleb,2,2,B,Tketore,,place,"Rilly 2003 II, p. 238",True,REM_0129 REM_0504
+wido,wido,2,1,B,wido (unclear particle),,function,"Rilly 2003 II, p. 256",False,REM_0094
+yixrkte,yixrkte,2,2,B,may you (gods) let this person eat,,blessing verb,,False,REM_0301 REM_0509
+ase,ase,1,1,B,girl,,noun,"Rilly 2003 II, p. 43",False,REM_0408
+beqe,beqetelo,1,1,B,Beqe (Qubban?),,place,"Rilly 2003 II, p. 59",True,REM_0510
+bsiheto,bsiheto,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0201
+bsxrto,bsxrto,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0201
+dltbqo,dltbqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0503
+nob,nob,1,1,B,Nubian or slave,,noun,"Rilly 2003 II, p. 157; Rilly 2016 (UEE), p. 9",False,REM_0075
+peishekete,peishekete,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0545
+pesixrkete,pesixrkete,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0296
+pholb,pholb,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0292
+pholbxte,pholbxte,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0264
+pisih,pisih,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0310
+pisihbxte,pisihbxte,1,1,B,may you (gods) let them drink,,blessing verb,,False,REM_0267
+pisihekete,pisihekete,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_1024
+pisixrke,pisixrke,1,1,B,may you (gods) let this person eat,,blessing verb,,False,Sh_13
+pisixrketese,pisixrketese,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0537
+pisixrto,pisixrto,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0527
+pisoh,pisoh,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0212
+pisxrkte,pisxrkte,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0524
+pke,pki,1,1,B,favour or protection,,noun,"Rilly 2003 II, p. 173",False,REM_0101
+psehte,psehte,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0087
+psih,psih,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0317
+psihebxte,psihebxte,1,1,B,may you (gods) let them drink,,blessing verb,,False,Sh_12
+psihete,psihete,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0278
+psixrb,psixrb,1,1,B,may you (gods) let them eat,,blessing verb,,False,Sh_14
+psixrbke,psixrbke,1,1,B,may you (gods) let them eat,,blessing verb,,False,REM_0304
+psixrk,psixrk,1,1,B,may you (gods) let this person eat,,blessing verb,,False,Sh_3
+psixrke,psixrke,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0283
+psixrto,psixrto,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0251
+psohebhte,psohebhte,1,1,B,may you (gods) let them drink,,blessing verb,,False,REM_0299
+psohebxekese,psohebxekese,1,1,B,may you (gods) let them drink,,blessing verb,,False,REM_0215
+psohebxeketese,psohebxeketese,1,1,B,may you (gods) let them drink,,blessing verb,,False,REM_0131
+psohekte,psohekte,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0299
+psohetese,psohetese,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0517
+pstxke,pstxke,1,1,B,may you (gods) let this person present,,blessing verb,,False,REM_0284
+psxrbxte,psxrbxte,1,1,B,may you (gods) let them eat,,blessing verb,,False,REM_0245
+psxrk,psxrk,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0288
+psxrke,psxrke,1,1,B,may you (gods) let this person eat,,blessing verb,,False,Meroe_24
+psxrketese,psxrketese,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0209
+psxrkse,psxrkse,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0284
+pxrkte,pxrkte,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0330
+sekesekine,sekesekine,1,1,B,sekesekine (title),,title,"Rilly 2003 II, p. 203",False,REM_0278
+snmdese,snemdese,1,1,B,official of the viceroy (snmdese),,title,"Rilly 2003 II, p. 214",False,REM_0279
+tbqo,tbqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0247
+tdemdese,tdemdeselo,1,1,B,tdemdese (title),,title,"Rilly 2003 II, p. 228",True,REM_0520
+tmitebqo,tmitebqo,1,1,B,high administrator (tbqo),,title,"Rilly 2003 II, p. 227",False,REM_0541
+tmne,tmnetelo,1,1,B,Tmne,,place,"Rilly 2003 II, p. 241",False,REM_0247
+tr,tr,1,1,B,great,,adjective,"Rilly 2003 II, p. 246",False,F_O_1
+wte,wtelo,1,1,B,divine gift (wte),,noun,"Rilly 2003 II, p. 262",False,Meroe_14
+wyekite,wyekite,1,1,B,wyekite (title),,title,"Rilly 2003 II, p. 263",False,REM_0406
+xs,xstowi,1,1,B,Khonsu,,god,"Rilly 2003 II, p. 89",False,REM_0269
+yerwdode,yerwdodetel,1,1,B,Yerwdode,,place,"Rilly 2003 II, p. 270",True,REM_0227
+yetxbxekete,yetxbxekete,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0229
+yetxkete,yetxkete,1,1,B,may you (gods) let this person present,,blessing verb,,False,REM_0259
+yexrbxeketese,yexrbxeketese,1,1,B,may you (gods) let them eat,,blessing verb,,False,REM_0131
+yexrkete,yexrkete,1,1,B,may you (gods) let this person eat,,blessing verb,,False,REM_0270
+yihte,yihte,1,1,B,may you (gods) let this person drink,,blessing verb,,False,REM_0218
+yitkb,yitkb,1,1,B,may you (gods) let them present,,blessing verb,,False,REM_0135
+yixrb,yixrb,1,1,B,may you (gods) let them eat,,blessing verb,,False,REM_0135
+pro,pro,4,3,D,,noun/adjective,,context only; model score 0.703; second choice verb,False,REM_0094 REM_0103 REM_1039
+pso,pso psolowi,3,3,D,,noun/adjective,,context only; model score 0.743; second choice title,False,REM_0326 REM_0526 REM_0536
+asy,asy,2,2,D,,noun/adjective,,context only; model score 0.727; second choice deity,False,REM_0094 REM_0101
+bekeme,bekemetelo,2,2,D,,place,,context only; model score 0.818; second choice title,False,REM_0106 REM_0107
+kror,kror,2,2,D,,title or personal name,,context only; model score 0.822; second choice place,False,REM_0088 REM_0297
+xrpxl,xrpxl,2,2,D,,title or personal name,,context only; model score 0.726; second choice noun/adjective,False,REM_0503 REM_1003
+bekemete,bekemete,1,1,D,,place,,context only; model score 0.818; second choice title,False,REM_0098
+doke,doke,1,1,D,,title or personal name,,context only; model score 0.922; second choice deity,False,Meroe_23
+krorl,krorl,1,1,D,,title or personal name,,context only; model score 0.822; second choice place,False,REM_0089
+sotnkel,sotnkel,1,1,D,,place,,context only; model score 0.752; second choice title,False,REM_0247
+tewineye,tewineye,1,1,D,,title or personal name,,context only; model score 0.727; second choice noun/adjective,False,REM_0544
+xrpxli,xrpxli,1,1,D,,title or personal name,,context only; model score 0.726; second choice noun/adjective,False,REM_0325
+li,li lito,14,14,U,,,,,False,B_O_2 F_O_10 F_O_11 F_O_12 F_O_14 F_O_18 F_O_19 F_O_28
+se,se,12,11,U,,,,,False,F_O_25 F_O_27 F_O_37 REM_0045 REM_0094 REM_0217 REM_0300 REM_0312
+te,te,12,12,U,,,,,False,F_O_18 F_O_27 F_O_8 REM_0125 REM_0126 REM_0214 REM_0243 REM_0260
+lw,lw,10,5,U,,,,,False,F_O_16 F_O_24 REM_0094 REM_0101 REM_0111
+ye,ye,8,8,U,,,,,False,Meroe_38 REM_0089 REM_0111 REM_0117 REM_0129 REM_0408 REM_0528 REM_0544
+ke,ke kelo kelowi,7,7,U,,,,,False,D_O_1 F_O_28 Meroe_47 REM_0088 REM_0505 REM_0524 REM_1003
+kek,kek,6,3,U,,,,,False,REM_0075 REM_1044_B REM_1044_C
+kete,kete,5,4,U,,,blessing verb,,False,REM_0291 REM_0321 REM_0410 REM_0519
+mde,mde mde? mdelo mdetebkwi mdetowi,5,5,U,,,,,False,B_O_3 REM_0122 REM_0227 REM_0304 REM_0324
+xe,xe xelowi,5,3,U,,,,,False,REM_0101 REM_0221 REM_1003
+aro,aro aroselowi,4,4,U,,,,,False,REM_0241 REM_0407 REM_1003 REM_1044_B
+arseli,ar?seli arseli,4,1,U,,,,,False,REM_1003
+e,???e e,4,4,U,,,,,False,B_O_6 Meroe_42 REM_0045 REM_0093
+hol,hol,4,4,U,,,blessing verb,,False,REM_0230 REM_0309 REM_0315 REM_0519
+i,i,4,4,U,,,,,False,REM_0088 REM_0302 REM_0501 REM_1039
+k,k,4,3,U,,,,,False,REM_0088 REM_0541 REM_1044_B
+me,me,4,4,U,,,,,False,F_O_19 F_O_36 REM_0508 REM_0524
+pe,pe,4,4,U,,,,,False,B_O_6 D_O_1 REM_0329 REM_1039
+t,t,4,3,U,,,,,False,REM_0101 REM_0127 REM_0410
+w,w w?,4,4,U,,,,,False,B_O_3 REM_0074 REM_0126 REM_1044_C
+x,x,4,4,U,,,,,False,F_O_12 F_O_25 REM_0074 REM_0521
+y,y,4,3,U,,,,,False,B_O_6 REM_0346 REM_0526
+yinnidte,yinnidte,4,1,U,,,,,False,REM_1001
+yo,yo yoto,4,4,U,,,,,False,F_O_22 REM_0094 REM_0406 REM_1044_D
+ytkide,ytkidetowi,4,1,U,,,,,False,REM_0407
+adxite,adxite,3,1,U,,,,,False,REM_1003
+aleqese,al?eqese aleqese,3,3,U,,,,,False,Meroe_14 REM_0075 REM_1044_B
+atohe,atohe,3,3,U,,,,,False,Meroe_34 REM_0268 Sh_14
+be,be,3,3,U,,,,,False,REM_0021 REM_0312 Sh_18
+d,d,3,3,U,,,,,False,F_O_24 REM_0524 REM_1003
+ekete,ekete ekete?,3,2,U,,,,,False,REM_0412 REM_1039
+elxte,elxte,3,3,U,,,blessing verb,,False,Meroe_27 Meroe_28 REM_0543
+ihlh,ihlhto,3,3,U,,,,,False,REM_1044_B REM_1044_C REM_1044_E
+ketese,ketese,3,2,U,,,,,False,Meroe_24 REM_0410
+krtedse,krtedse,3,2,U,,,,,False,REM_1003 REM_1044_E
+kttre,kttre kttrelowi,3,2,U,,,,,False,REM_0044 REM_0503
+leb,leb,3,3,U,,,,,False,REM_1003 REM_1044_B REM_1044_E
+lo,lo lolo,3,2,U,,,,,False,REM_0324 REM_0412
+lx,lx lxlowi,3,3,U,,,,,False,D_O_1 REM_0410 REM_0507
+mx,mx,3,3,U,,,,,False,REM_0137 REM_0311 REM_0515
+o,o,3,2,U,,,,,False,REM_0243 REM_0544
+plw,plw,3,2,U,,,,,False,REM_0094 REM_1044_E
+pste,pste,3,3,U,,,blessing verb,,False,REM_0277 REM_0311 REM_0324
+qesewi,qesewi,3,2,U,,,,,False,REM_0074 REM_0406
+si,si,3,3,U,,,,,False,REM_0054 REM_0249 REM_0300
+tbo,tbo,3,3,U,,,,,False,REM_0101 REM_0123 REM_0247
+teqride,teqride,3,3,U,,,,,False,REM_0408 REM_0409 REM_0410
+tese,tese,3,2,U,,,,,False,Meroe_24 REM_0528
+tni,tni,3,3,U,,,,,False,REM_0132 REM_0219 REM_0289
+to,to,3,3,U,,,,,False,REM_0283 REM_0311 REM_0406
+wwikewi,wwikewi,3,1,U,,,,,False,REM_1003
+xrpxlke,xrpxl?ke xrpxlke,3,1,U,,,,,False,REM_1003
+yidotedikte,yidotedikte,3,3,U,,,,,False,REM_0218 REM_0227 REM_0278
+ypneseni,ypneseni,3,1,U,,,,,False,REM_0408
+abelte,abelte,2,1,U,,,,,False,F_O_1
+ad,ad adlito,2,2,U,,,,,False,REM_0104 REM_0113
+adblelx,adblelx,2,1,U,,,,,False,REM_1003
+adblelxe,adblelxe,2,1,U,,,,,False,REM_1003
+adeqe,adeqe,2,2,U,,,,,False,F_O_1 F_O_6
+adereke,adereke,2,1,U,,,,,False,REM_0094
+adol,adol,2,2,U,,,,,False,REM_0284 REM_1044_B
+ahrrb,ah?rrb ahrrb?,2,1,U,,,,,False,REM_0521
+aloh,aloh,2,2,U,,,,,False,F_O_1 F_O_4
+ameri,ameri,2,2,U,,,,,False,REM_1044_B REM_1044_D
+amoke,amoke,2,2,U,,,,,False,REM_0247 REM_0259
+aqedise,aqedise,2,2,U,,,,,False,REM_0023 REM_1044_B
+arresese,arresese,2,1,U,,,,,False,REM_1003
+aso,aso,2,2,U,,,,,False,Meroe_25 REM_0125
+atbe,atbe,2,1,U,,,,,False,REM_1003
+atos,atos,2,2,U,,,,,False,REM_0267 REM_0289
+axnewitw,axnewitw,2,1,U,,,,,False,REM_0407
+axro,axro,2,2,U,,,,,False,REM_0092 REM_1003
+b,b,2,2,U,,,,,False,REM_0243 REM_0544
+berwi,berwi,2,2,U,,,,,False,REM_0095 REM_0122
+bhemi,bhemi,2,1,U,,,,,False,REM_0094
+bi,bi,2,2,U,,,,,False,D_O_1 REM_0127
+bke,bkelo,2,2,U,,,,,False,REM_0051 REM_0052
+brtoye,brtoye,2,2,U,,,,,False,REM_0251 REM_0544
+dd,dd,2,2,U,,,,,False,REM_1003 REM_1044_B
+dete,dete,2,1,U,,,,,False,REM_0094
+di,dilowi dito,2,2,U,,,,,False,REM_0112 REM_0524
+dikte,dikte,2,2,U,,,,,False,REM_0225 REM_0300
+dk,dk dktelitowi,2,2,U,,,,,False,REM_0094 REM_0518
+dxe,dxe,2,2,U,,,,,False,REM_0094 REM_0103
+edkete,edkete,2,1,U,,,,,False,REM_1044_C
+ekte,ekte,2,1,U,,,,,False,REM_1003
+elx,elx,2,2,U,,,,,False,Meroe_27 REM_1044_B
+enoqe,enoqe,2,1,U,,,,,False,REM_1003
+epxwne,epxwne,2,1,U,,,,,False,REM_1044_B
+eqesewit,eqesewit eqesewit?,2,1,U,,,,,False,REM_1003
+eqetipxe,eqetipxe,2,1,U,,,,,False,REM_1044_B
+eqetxne,eqetxne,2,1,U,,,,,False,REM_1003
+eretese,eretese,2,1,U,,,,,False,REM_1044_C
+esebe,esebe,2,2,U,,,,,False,REM_1044_B REM_1044_E
+hlkte,hlkte,2,2,U,,,blessing verb,,False,REM_0301 REM_0305
+holk,holk,2,2,U,,,,,False,REM_1044_C REM_1044_E
+iple,ipleto,2,2,U,,,,,False,REM_0075 REM_1044_C
+iplte,iplte,2,2,U,,,blessing verb,,False,REM_0301 REM_1044_B
+irx,irx irxto,2,2,U,,,,,False,REM_1039 REM_1044_C
+irxxi,irxxi,2,1,U,,,,,False,REM_1003
+kk,kk kk?,2,2,U,,,,,False,REM_0092 REM_1039
+krteli,krteli,2,1,U,,,,,False,REM_1003
+lhl,lhl,2,2,U,,,,,False,REM_0087 REM_0089
+mdemde,mdemdetebkwi mdemdeto,2,2,U,,,,,False,REM_0089 REM_0229
+mkt,mkt,2,2,U,,,,,False,REM_0094 REM_1001
+mlole,mlole,2,2,U,,,,,False,REM_0089 Sh_14
+mn,mn mntowi,2,2,U,,,,,False,F_O_1 REM_0244
+mr,mr mrselo,2,2,U,,,,,False,B_O_2 REM_0324
+mrm,mrm,2,1,U,,,,,False,REM_1044_B
+mrmrlw,mrmrlw,2,1,U,,,,,False,REM_1044_C
+mseqorose,mseqorose,2,2,U,,,,,False,REM_0291 REM_0332
+mso,mso,2,2,U,,,,,False,REM_0259 REM_0270
+msqorose,msqorose,2,1,U,,,,,False,REM_0503
+mtm,mtmtelowi,2,2,U,,,,,False,REM_0272 REM_0275
+nle,nle,2,2,U,,,,,False,REM_0094 REM_1003
+notete,notete,2,2,U,,,,,False,REM_0023 REM_0037
+nxbres,nxbres,2,1,U,,,,,False,REM_0094
+p,p,2,2,U,,,blessing verb,,False,REM_0073 REM_0542
+pdhose,pdhose,2,1,U,,,,,False,REM_0094
+pidelke,pidelke,2,1,U,,,,,False,REM_1003
+pilqoyte,pilqoyte,2,1,U,,,,,False,REM_0094
+pisitxkte,pisitxkte,2,2,U,,,,,False,REM_0236 REM_0327
+psi,psi,2,2,U,,,blessing verb,,False,REM_0297 REM_0528
+pteno,pteno,2,1,U,,,,,False,REM_1044_B
+ptpotekye,ptpotekye,2,1,U,,,,,False,REM_0094
+qeper,qeper,2,2,U,,,,,False,REM_1003 REM_1044_B
+qomlise,qomlise,2,2,U,,,,,False,REM_0023 REM_0037
+qoredek,qoredeklo,2,2,U,,,,,False,REM_0247 REM_0520
+qoresemle,qoresemle,2,2,U,,,,,False,REM_0057 REM_0247
+qoreyi,qoreyi,2,2,U,,,,,False,REM_0094 REM_1003
+re,re,2,2,U,,,,,False,B_O_3 REM_0112
+rte,rte,2,2,U,,,,,False,REM_1044_C REM_1044_D
+sber,sber,2,1,U,,,,,False,REM_1044_B
+sebl,sebl,2,1,U,,,,,False,REM_1044_C
+sebwi,sebwi,2,1,U,,,,,False,REM_1003
+semeti,semeti,2,2,U,,,,,False,REM_0116 REM_0117
+senbote,senbote,2,1,U,,,,,False,REM_1044_C
+skte,skte,2,1,U,,,,,False,REM_1003
+sl,sl sl?,2,2,U,,,,,False,REM_1221 Sh_18
+so,so,2,2,U,,,,,False,REM_0311 REM_0546
+sqorose,sqorose,2,2,U,,,,,False,REM_1044_B REM_1044_C
+sqteseneli,s?qteseneli,2,1,U,,,,,False,REM_1003
+swido,s?wido swido,2,1,U,,,,,False,REM_1003
+tbi,tbi,2,2,U,,,,,False,REM_1044_B REM_1044_C
+tbrete,tbrete,2,1,U,,,,,False,REM_1003
+tenekelxe,tenekelxe,2,1,U,,,,,False,REM_1003
+teperet,teperet,2,2,U,,,,,False,B_O_1 F_O_1
+tepke,tepke,2,1,U,,,,,False,REM_0094
+ti,ti,2,1,U,,,,,False,REM_0101
+tkt,tkt,2,1,U,,,,,False,REM_1003
+tlte,tlte,2,1,U,,,,,False,REM_0094
+tmi,tmi tmitelowi,2,2,U,,,,,False,REM_0101 REM_0532
+tnr,tnr,2,2,U,,,,,False,F_O_20 REM_0503
+tqnel,tqnel,2,2,U,,,,,False,REM_1044_B REM_1044_E
+tx,tx,2,1,U,,,,,False,REM_0094
+txneyi,txneyi,2,1,U,,,,,False,REM_0094
+ty,ty,2,2,U,,,,,False,B_O_3 D_O_1
+wese,wese,2,2,U,,,,,False,REM_0094 REM_0101
+wete,wete,2,2,U,,,,,False,D_O_1 REM_0097
+wlbrte,wlbrte wlbrte?,2,1,U,,,,,False,REM_1003
+xi,xi,2,2,U,,,,,False,REM_0093 REM_1003
+xm,xm xmlo,2,2,U,,,,,False,REM_0245 REM_0305
+xrpxesemlol,xrpxesemlol,2,1,U,,,,,False,REM_1044_E
+yedet,yedet,2,1,U,,,,,False,REM_0094
+yedo,yedo,2,2,U,,,,,False,F_O_35 REM_1003
+yermlolw,yermlolw,2,2,U,,,,,False,REM_0059 REM_0060
+yibxebseni,yibxebseni,2,1,U,,,,,False,REM_0408
+yidote,yidote,2,2,U,,,,,False,REM_0225 REM_0300
+yitetbxte,yitetbxte,2,2,U,,,,,False,REM_0003 REM_0004
+yntke,yntke,2,2,U,,,,,False,REM_0102 REM_0111
+ywi,ywi ywito,2,2,U,,,,,False,REM_0094 REM_0407
+1tepede,1tepede,1,1,U,,,,,False,REM_1044_B
+3apette,3apette,1,1,U,,,,,False,REM_1044_B
+3ipx,3ipxto,1,1,U,,,,,False,REM_1044_D
+3timhe,3timhe,1,1,U,,,,,False,REM_1044_B
+4nekw,4nekw,1,1,U,,,,,False,REM_0089
+5ipx,5ipxto,1,1,U,,,,,False,REM_1044_D
+8ipx,8ipxto,1,1,U,,,,,False,REM_1044_D
+a,a,1,1,U,,,,,False,Sh_17
+a1626,a1626?,1,1,U,,,,,False,REM_1003
+abekb,abekb,1,1,U,,,,,False,REM_1003
+abel,abel,1,1,U,,,,,False,F_O_16
+abenb,abenbto,1,1,U,,,,,False,REM_0075
+abenbidpetewi,abenbidpetewi,1,1,U,,,,,False,REM_1044_B
+abenbk,abenbk,1,1,U,,,,,False,REM_1044_B
+abet,abet,1,1,U,,,,,False,F_O_5
+abhlh,abhlh,1,1,U,,,,,False,F_O_21
+abinte,abinte,1,1,U,,,,,False,F_O_10
+able,able,1,1,U,,,,,False,REM_0094
+abrik,abrik,1,1,U,,,,,False,REM_1003
+abrselikede,abrselikedeto,1,1,U,,,,,False,REM_0092
+abso,abs?olowi,1,1,U,,,,,False,REM_0278
+abwose,abwose,1,1,U,,,,,False,F_O_1
+abxrtke,abxrtkelowi,1,1,U,,,,,False,REM_0202
+adbiteli,adbiteli,1,1,U,,,,,False,REM_1044_C
+adblit,adblit,1,1,U,,,,,False,REM_0089
+adbwi,adbwi,1,1,U,,,,,False,REM_0092
+adbwseli,adbwseli,1,1,U,,,,,False,REM_1044_C
+ademeqo,ademeqolowi,1,1,U,,,,,False,REM_0085
+ado,ado,1,1,U,,,,,False,REM_0094
+adobesel,adobesel,1,1,U,,,,,False,REM_1044_D
+adonilikete,adonilikete,1,1,U,,,,,False,REM_0094
+adosebosewi,adosebosewi,1,1,U,,,,,False,REM_1044_C
+adtwi,adtwi,1,1,U,,,,,False,REM_1044_B
+adxblose,adxblose,1,1,U,,,,,False,F_O_2
+ahod,ahodtelo,1,1,U,,,,,False,REM_0521
+ahotoneqorte,ahotoneqorte,1,1,U,,,,,False,REM_1044_E
+akene,akene,1,1,U,,,,,False,REM_0101
+akilikw,akilikw,1,1,U,,,,,False,REM_0521
+akilopkri,akilopkri,1,1,U,,,,,False,REM_0129
+akinidd,akinidd,1,1,U,,,,,False,REM_1003
+akiniddq,akiniddq,1,1,U,,,,,False,REM_1003
+akitk,akitkto,1,1,U,,,,,False,REM_1044_E
+akw,akw,1,1,U,,,,,False,REM_0247
+al,alto,1,1,U,,,,,False,REM_0284
+aleket,alekettelowi,1,1,U,,,,,False,REM_0503
+alex,alex,1,1,U,,,,,False,REM_0410
+allebso,allebso,1,1,U,,,,,False,REM_1003
+alleleb,alleleb,1,1,U,,,,,False,REM_1003
+alwilhl,alwilhl,1,1,U,,,,,False,REM_1044_C
+am,am,1,1,U,,,,,False,REM_0130
+amedlerense,amedlerense,1,1,U,,,,,False,REM_0412
+ameli,ameli,1,1,U,,,,,False,REM_0091C
+amero,amero,1,1,U,,,,,False,REM_0324
+amhe,amhe,1,1,U,,,,,False,REM_0283
+amlol,amlol,1,1,U,,,,,False,REM_0049
+amnb,amnb,1,1,U,,,,,False,REM_1044_B
+amnepteteselw,amnepteteselw,1,1,U,,,,,False,REM_1044_B
+amnilde,amnilde,1,1,U,,,,,False,REM_1044_D
+amnimolwi,amnimolwi,1,1,U,,,,,False,REM_0059
+amniskdite,amniskdite,1,1,U,,,,,False,REM_1044_C
+amnpteseyotk,amnpteseyotkto,1,1,U,,,,,False,REM_1044_C
+amodtelitereki,amodtelitereki,1,1,U,,,,,False,REM_0521
+amokelbedrp,amokelbedrplo,1,1,U,,,,,False,REM_0510
+amotrorameloloke,amotrorameloloke,1,1,U,,,,,False,REM_1044_B
+amsi,amsi,1,1,U,,,,,False,REM_0091C
+amwkbxte,amwkbxte,1,1,U,,,,,False,REM_1044_D
+antboqxw,antboqxw,1,1,U,,,,,False,REM_0321
+antliselw,antliselw,1,1,U,,,,,False,F_O_14
+antmnose,antmnose,1,1,U,,,,,False,F_O_1
+antmnpteb,antmnpteb,1,1,U,,,,,False,REM_0215
+antosso,antosso,1,1,U,,,,,False,B_O_4
+apenesebosewi,apenesebosewi,1,1,U,,,,,False,REM_1044_C
+apese,apese,1,1,U,,,,,False,REM_1003
+apette,apette,1,1,U,,,,,False,REM_1044_B
+apile,apile,1,1,U,,,,,False,REM_0074
+apnewke,apnewke,1,1,U,,,,,False,REM_1044_B
+apod,apod,1,1,U,,,,,False,D_O_1
+apotebese,apotebese,1,1,U,,,,,False,REM_1003
+apotelw,apotelw,1,1,U,,,,,False,REM_0129
+apoteoleb,apoteoleb,1,1,U,,,,,False,REM_0130
+apoteye,apoteye,1,1,U,,,,,False,REM_0221
+apreqn,apreqn,1,1,U,,,,,False,REM_1044_D
+aptelh,aptelh,1,1,U,,,,,False,Sh_3
+aq,aq,1,1,U,,,,,False,F_O_23
+aqedi,aqediselo,1,1,U,,,,,False,REM_0009
+aqenli,aqenli,1,1,U,,,,,False,REM_1044_D
+aqodise,aqodise,1,1,U,,,,,False,REM_0037
+aqoobe,aqoobetowi,1,1,U,,,,,False,REM_0225
+aqtoye,aqtoye,1,1,U,,,,,False,REM_0094
+aqtoyese,aqtoyese,1,1,U,,,,,False,REM_0094
+arbxteke,arbxteke,1,1,U,,,,,False,REM_1003
+arebetke,arebetke,1,1,U,,,,,False,REM_0292
+aredetni,a?redetni,1,1,U,,,,,False,REM_0521
+arekete,arekete,1,1,U,,,,,False,REM_0076
+arekili,arekili,1,1,U,,,,,False,REM_0091C
+areneli,areneli,1,1,U,,,,,False,REM_1044_B
+areqebtr,areqebtr,1,1,U,,,,,False,REM_0236
+areqoebr,areqoebr,1,1,U,,,,,False,REM_0270
+aretwteli,aretwteli,1,1,U,,,,,False,REM_0327
+arike,ariketo,1,1,U,,,,,False,F_O_12
+arikelaxosbo,arikelaxosbo,1,1,U,,,,,False,REM_0243
+arite,arite,1,1,U,,,,,False,REM_0101
+aritel,aritel,1,1,U,,,,,False,REM_1001
+aritele,aritele,1,1,U,,,,,False,REM_0094
+ariteneyosel,ariteneyosel,1,1,U,,,,,False,REM_1044_B
+arkedniaqebesewi,arkedniaqebesewi,1,1,U,,,,,False,REM_1003
+arkiwl,arkiwl,1,1,U,,,,,False,REM_0042
+arkxror,arkxror,1,1,U,,,,,False,REM_0126
+arlemo,arlemo,1,1,U,,,,,False,REM_0524
+armeyoseli,armeyoseli,1,1,U,,,,,False,REM_1003
+armeyselxe,armeyselxe,1,1,U,,,,,False,REM_1003
+armil,armil,1,1,U,,,,,False,REM_1003
+arobe,arobe,1,1,U,,,,,False,REM_1003
+arobel,arobel,1,1,U,,,,,False,REM_1003
+arohetye,arohetye,1,1,U,,,,,False,REM_0094
+arol,arol,1,1,U,,,,,False,REM_0101
+aroqitm,aroqitm,1,1,U,,,,,False,REM_1044_E
+arosd,arosd,1,1,U,,,,,False,REM_0213
+arotnide,arotnide,1,1,U,,,,,False,REM_0059
+arotrot,arotrot,1,1,U,,,,,False,REM_0101
+arp,arpto,1,1,U,,,,,False,REM_0091C
+arqtnemkse,arqtnemkse,1,1,U,,,,,False,REM_0059
+arre,arreto,1,1,U,,,,,False,REM_1044_B
+artepo,artepo,1,1,U,,,,,False,F_O_9
+artotri,artotri,1,1,U,,,,,False,REM_1044_D
+artwte,artwte,1,1,U,,,,,False,REM_0230
+artxnki,artxnki,1,1,U,,,,,False,REM_1003
+artxnokewitenekel,artxnokewitenekel,1,1,U,,,,,False,REM_1003
+arw,arw,1,1,U,,,,,False,REM_0094
+arwi,arwito,1,1,U,,,,,False,REM_0086
+arwtl,arwtl,1,1,U,,,,,False,REM_0247
+aseqere,aseqere,1,1,U,,,,,False,F_O_1
+asero,asero,1,1,U,,,,,False,REM_0406
+asew,asew?,1,1,U,,,,,False,REM_1039
+asi,asi,1,1,U,,,,,False,REM_0049
+asitbre,asitbre,1,1,U,,,,,False,F_O_4
+asrmeke,asrmeke,1,1,U,,,,,False,REM_1044_E
+asxdose,asxdose,1,1,U,,,,,False,REM_1044_E
+atbelw,atbelw,1,1,U,,,,,False,REM_0410
+atepo,atepo,1,1,U,,,,,False,Sh_19
+aterekeboketqttolw,aterekeboketqttolw,1,1,U,,,,,False,REM_0075
+athemehlw,athemehlw,1,1,U,,,,,False,REM_0059
+athemhelw,athemhelw,1,1,U,,,,,False,REM_0060
+atiyxr,atiyxr,1,1,U,,,,,False,REM_0504
+atmepexrkete,atmepexrkete,1,1,U,,,,,False,REM_0207
+atmetne,atmetne,1,1,U,,,,,False,REM_0247
+atmh,atmh,1,1,U,,,,,False,REM_0281
+atmho,atmho,1,1,U,,,,,False,REM_0134
+atmhseyix,atmhseyix,1,1,U,,,,,False,REM_0205
+atmi,atmi,1,1,U,,,,,False,REM_0101
+atmsot,atmsot,1,1,U,,,,,False,REM_0249
+atohme,atohme,1,1,U,,,,,False,Sh_3
+atoliseyeredeb,atoliseyeredeb,1,1,U,,,,,False,REM_0088
+atolit,atolit,1,1,U,,,,,False,REM_0112
+atom,atom,1,1,U,,,,,False,REM_0243
+atomh,atomh,1,1,U,,,,,False,REM_0309
+atoolh,atoolh,1,1,U,,,,,False,REM_1044_B
+atotek,atotek,1,1,U,,,,,False,REM_0205
+atpete,atpete,1,1,U,,,,,False,REM_0129
+atqolhl,atqolhl,1,1,U,,,,,False,REM_0259
+atqometel,atqometel,1,1,U,,,,,False,REM_0259
+atr,atr,1,1,U,,,,,False,F_O_1
+atre,atre,1,1,U,,,,,False,REM_1003
+atresb,atresb,1,1,U,,,,,False,REM_0075
+atrhril,atrhril,1,1,U,,,,,False,REM_1044_B
+atthxll,atthxll,1,1,U,,,,,False,REM_0311
+attiw,attiw,1,1,U,,,,,False,REM_1044_C
+attxmlolxepisitxkete,attxmlolxepisitxkete,1,1,U,,,,,False,REM_1024
+aw,aw,1,1,U,,,,,False,REM_1044_E
+awete,awete,1,1,U,,,,,False,REM_1003
+axborotene,axborotene,1,1,U,,,,,False,REM_1044_B
+axdebxwi,axdebxwi,1,1,U,,,,,False,REM_1003
+axe,axe,1,1,U,,,,,False,REM_0101
+axhloli,axhloli,1,1,U,,,,,False,REM_0520
+axi,axi,1,1,U,,,,,False,REM_0094
+axidebxewi,axidebxewi,1,1,U,,,,,False,REM_1003
+axil,axil,1,1,U,,,,,False,REM_1003
+axleqoleba,a?xleqoleba,1,1,U,,,,,False,REM_1044_D
+axlste,axlste,1,1,U,,,,,False,REM_0406
+axmor,axmo?r,1,1,U,,,,,False,REM_0092
+axplete,axplete,1,1,U,,,,,False,REM_1044_D
+axr,axrlo,1,1,U,,,,,False,REM_0125
+axrkete,axrkete,1,1,U,,,blessing verb,,False,REM_0502
+axrkte,axrkte,1,1,U,,,blessing verb,,False,REM_0049
+axroqesel,axroqesel,1,1,U,,,,,False,REM_1003
+axror,axror,1,1,U,,,,,False,REM_1039
+axrosel,axrosel,1,1,U,,,,,False,REM_1003
+axrotewidebwit,axrotewidebwit,1,1,U,,,,,False,REM_1044_E
+ayekenl,ayekenl,1,1,U,,,,,False,REM_0094
+ayi,ayi,1,1,U,,,,,False,REM_0407
+ayil,ayil,1,1,U,,,,,False,REM_0074
+ayis,ayis,1,1,U,,,,,False,REM_0407
+ayot,ayot,1,1,U,,,,,False,REM_1044_E
+ayote,ayote,1,1,U,,,,,False,REM_1044_D
+ays,ays,1,1,U,,,,,False,REM_0075
+bd,bd,1,1,U,,,,,False,F_O_10
+bek,bek,1,1,U,,,,,False,F_O_10
+beke,beke,1,1,U,,,,,False,REM_0089
+bel,bel,1,1,U,,,,,False,REM_1003
+belimetye,belimetye,1,1,U,,,,,False,REM_0289
+benesbo,benesbolowi,1,1,U,,,,,False,REM_0501
+bereknwi,bereknwi,1,1,U,,,,,False,REM_0094
+bersowi,bersowi,1,1,U,,,,,False,REM_0094
+berxil,berxil,1,1,U,,,,,False,Sh_19
+bese,bese,1,1,U,,,,,False,REM_0131
+besx,besxto,1,1,U,,,,,False,REM_1044_E
+bete,bete,1,1,U,,,,,False,REM_0408
+bey,beylowi,1,1,U,,,,,False,REM_0310
+bik,bik?,1,1,U,,,,,False,REM_1003
+birmhe,birmheto,1,1,U,,,,,False,D_O_1
+bisohebxekese,bisohebxekese,1,1,U,,,blessing verb,,False,REM_0223
+bl,bl,1,1,U,,,,,False,F_O_1
+blepqrqorisel,blepqrqorisel,1,1,U,,,,,False,REM_1044_C
+bli,bli,1,1,U,,,,,False,F_O_4
+blilemo,blilemo,1,1,U,,,,,False,F_O_19
+blxe,blxe,1,1,U,,,,,False,F_O_5
+blyest,blyest?,1,1,U,,,,,False,REM_0122
+blytwdyylseni,blytwdy?ylseni,1,1,U,,,,,False,REM_0409
+bmyeqoewi,bmyeqoewi,1,1,U,,,,,False,REM_0327
+bn,bn,1,1,U,,,,,False,REM_0088
+bntke,bntke,1,1,U,,,,,False,REM_0408
+bo,bo,1,1,U,,,,,False,D_O_1
+bod,bod,1,1,U,,,,,False,REM_0331
+bohlekw,bohlekw,1,1,U,,,,,False,REM_0103
+boqe,boqe,1,1,U,,,,,False,F_O_19
+boqxw,boqxw,1,1,U,,,,,False,REM_0247
+borhtedx,borhtedx,1,1,U,,,,,False,REM_0410
+boryxi,boryxi,1,1,U,,,,,False,D_O_1
+bowid,bowidlo,1,1,U,,,,,False,REM_0407
+bqobte,bqobte,1,1,U,,,,,False,REM_0094
+bqobxsimlok,bqobxsimlok,1,1,U,,,,,False,REM_0094
+brtr,brtrlowi,1,1,U,,,,,False,REM_0242
+brtre,brtre,1,1,U,,,,,False,REM_0289
+brtrl,brtrl,1,1,U,,,,,False,REM_0219
+brtrye,brtrye,1,1,U,,,,,False,REM_0221
+bse,bse,1,1,U,,,,,False,REM_1039
+bsix,bsix,1,1,U,,,blessing verb,,False,REM_0254
+bsokete,bsokete,1,1,U,,,blessing verb,,False,REM_0254
+bto,bto,1,1,U,,,,,False,REM_0111
+bwetele,bwetele,1,1,U,,,,,False,REM_0125
+bx,bx,1,1,U,,,,,False,REM_0094
+byekelx,byekelx,1,1,U,,,,,False,REM_0094
+dblilx,dblilx,1,1,U,,,,,False,REM_0094
+de,de,1,1,U,,,,,False,F_O_24
+deb,deb,1,1,U,,,,,False,REM_1044_E
+debese,debese,1,1,U,,,,,False,REM_1044_E
+dek,dektelowi,1,1,U,,,,,False,REM_0503
+deke,deke,1,1,U,,,,,False,REM_0304
+derepehi,derepehilowi,1,1,U,,,,,False,REM_0242
+detedometoli,detedometoli,1,1,U,,,,,False,F_O_37
+detelxe,detelxe,1,1,U,,,,,False,REM_0094
+detetewi,detetewi,1,1,U,,,,,False,REM_0045
+deteyi,deteyi,1,1,U,,,,,False,F_O_37
+dewekdil,dewekdil,1,1,U,,,,,False,REM_0247
+deye,deye,1,1,U,,,,,False,D_O_1
+dikpe,dikpe,1,1,U,,,,,False,REM_0321
+dilhe,dilhe,1,1,U,,,,,False,REM_0123
+diyhokete,diyhokete,1,1,U,,,,,False,REM_0028
+dle,dle,1,1,U,,,,,False,F_O_39
+dliketel,dliketel,1,1,U,,,,,False,F_O_7
+dlitwatei,dlitwateitelo,1,1,U,,,,,False,REM_0521
+dmbeli,dmbeli,1,1,U,,,,,False,REM_1003
+dmse,dmse,1,1,U,,,,,False,Meroe_44
+dmte,dmte,1,1,U,,,,,False,Meroe_51
+dnetro,dnetro,1,1,U,,,,,False,REM_1044_E
+dodewiye,dodewiye,1,1,U,,,,,False,Sh_3
+dokror,dokror,1,1,U,,,,,False,REM_0049
+dolekds,dolekds,1,1,U,,,,,False,REM_0528
+dolkmtel,dolkmtel,1,1,U,,,,,False,REM_0094
+dor,dortelowi,1,1,U,,,,,False,REM_0269
+dorekid,dorekid,1,1,U,,,,,False,Meroe_26
+dosbdb,dosbdbto,1,1,U,,,,,False,REM_0241
+dotke,dotke,1,1,U,,,,,False,F_O_19
+dqebesewi,dqebesewi,1,1,U,,,,,False,REM_1003
+dqeniwl,dqeni?wl,1,1,U,,,,,False,REM_1044_E
+dqni,dqni,1,1,U,,,,,False,REM_1044_C
+dqnibrne,dqnibrne,1,1,U,,,,,False,REM_1044_C
+dqnik,dqnik,1,1,U,,,,,False,REM_1044_C
+dqrid,dqrid,1,1,U,,,,,False,REM_0127
+dqtele,dqtele,1,1,U,,,,,False,REM_0125
+drpne,drpne,1,1,U,,,,,False,Meroe_51
+drpnek,drpnek,1,1,U,,,,,False,Meroe_51
+drteyosel,drteyosel,1,1,U,,,,,False,REM_1044_E
+dslebe,dslebetelo,1,1,U,,,,,False,REM_0065
+dtsehro,dtsehrolo,1,1,U,,,,,False,REM_0044
+dwi,dwi,1,1,U,,,,,False,F_O_23
+dxq,d?xq?,1,1,U,,,,,False,REM_0521
+dxrs,dxrs,1,1,U,,,,,False,F_O_21
+dy,dy,1,1,U,,,,,False,D_O_1
+eb,eb,1,1,U,,,,,False,F_O_26
+ed,ed,1,1,U,,,,,False,REM_0060
+edebx,edebx,1,1,U,,,,,False,REM_1044_E
+edeke,edeke,1,1,U,,,,,False,REM_1044_C
+edeteq,edeteq,1,1,U,,,,,False,REM_1003
+edmde,edmdelowi,1,1,U,,,,,False,REM_0325
+edx,edxlo,1,1,U,,,,,False,REM_0049
+edxli,edxli,1,1,U,,,,,False,REM_0049
+edxne,edxne,1,1,U,,,,,False,REM_1044_B
+ee,ee,1,1,U,,,,,False,REM_0544
+ehl,ehlto,1,1,U,,,,,False,F_O_28
+ek,ek,1,1,U,,,,,False,REM_0092
+ekob,ekob,1,1,U,,,,,False,REM_1039
+elb,elbto,1,1,U,,,,,False,REM_1044_B
+elde,elde,1,1,U,,,,,False,REM_1039
+elrebxte,elrebxte?,1,1,U,,,,,False,REM_1039
+en,en,1,1,U,,,,,False,F_O_20
+enowi,enowilo,1,1,U,,,,,False,REM_1003
+enowite,enowite,1,1,U,,,,,False,REM_1003
+ep,ep,1,1,U,,,,,False,F_O_39
+epbxobe,epbxo?be,1,1,U,,,,,False,REM_1039
+epsohebkete,epsohebkete,1,1,U,,,,,False,REM_0304
+eptereqetesdtqt,eptereqetesdtqt,1,1,U,,,,,False,REM_0075
+eqe,eqe,1,1,U,,,,,False,REM_1044_B
+eqebesewit,eqebesewit,1,1,U,,,,,False,REM_1003
+eqelbxe,eqelbxe,1,1,U,,,,,False,REM_1003
+eqelipep,eqelipe?p?,1,1,U,,,,,False,REM_1039
+eqelohe,eqelohe,1,1,U,,,,,False,REM_1044_B
+eqelohelh,eqelohelh,1,1,U,,,,,False,REM_1044_B
+eqelohelhl,eqelohelhl,1,1,U,,,,,False,REM_1044_B
+eqeseror,eqeseror,1,1,U,,,,,False,REM_1044_B
+eqetedebxe,eqetedebxe,1,1,U,,,,,False,REM_1003
+eqetidattiw,eqetidattiw,1,1,U,,,,,False,REM_1044_D
+eqetisxe,eqetisxe,1,1,U,,,,,False,REM_1044_B
+eqetxe,eqetxe,1,1,U,,,,,False,REM_1044_C
+eqetxno,eqetxno,1,1,U,,,,,False,REM_0075
+eqexmde,eqexmde,1,1,U,,,,,False,REM_1044_B
+eqexrpxnewit,eqexrpxnewit,1,1,U,,,,,False,REM_1044_B
+er,er,1,1,U,,,,,False,REM_1044_C
+erbxi,erbxi,1,1,U,,,,,False,REM_1003
+erese,erese,1,1,U,,,,,False,REM_1044_D
+ereweselisewi,erewese?lisewi,1,1,U,,,,,False,REM_1044_E
+erewke,erewke,1,1,U,,,,,False,REM_1044_D
+erke,erkelo,1,1,U,,,,,False,REM_0049
+erli,erli,1,1,U,,,,,False,REM_0406
+ero,ero?,1,1,U,,,,,False,REM_0093
+erote,erote,1,1,U,,,,,False,REM_1003
+erqo,erqoto,1,1,U,,,,,False,F_O_22
+erqote,erqote,1,1,U,,,,,False,F_O_21
+esepese,esepeseto,1,1,U,,,,,False,REM_0544
+esetesi,esetesi,1,1,U,,,,,False,REM_1044_C
+esrhe,esrhe,1,1,U,,,blessing verb,,False,Meroe_49
+esxte,esxte,1,1,U,,,,,False,REM_1044_C
+ete,ete,1,1,U,,,,,False,Meroe_44
+etewie,etewieto,1,1,U,,,,,False,REM_1001
+etewwite,etewwite,1,1,U,,,,,False,REM_1003
+eti,eti,1,1,U,,,,,False,F_O_26
+etkbxi,etkbxi,1,1,U,,,,,False,REM_1003
+etkbxt,etkbxt,1,1,U,,,,,False,REM_1003
+etkkte,etkkte,1,1,U,,,,,False,REM_1001
+etktetewi,etktetewi,1,1,U,,,,,False,REM_0412
+etometese,etom?etese,1,1,U,,,,,False,REM_0045
+etose,etose,1,1,U,,,,,False,F_O_24
+ets,etsto,1,1,U,,,,,False,REM_0412
+etxte,etxte,1,1,U,,,,,False,Meroe_41
+ewido,ewido,1,1,U,,,,,False,REM_1039
+ewkenki,ewkenki,1,1,U,,,,,False,REM_0405
+eyi,eyi,1,1,U,,,,,False,Sh_18
+eykseni,eykseni,1,1,U,,,,,False,REM_0408
+hboye,hboye,1,1,U,,,,,False,REM_0131
+hdo,hdo,1,1,U,,,,,False,REM_0280
+he,he,1,1,U,,,,,False,REM_0315
+helni,helni,1,1,U,,,,,False,B_O_6
+hene,hene,1,1,U,,,,,False,REM_0103
+hhll,h?h?ll,1,1,U,,,,,False,REM_0278
+hke,hke,1,1,U,,,,,False,REM_0526
+hllxror,hllxror,1,1,U,,,,,False,REM_0521
+hlw,hlw,1,1,U,,,,,False,F_O_9
+hme,hme,1,1,U,,,,,False,REM_0271
+hnekeli,hnekeli,1,1,U,,,,,False,REM_0521
+holitike,holitike,1,1,U,,,,,False,REM_1003
+holitke,holitke,1,1,U,,,,,False,REM_1003
+holketesese,holketesese,1,1,U,,,blessing verb,,False,REM_0534
+holnleb,holnleb,1,1,U,,,,,False,REM_1044_E
+hpl,hpl,1,1,U,,,,,False,REM_0034
+hr,hrto,1,1,U,,,,,False,REM_1044_B
+hrmx,hrmx,1,1,U,,,,,False,REM_0137
+htelalose,htelalose,1,1,U,,,,,False,REM_0084
+ibereqok,ibereqok,1,1,U,,,,,False,REM_1044_E
+iblnmnisel,iblnmnisel,1,1,U,,,,,False,REM_1044_B
+iblpmnisimdelw,iblpmnisimdelw,1,1,U,,,,,False,REM_1044_B
+ibrese,ibrese,1,1,U,,,,,False,F_O_25
+iddnessime,iddnessime,1,1,U,,,,,False,REM_1044_B
+idebx,idebx,1,1,U,,,,,False,REM_1044_B
+idebxi,idebxi,1,1,U,,,,,False,REM_1044_E
+idipqode,idipqode,1,1,U,,,,,False,REM_0075
+idktey,idktey,1,1,U,,,,,False,REM_1044_C
+idnete,idnete,1,1,U,,,,,False,REM_1044_E
+idotedikte,idotedikte,1,1,U,,,,,False,REM_0325
+idso,idso,1,1,U,,,,,False,F_O_32
+ilkde,ilkde,1,1,U,,,,,False,F_O_19
+ilol,ilolto,1,1,U,,,,,False,REM_1044_E
+imline,imline,1,1,U,,,,,False,REM_1044_C
+imloke,imloke,1,1,U,,,,,False,REM_1003
+imlotror,imlotror,1,1,U,,,,,False,REM_1044_B
+imtehmel,imtehmel,1,1,U,,,blessing verb,,False,REM_0521
+ipk,ipk,1,1,U,,,,,False,REM_1044_B
+iplemh,iplemh,1,1,U,,,,,False,REM_1044_D
+iplemokete,iplemokete,1,1,U,,,,,False,REM_1044_C
+iplesk,ipleskto?,1,1,U,,,,,False,REM_0075
+ipletse,ipletse,1,1,U,,,,,False,REM_0075
+ipx,ipxto,1,1,U,,,,,False,REM_1044_D
+ipxbx,ipxbx,1,1,U,,,,,False,REM_1044_B
+ipxe,ipxetelowi,1,1,U,,,,,False,REM_0278
+iqel,iqel,1,1,U,,,,,False,REM_0074
+irxe,irxe,1,1,U,,,,,False,REM_1039
+ite,ite,1,1,U,,,,,False,F_O_21
+itebereke,itebereke,1,1,U,,,,,False,REM_0521
+itnkihlh,itnkihlhto,1,1,U,,,,,False,REM_1044_C
+itnkk,itnkk,1,1,U,,,,,False,REM_1044_C
+itrek,itrek,1,1,U,,,,,False,REM_1044_E
+ittmi,ittmito,1,1,U,,,,,False,REM_1044_C
+itwd,itwdto,1,1,U,,,,,False,REM_1044_B
+ixht,ixhtto,1,1,U,,,,,False,REM_1044_B
+ixrkte,ixrkte,1,1,U,,,blessing verb,,False,REM_0543
+kbx,kbx,1,1,U,,,,,False,REM_0094
+kd,kd,1,1,U,,,,,False,REM_0092
+kdem,kdem,1,1,U,,,,,False,REM_0127
+kdeylk,kdeylk,1,1,U,,,,,False,REM_1003
+kdimkeli,kdimkeli,1,1,U,,,,,False,Meroe_24
+kdimloye,kdimloye,1,1,U,,,,,False,REM_0094
+kdisebe,kdisebetowi,1,1,U,,,,,False,REM_0289
+kdiseliarede,kdiseliaredeto,1,1,U,,,,,False,REM_0092
+kdiselxenol,kdiselxenol,1,1,U,,,,,False,REM_1044_C
+kdkex,kdkex,1,1,U,,,,,False,REM_0412
+kdll,kdll?,1,1,U,,,,,False,REM_0088
+kebe,kebe,1,1,U,,,,,False,REM_0075
+kebow,kebow,1,1,U,,,,,False,Meroe_38
+kedekdili,kedekdili,1,1,U,,,,,False,REM_0521
+kedotl,kedotl,1,1,U,,,,,False,Sh_19
+kelbo,kelbo,1,1,U,,,,,False,REM_0098
+kelekele,kelekele,1,1,U,,,,,False,Meroe_47
+kelol,kelol,1,1,U,,,,,False,REM_1039
+kelt,kelt,1,1,U,,,,,False,REM_0410
+kempl,kempl,1,1,U,,,,,False,REM_0407
+ken,ken,1,1,U,,,,,False,REM_1044_D
+keneydi,keneydi,1,1,U,,,,,False,REM_0125
+kepone,kepone,1,1,U,,,,,False,F_O_37
+kesekeyi,kesekeyi,1,1,U,,,,,False,REM_0014
+kesot,kes?ot,1,1,U,,,,,False,REM_1044_D
+keteli,keteli,1,1,U,,,,,False,Meroe_14
+ketpwi,ketpwi,1,1,U,,,,,False,REM_1044_B
+khole,khole,1,1,U,,,,,False,REM_0094
+kl,kl,1,1,U,,,,,False,REM_0093
+klike,klikelo,1,1,U,,,,,False,Meroe_51
+klke,klke,1,1,U,,,,,False,Meroe_44
+klkeli,klkeli,1,1,U,,,,,False,REM_0241
+klmese,klmese,1,1,U,,,,,False,F_O_40
+kmok,kmok,1,1,U,,,,,False,REM_0410
+knw,knw,1,1,U,,,,,False,REM_0247
+kobbleteli,kobbleteli,1,1,U,,,,,False,REM_0410
+krdtisewi,krdtisewi,1,1,U,,,,,False,REM_1001
+krinkror,krinkror,1,1,U,,,,,False,REM_0544
+krpose,krpose,1,1,U,,,,,False,Meroe_25
+krtedselik,krtedselik,1,1,U,,,,,False,REM_1044_E
+krtedsete,krtedsete,1,1,U,,,,,False,REM_1044_E
+kteteqosk,kteteqosk,1,1,U,,,,,False,REM_0091C
+ktw,ktw,1,1,U,,,,,False,REM_0406
+kw,kw,1,1,U,,,,,False,REM_0101
+kwi,kwi,1,1,U,,,,,False,REM_1044_C
+kwido,kwido,1,1,U,,,,,False,REM_1003
+kxhxsel,kxhxsel,1,1,U,,,,,False,REM_0129
+kxo,kxo,1,1,U,,,,,False,F_O_15
+kxror,kxror,1,1,U,,,,,False,REM_1221
+l,l,1,1,U,,,,,False,F_O_25
+lbxy,lbxy,1,1,U,,,,,False,REM_0015
+lem,lemlo,1,1,U,,,,,False,REM_0083
+lerke,lerke,1,1,U,,,,,False,F_O_18
+lesel,lesello,1,1,U,,,,,False,REM_0510
+lhidmni,lhidmni,1,1,U,,,,,False,REM_0101
+lhlik,lhlik,1,1,U,,,,,False,F_O_1
+lhsmlowo,lhsmlowoto,1,1,U,,,,,False,REM_0247
+lib,lib,1,1,U,,,,,False,REM_0510
+likel,likel,1,1,U,,,,,False,Meroe_51
+lili,lili,1,1,U,,,,,False,F_O_17
+lise,lise,1,1,U,,,,,False,REM_0094
+liselw,liselw,1,1,U,,,,,False,REM_1003
+lit,lit,1,1,U,,,,,False,REM_0122
+litxror,litxror,1,1,U,,,,,False,REM_0247
+lks,lks,1,1,U,,,,,False,REM_0094
+lktd,lktd,1,1,U,,,,,False,REM_0074
+lolne,lolne,1,1,U,,,,,False,REM_0079
+loq,loq,1,1,U,,,,,False,Meroe_22
+lot,lot,1,1,U,,,,,False,REM_0060
+lowi,lowi,1,1,U,,,,,False,REM_0301
+lowitxe,lowitxe,1,1,U,,,,,False,Meroe_47
+lptenke,lptenkelowi,1,1,U,,,,,False,REM_0292
+lxeketese,lxeketese,1,1,U,,,,,False,REM_0410
+lxeple,lxeple,1,1,U,,,,,False,REM_1044_C
+lxrpxe,l?xrpxe,1,1,U,,,,,False,REM_1003
+md,md,1,1,U,,,,,False,REM_0541
+mdekr,mdekr,1,1,U,,,,,False,REM_0213
+mdemdese,mdemdese,1,1,U,,,,,False,REM_0280
+mdewetye,mdewetye,1,1,U,,,,,False,Meroe_14
+mdeweyi,mdeweyi,1,1,U,,,,,False,REM_1003
+mdexwi,mdexwi,1,1,U,,,,,False,REM_0088
+mdeybeli,mdeybeli,1,1,U,,,,,False,REM_1003
+mdos,mdos,1,1,U,,,,,False,Sh_6
+mededik,meded?ik,1,1,U,,,,,False,REM_1044_C
+medwiteli,medwiteli,1,1,U,,,,,False,REM_1003
+meh,meh,1,1,U,,,,,False,REM_1003
+mel,mel,1,1,U,,,,,False,F_O_26
+menotel,menotel,1,1,U,,,,,False,REM_0221
+meremtebolide,meremtebolide,1,1,U,,,,,False,REM_0289
+meroselisi,meroselisi,1,1,U,,,,,False,REM_1044_B
+metekel,metekel,1,1,U,,,,,False,D_O_1
+metelhse,metelhse,1,1,U,,,,,False,REM_0211
+metemso,metemso,1,1,U,,,,,False,F_O_35
+metq,metq,1,1,U,,,,,False,REM_0118
+mh,mh,1,1,U,,,,,False,F_O_24
+mhdi,mhdi,1,1,U,,,,,False,F_O_5
+mhelidt,mhelidt,1,1,U,,,,,False,REM_0410
+mheyo,mheyotowi,1,1,U,,,,,False,REM_0129
+mheyot,mheyot,1,1,U,,,,,False,REM_0129
+mhi,mhi,1,1,U,,,,,False,Meroe_46
+mimnise,mimnise,1,1,U,,,,,False,REM_1044_C
+mimnli,mimnli,1,1,U,,,,,False,F_O_34
+mit,mittowi,1,1,U,,,,,False,REM_0288
+mkdilh,mkdilh,1,1,U,,,,,False,REM_0123
+mkdokelise,mkdokelise,1,1,U,,,,,False,REM_0094
+mkedkel,mkedkel,1,1,U,,,,,False,REM_0034
+mkedo,mkedo,1,1,U,,,,,False,REM_1044_B
+mki,mki,1,1,U,,,,,False,REM_1003
+mkilw,mkilw,1,1,U,,,,,False,REM_0045
+mkine,mkine,1,1,U,,,,,False,REM_1003
+mkiwestel,mkiwestel,1,1,U,,,,,False,REM_1003
+mkl,mkl,1,1,U,,,,,False,REM_0521
+mklte,mklte,1,1,U,,,,,False,REM_1044_B
+mkltewi,mkltewi,1,1,U,,,,,False,REM_1044_B
+mkltomosewi,mkltomosewi,1,1,U,,,,,False,REM_1001
+mklw,mklw,1,1,U,,,,,False,REM_0327
+mksey,mksey,1,1,U,,,,,False,F_O_19
+mksxnel,mksxnel,1,1,U,,,,,False,REM_1044_C
+mlekye,mlekye,1,1,U,,,,,False,REM_0132
+mleqe,mleqe,1,1,U,,,,,False,F_O_22
+mleselkealeqesewide,mleselkealeqesewidelo,1,1,U,,,,,False,REM_1003
+mlewye,mlewye,1,1,U,,,,,False,REM_0137
+mleyo,mleyotowi,1,1,U,,,,,False,REM_0129
+mlisxi,mlisxilo,1,1,U,,,,,False,REM_0510
+mlkeyose,mlkeyose,1,1,U,,,,,False,REM_0131
+mlm,mlm?,1,1,U,,,,,False,REM_0521
+mlne,mlne,1,1,U,,,,,False,REM_0212
+mlnetel,mlnetel,1,1,U,,,,,False,REM_0087
+mlolh,mlolh,1,1,U,,,,,False,REM_1003
+mlome,mlome,1,1,U,,,,,False,REM_0089
+mlomrdlwi,mlomrdlwi,1,1,U,,,,,False,REM_0275
+mlomrsenlo,mlomrsenlotelo,1,1,U,,,,,False,REM_0203
+mlomrtoxwi,mlomrtoxwi,1,1,U,,,,,False,REM_0322
+mlon,mlon,1,1,U,,,,,False,Meroe_51
+mlonki,mlonki,1,1,U,,,,,False,Meroe_51
+mlopso,mlopso,1,1,U,,,,,False,REM_0326
+mloqorebr,mloqorebr,1,1,U,,,,,False,REM_0101
+mlorse,mlorse,1,1,U,,,,,False,REM_0516
+mlostohe,mlostohelo,1,1,U,,,,,False,REM_0097
+mlxl,mlxl,1,1,U,,,,,False,F_O_17
+mmoli,mmoli,1,1,U,,,,,False,REM_1003
+mne,mne,1,1,U,,,,,False,REM_0126
+mnebxe,mnebxe,1,1,U,,,,,False,REM_0503
+mnemeke,mnemeke,1,1,U,,,,,False,REM_1044_B
+mnip,mnipselo,1,1,U,,,,,False,REM_0323
+mnisebelilidt,mnisebelilidt,1,1,U,,,,,False,REM_0289
+mnit,mnit,1,1,U,,,,,False,REM_0229
+mnitenmomide,mnitenmomide,1,1,U,,,,,False,REM_0066
+mnle,mnl?e,1,1,U,,,,,False,REM_1039
+mnoteselw,mnoteselw,1,1,U,,,,,False,REM_0094
+mnpti,mnpti,1,1,U,,,,,False,REM_0325
+mnptme,mnptme,1,1,U,,,,,False,REM_0131
+mnse,mnse,1,1,U,,,,,False,REM_0260
+mnxble,mnxble,1,1,U,,,,,False,REM_0046
+molbxeketese,molbxeketese,1,1,U,,,blessing verb,,False,REM_0131
+mole,mole,1,1,U,,,,,False,F_O_25
+mor,mor,1,1,U,,,,,False,REM_0521
+morl,morl,1,1,U,,,,,False,Meroe_14
+mpsi,mpsi,1,1,U,,,,,False,REM_0326
+mqbrte,mq?brte?,1,1,U,,,,,False,REM_0521
+mqolteqye,mqolteqye,1,1,U,,,,,False,REM_0089
+mret,mret,1,1,U,,,,,False,REM_0119
+mrhdtose,mrhdtose,1,1,U,,,,,False,REM_1044_B
+mrke,mrke,1,1,U,,,,,False,F_O_28
+mrmseli,mrmseli,1,1,U,,,,,False,REM_1044_B
+mro,mro,1,1,U,,,,,False,B_O_3
+mrok,mrok,1,1,U,,,,,False,REM_0079
+mrorleb,mrorleb,1,1,U,,,,,False,REM_0094
+mrotese,mrotese,1,1,U,,,,,False,REM_1044_C
+mrtbrkelw,mrtbrkelw,1,1,U,,,,,False,REM_1044_C
+mrtewi,mrtewi,1,1,U,,,,,False,REM_1001
+mrtxe,mrtxe,1,1,U,,,,,False,REM_1044_B
+mrxeb,mrxebto,1,1,U,,,,,False,REM_0101
+mrxikene,mrxikene,1,1,U,,,,,False,REM_1044_B
+msedetdnero,msedetdnero,1,1,U,,,,,False,REM_1003
+mseh,msehto,1,1,U,,,,,False,REM_0223
+mselh,mselhselowi,1,1,U,,,,,False,REM_0518
+mseliy,mseliy,1,1,U,,,,,False,F_O_35
+msemrekeli,msemrekeli,1,1,U,,,,,False,REM_0517
+mseqe,mseqeto,1,1,U,,,,,False,REM_0108
+mseqneidyi,mseqneidyi,1,1,U,,,,,False,REM_0412
+mskel,mskel,1,1,U,,,,,False,REM_0289
+mssenwttey,mssenwttey,1,1,U,,,,,False,REM_0209
+mstrq,mstrq,1,1,U,,,,,False,REM_0111
+mstrqoye,mstrqoye,1,1,U,,,,,False,REM_0109
+mteqe,mteqeto,1,1,U,,,,,False,REM_1024
+mtewse,mtewse,1,1,U,,,,,False,REM_0094
+mtewwi,mtewwi,1,1,U,,,,,False,REM_0089
+mteyweli,mteyweli,1,1,U,,,,,False,REM_1003
+mto,mto,1,1,U,,,,,False,REM_0544
+mtotiwxne,mtotiwxne,1,1,U,,,,,False,REM_1044_B
+mtwye,mtwye,1,1,U,,,,,False,REM_0088
+mwetreli,mwetreli,1,1,U,,,,,False,REM_1044_D
+mxo,mxo,1,1,U,,,,,False,REM_0324
+mxrlosene,mxrlosene,1,1,U,,,,,False,REM_1003
+nbetw,nbetw,1,1,U,,,,,False,REM_0123
+nbrtd,nbrtd,1,1,U,,,,,False,REM_1044_D
+ndeyelte,ndeyelte,1,1,U,,,,,False,REM_1044_C
+ndkete,ndkete,1,1,U,,,,,False,REM_1044_E
+ne,ne,1,1,U,,,,,False,REM_0243
+neli,neli,1,1,U,,,,,False,REM_0054
+netemlodete,netemlodete,1,1,U,,,,,False,REM_1001
+netesemlolw,netesemlolw,1,1,U,,,,,False,REM_1044_E
+netewi,netewi,1,1,U,,,,,False,REM_1001
+netewitr,netewitr,1,1,U,,,,,False,REM_0283
+netewitror,netewitror,1,1,U,,,,,False,REM_0544
+newi,newi,1,1,U,,,,,False,REM_0408
+nhrorwidel,nhrorwidel,1,1,U,,,,,False,REM_1044_E
+nhsnye,nhsnye,1,1,U,,,,,False,REM_0260
+nhst,nhst,1,1,U,,,,,False,Meroe_14
+nir,nir,1,1,U,,,,,False,REM_1044_B
+nite,nite,1,1,U,,,,,False,F_O_20
+nkdeyo,nkdeyotowi,1,1,U,,,,,False,REM_0129
+nkdyteliso,nkdyteliso,1,1,U,,,,,False,REM_0042
+nkne,nkne,1,1,U,,,,,False,Meroe_27
+nli,nli,1,1,U,,,,,False,REM_1003
+nloti,nlotilo,1,1,U,,,,,False,REM_0247
+nmlitedx,nmlitedxlo,1,1,U,,,,,False,REM_0323
+nmrokyo,nmrokyoto,1,1,U,,,,,False,REM_1044_C
+nmrolde,nmrolde,1,1,U,,,,,False,REM_1044_B
+nni,nni,1,1,U,,,,,False,REM_0112
+nnibess,nnibess,1,1,U,,,,,False,Meroe_37
+nnkes,nn?keslo,1,1,U,,,,,False,REM_0045
+no,no,1,1,U,,,,,False,REM_0283
+nobow,nobow,1,1,U,,,,,False,REM_0098
+npeletnowi,npeletnowi,1,1,U,,,,,False,REM_1044_C
+nptbix,nptbix,1,1,U,,,,,False,REM_1003
+nptek,nptek,1,1,U,,,,,False,REM_0407
+nptewelnlol,nptewelnlol,1,1,U,,,,,False,REM_1044_E
+nsedkel,nsedkel,1,1,U,,,,,False,REM_0528
+nsedokes,nsedokes,1,1,U,,,,,False,REM_0094
+nsl,nsl,1,1,U,,,,,False,REM_1003
+nslw,nslw,1,1,U,,,,,False,REM_1003
+nsper,nsper,1,1,U,,,,,False,REM_0076
+ntdxr,ntdxr,1,1,U,,,,,False,REM_0080
+nte,nte,1,1,U,,,,,False,F_O_25
+ntepokl,ntepokl,1,1,U,,,,,False,Sh_3
+ntkelw,ntkelw,1,1,U,,,,,False,REM_0408
+ntme,ntmetowi,1,1,U,,,,,False,REM_0407
+ntmetwi,ntmetwi,1,1,U,,,,,False,REM_0407
+nxene,nxene,1,1,U,,,,,False,REM_0111
+nxredse,nxredse,1,1,U,,,,,False,REM_0125
+olbrse,olbrse?,1,1,U,,,,,False,REM_0122
+omole,omole,1,1,U,,,,,False,REM_1039
+oollreke,oo??ll??rekelo,1,1,U,,,,,False,REM_0521
+ose,ose,1,1,U,,,,,False,F_O_28
+pboli,pboli,1,1,U,,,,,False,REM_1003
+pbx,pbx,1,1,U,,,,,False,REM_0102
+pdit,pditto,1,1,U,,,,,False,Meroe_38
+pedekeselke,pedekeselke,1,1,U,,,,,False,REM_1003
+pedelmotbr,pedelmotbr,1,1,U,,,,,False,REM_0230
+pedemeyoti,pedemeyotito,1,1,U,,,,,False,REM_0247
+pedemoke,pedemokelowi,1,1,U,,,,,False,REM_0252
+pelmetreyose,pelmetreyose,1,1,U,,,,,False,REM_0131
+pelmosneyi,pelmosneyi,1,1,U,,,,,False,REM_0092
+pelxel,pelxel,1,1,U,,,,,False,REM_1044_C
+peml,peml,1,1,U,,,,,False,Sh_18
+penselitomdeno,pense?litomdeno?,1,1,U,,,,,False,REM_0122
+pertese,pertese,1,1,U,,,,,False,REM_1003
+pese,pese,1,1,U,,,,,False,F_O_29
+pesetolit,pesetolit,1,1,U,,,,,False,REM_0510
+pesey,peseyto,1,1,U,,,,,False,REM_0086
+pestili,pestili,1,1,U,,,,,False,REM_1003
+pestoneyi,pestoneyi,1,1,U,,,,,False,REM_1003
+pete,pete,1,1,U,,,,,False,REM_1039
+phe,phe,1,1,U,,,,,False,REM_0111
+pheme,pheme,1,1,U,,,,,False,REM_0089
+phl,phl,1,1,U,,,blessing verb,,False,Sh_16
+phlkete,phlkete,1,1,U,,,blessing verb,,False,REM_0289
+phokete,phokete,1,1,U,,,,,False,Sh_15
+phole,phole,1,1,U,,,,,False,Meroe_47
+pholketese,pholketese,1,1,U,,,,,False,REM_0528
+phonii,phonii,1,1,U,,,blessing verb,,False,REM_0234
+phope,phope,1,1,U,,,,,False,REM_0125
+phrsete,phrsetelow,1,1,U,,,,,False,REM_0501
+phy,phy,1,1,U,,,,,False,REM_1039
+pi,pi,1,1,U,,,,,False,REM_0312
+pibr,pibr,1,1,U,,,,,False,REM_0111
+pidketel,pidketel,1,1,U,,,,,False,REM_0094
+pidtd,pidtd,1,1,U,,,,,False,REM_0412
+pikedelwi,pikedelwi,1,1,U,,,,,False,REM_0094
+pikl,pikl,1,1,U,,,,,False,REM_0102
+pikn,pikn,1,1,U,,,,,False,REM_0102
+pilqoke,pilqoke,1,1,U,,,,,False,REM_0094
+pisidokte,pisidokte,1,1,U,,,blessing verb,,False,REM_0248
+pisihoolto,pisihoolto,1,1,U,,,blessing verb,,False,REM_0212
+pisiklekte,pisiklekte,1,1,U,,,,,False,REM_0299
+pisiplete,pisiplete,1,1,U,,,,,False,REM_0327
+pisiwekte,pisiwekte,1,1,U,,,blessing verb,,False,REM_0236
+pismte,pismte,1,1,U,,,blessing verb,,False,REM_0522
+pitosixerbxekese,pitosixerbxekese,1,1,U,,,blessing verb,,False,REM_0223
+pkrtrqorise,pkrtrqorise,1,1,U,,,,,False,REM_1044_C
+plhn,plhn,1,1,U,,,,,False,REM_0089
+pli,pli,1,1,U,,,,,False,REM_0102
+pmhe,pmhe,1,1,U,,,,,False,REM_0292
+pmxeq,pmxeq,1,1,U,,,,,False,REM_0079
+pnelimsiti,pneli?msit?i,1,1,U,,,,,False,REM_0074
+pnkk,pnkk,1,1,U,,,,,False,REM_1003
+pnqo,pnqoselo,1,1,U,,,,,False,REM_0078
+ponni,ponnilito,1,1,U,,,,,False,REM_0100
+pqmotxror,pqmotxror,1,1,U,,,,,False,REM_0544
+pqrili,pqrili,1,1,U,,,,,False,REM_1003
+pqrilke,pqrilke,1,1,U,,,,,False,REM_1003
+pqrle,pqrle,1,1,U,,,,,False,REM_0275
+pqrneyi,pqrneyi,1,1,U,,,,,False,REM_1003
+pqry,pqry,1,1,U,,,,,False,REM_0297
+psbix,psbix,1,1,U,,,,,False,REM_0541
+psdk,psdk,1,1,U,,,,,False,REM_0103
+psekese,psekese,1,1,U,,,,,False,REM_0284
+psetoleb,psetoleb,1,1,U,,,,,False,REM_0254
+psexkete,psexkete,1,1,U,,,blessing verb,,False,REM_0231
+pside,pside,1,1,U,,,,,False,REM_0409
+psidotedikete,psidotedikete,1,1,U,,,blessing verb,,False,REM_0217
+psikehkete,psikehkete,1,1,U,,,,,False,Sh_7
+psilke,psilke,1,1,U,,,,,False,REM_0311
+psimte,psimte,1,1,U,,,blessing verb,,False,REM_0519
+psiplte,psiplte,1,1,U,,,,,False,REM_0278
+psitx,psitx,1,1,U,,,,,False,REM_0214
+psitxb,psitxb,1,1,U,,,,,False,Sh_14
+psitxkese,psitxkese,1,1,U,,,,,False,REM_0528
+psix,psix,1,1,U,,,blessing verb,,False,REM_0531
+psixkete,psixkete,1,1,U,,,blessing verb,,False,REM_0212
+psixri,psixri,1,1,U,,,,,False,Meroe_38
+psixrketoo,psixrketoo,1,1,U,,,blessing verb,,False,REM_0519
+pskete,pskete,1,1,U,,,,,False,REM_0539
+psmte,psmte,1,1,U,,,blessing verb,,False,REM_0515
+psobrkte,psobrkte,1,1,U,,,,,False,REM_0515
+psobxte,psobxte,1,1,U,,,blessing verb,,False,REM_0245
+psoheb,psoheb,1,1,U,,,,,False,Sh_14
+psohebxte,psohebxte,1,1,U,,,,,False,REM_0264
+psohketese,psohketese,1,1,U,,,,,False,Meroe_46
+psoho,psoho,1,1,U,,,,,False,REM_0506
+psohy,psohy,1,1,U,,,blessing verb,,False,REM_0282
+psokete,psokete,1,1,U,,,blessing verb,,False,REM_0202
+psokte,psokte,1,1,U,,,blessing verb,,False,REM_0085
+psoktoe,psoktoe,1,1,U,,,,,False,REM_0528
+psolketese,psolketese,1,1,U,,,,,False,REM_0517
+psomte,psomte,1,1,U,,,,,False,Meroe_40
+psoxekete,psoxekete,1,1,U,,,blessing verb,,False,REM_0510
+psoxte,psoxte,1,1,U,,,blessing verb,,False,REM_0272
+pstoli,pstoli,1,1,U,,,,,False,REM_0325
+psx,psx,1,1,U,,,blessing verb,,False,REM_0517
+psxkete,psxkete,1,1,U,,,,,False,Sh_9
+ptiphete,ptip?h?e?te,1,1,U,,,,,False,REM_1044_D
+ptlteb,ptlteb,1,1,U,,,,,False,REM_0103
+ptmkide,ptmkide,1,1,U,,,,,False,REM_0094
+ptpo,ptpoto,1,1,U,,,,,False,REM_0094
+ptrekete,ptrekete,1,1,U,,,,,False,REM_0060
+ptrilise,ptrilise,1,1,U,,,,,False,REM_1044_C
+ptrq,ptrq,1,1,U,,,,,False,REM_0103
+ptside,ptside,1,1,U,,,,,False,REM_0094
+ptwdkete,ptwdkete,1,1,U,,,,,False,REM_0060
+pwide,pwide,1,1,U,,,,,False,REM_0408
+pwihte,pwihte,1,1,U,,,blessing verb,,False,REM_0325
+pwixrto,pwixrto,1,1,U,,,blessing verb,,False,REM_0222
+pwore,pwore,1,1,U,,,,,False,REM_1044_D
+pxem,pxemlo,1,1,U,,,,,False,REM_0074
+pxilh,pxilh,1,1,U,,,,,False,REM_0102
+pxinel,pxinel,1,1,U,,,,,False,REM_0094
+pxkete,pxkete,1,1,U,,,blessing verb,,False,REM_0293
+pxrpxte,p?xrpxte,1,1,U,,,,,False,REM_1003
+pxtotne,pxtotne,1,1,U,,,,,False,REM_1044_B
+py,py,1,1,U,,,,,False,REM_0094
+pyesi,pyesi,1,1,U,,,,,False,REM_0088
+pyk,pyk,1,1,U,,,,,False,REM_0094
+qebesewi,qebesewi,1,1,U,,,,,False,REM_1003
+qebesewit,qebesewit,1,1,U,,,,,False,REM_1003
+qebesewite,qebesewite,1,1,U,,,,,False,REM_1003
+qebesewiyerki,qebesewiyerki,1,1,U,,,,,False,REM_1003
+qebr,qebr,1,1,U,,,,,False,REM_0210
+qebt,qebtselowi,1,1,U,,,,,False,REM_0329
+qedetiroh,qedetiro?h,1,1,U,,,,,False,REM_0092
+qensker,qenskerlo,1,1,U,,,,,False,REM_0064
+qer,qer,1,1,U,,,,,False,REM_1003
+qeremye,qeremye,1,1,U,,,,,False,Sh_2
+qerliselw,qerliselw,1,1,U,,,,,False,REM_1003
+qesewisstselw,qesewiss?tselw,1,1,U,,,,,False,REM_0406
+qesmolk,qesmolk,1,1,U,,,,,False,REM_1044_C
+qesne,qesne,1,1,U,,,,,False,REM_1044_C
+qestni,qestn?i,1,1,U,,,,,False,REM_0521
+qetedeli,qetedeli,1,1,U,,,,,False,REM_0521
+qetedewiete,qetedewiete,1,1,U,,,,,False,REM_0406
+qetete,qetete,1,1,U,,,,,False,B_O_1
+qlebwitese,qlebwitese,1,1,U,,,,,False,REM_1003
+qlite,qlite,1,1,U,,,,,False,REM_0410
+qlx,qlx,1,1,U,,,,,False,REM_0406
+qoedi,qoedi,1,1,U,,,,,False,REM_0230
+qolebdebx,qolebdebx,1,1,U,,,,,False,REM_1044_D
+qolebtroheliwi,qolebtroheliw?i,1,1,U,,,,,False,REM_1044_D
+qolebwi,qolebwi,1,1,U,,,,,False,REM_1003
+qoleyesem,qoleyesemlowi,1,1,U,,,,,False,REM_0209
+qorb,qorbtowi,1,1,U,,,,,False,REM_0278
+qorbr,qorbr,1,1,U,,,,,False,REM_0541
+qorebki,qorebki,1,1,U,,,,,False,REM_1003
+qorelh,qorelh,1,1,U,,,,,False,REM_0094
+qorelik,qorelik,1,1,U,,,,,False,REM_0094
+qoremdese,qoremdese,1,1,U,,,,,False,REM_1044_B
+qoreneqori,qoreneqoriselowi,1,1,U,,,,,False,REM_0203
+qoreqoyeqosi,qoreqoyeqosi,1,1,U,,,,,False,Sh_6
+qoret,qoret,1,1,U,,,,,False,REM_0101
+qori,qorito,1,1,U,,,,,False,REM_0097
+qorodeli,qorodeli,1,1,U,,,,,False,REM_0089
+qorolye,qorolye,1,1,U,,,,,False,REM_0545
+qorp,qorpselo,1,1,U,,,,,False,REM_0078
+qoye,qoye,1,1,U,,,,,False,REM_0249
+qr,qr,1,1,U,,,,,False,REM_0094
+qrisel,qrisel,1,1,U,,,,,False,REM_1003
+qrke,qrke,1,1,U,,,,,False,REM_0094
+qrleb,qrleb,1,1,U,,,,,False,REM_0094
+qrneyi,qrneyi,1,1,U,,,,,False,REM_0094
+qrsenise,qrsenise?,1,1,U,,,,,False,REM_0409
+qs,qs,1,1,U,,,,,False,REM_0075
+qyithl,qyithl,1,1,U,,,,,False,REM_0094
+r,r,1,1,U,,,,,False,Meroe_44
+rekel,rekel,1,1,U,,,,,False,REM_0410
+reketese,reketese,1,1,U,,,blessing verb,,False,Meroe_46
+ren,ren,1,1,U,,,,,False,REM_0088
+reqore,reqorelowi,1,1,U,,,,,False,REM_0264
+resi,resi,1,1,U,,,,,False,F_O_39
+rihli,rihli,1,1,U,,,,,False,REM_0521
+risliselw,risliselw,1,1,U,,,,,False,REM_0406
+rkete,rkete,1,1,U,,,,,False,REM_0531
+rketese,rketese,1,1,U,,,,,False,REM_0517
+rktel,rk?tel,1,1,U,,,,,False,REM_0074
+rmloteyetepnk,rmloteyetepnk,1,1,U,,,,,False,REM_1044_B
+rmnite,rmnite,1,1,U,,,,,False,Meroe_14
+ro,ro,1,1,U,,,,,False,D_O_1
+rob,rob,1,1,U,,,,,False,F_O_25
+roslleb,roslleb,1,1,U,,,,,False,REM_0321
+rse,rse,1,1,U,,,,,False,REM_0544
+rtebkwi,rtebkwi,1,1,U,,,,,False,REM_0299
+rtel,rtel,1,1,U,,,,,False,REM_1044_C
+rtey,rtey,1,1,U,,,,,False,REM_0280
+s,s,1,1,U,,,,,False,B_O_3
+sbeleqe,sbeleqe,1,1,U,,,,,False,REM_0524
+sberxi,sberxi,1,1,U,,,,,False,REM_1044_C
+sbk,sbk,1,1,U,,,,,False,F_O_24
+sbl,sbl,1,1,U,,,,,False,REM_1003
+sbtn,sbtn,1,1,U,,,,,False,Meroe_44
+sbw,sbw,1,1,U,,,,,False,REM_1044_C
+sdemde,sdemdeselo,1,1,U,,,,,False,REM_0520
+sderb,sderb,1,1,U,,,,,False,F_O_35
+sdotety,sdotety,1,1,U,,,,,False,REM_0083
+sdrte,sdrte,1,1,U,,,,,False,REM_0101
+sdrtelh,sdrtelh,1,1,U,,,,,False,REM_0101
+seblx,seblx,1,1,U,,,,,False,REM_1003
+seblxe,seblxe,1,1,U,,,,,False,REM_1003
+seblxenoke,seblxenoke,1,1,U,,,,,False,REM_1044_D
+sebqesewi,sebqesewi,1,1,U,,,,,False,REM_1001
+sedew,sedew,1,1,U,,,,,False,REM_1044_E
+sekese,sekese,1,1,U,,,,,False,F_O_25
+sel,sel,1,1,U,,,,,False,REM_1044_D
+seleleke,seleleke,1,1,U,,,,,False,REM_0094
+seleleyte,seleleyte,1,1,U,,,,,False,REM_0094
+seli,seli,1,1,U,,,,,False,REM_1039
+semekeke,semekeke,1,1,U,,,,,False,REM_0326
+semldolh,semldolh,1,1,U,,,,,False,REM_0313
+semle,semle,1,1,U,,,,,False,REM_0094
+semsti,semsti,1,1,U,,,,,False,REM_0114
+seqe,seqe,1,1,U,,,,,False,Meroe_44
+ser,ser,1,1,U,,,,,False,F_O_24
+setesw,setesw,1,1,U,,,,,False,REM_0321
+setni,setni,1,1,U,,,,,False,REM_0521
+setol,setol,1,1,U,,,,,False,REM_0329
+sewi,sewi,1,1,U,,,,,False,REM_1039
+sewide,sewide,1,1,U,,,,,False,REM_0094
+sewit,sewit,1,1,U,,,,,False,REM_0091C
+sewitw,sewitw,1,1,U,,,,,False,REM_0406
+sewnete,sewnete,1,1,U,,,,,False,REM_1039
+shtlh,shtlhlo,1,1,U,,,,,False,REM_0521
+sibwi,sibwi,1,1,U,,,,,False,REM_0129
+silwdetetetewi,silwdetetetewi,1,1,U,,,,,False,REM_0045
+sime,simeto,1,1,U,,,,,False,F_O_14
+siml,simltelowi,1,1,U,,,,,False,REM_0211
+simlok,simlok,1,1,U,,,,,False,REM_0094
+simlotest,simlotestto,1,1,U,,,,,False,REM_0328
+sipesiye,sipesiye,1,1,U,,,,,False,REM_0089
+siqyete,siqyete,1,1,U,,,,,False,REM_0409
+siremrek,siremreklowi,1,1,U,,,,,False,REM_0518
+sirlmroke,sirlmroke,1,1,U,,,,,False,REM_0065
+siwi,siwi,1,1,U,,,,,False,Sh_7
+siwiwil,siwiwil,1,1,U,,,,,False,Sh_7
+siyeteli,siyeteli,1,1,U,,,,,False,REM_0097
+sk,sk,1,1,U,,,,,False,REM_0074
+skel,skel,1,1,U,,,,,False,REM_0111
+skle,skle,1,1,U,,,,,False,REM_0094
+sklw,sklw,1,1,U,,,,,False,Meroe_51
+skneye,skneye,1,1,U,,,,,False,Meroe_24
+sle,sle,1,1,U,,,,,False,B_O_2
+sleqeteyi,sleqeteyi,1,1,U,,,,,False,REM_0083
+sliselw,sliselw,1,1,U,,,,,False,REM_0406
+slxse,slxse,1,1,U,,,,,False,REM_0243
+smenetone,smenetone,1,1,U,,,,,False,F_O_5
+smle,smle,1,1,U,,,,,False,REM_0324
+smrso,sm?rso,1,1,U,,,,,False,REM_0278
+smtlh,smtlhlowi,1,1,U,,,,,False,REM_0518
+snemdet,snemdet,1,1,U,,,,,False,REM_0279
+snetelh,snetelh,1,1,U,,,,,False,REM_0229
+snn,snnlitowi,1,1,U,,,,,False,REM_0237
+snnebli,snneblilo,1,1,U,,,,,False,REM_0108
+sob,sob,1,1,U,,,,,False,REM_0094
+sobneti,sobneti,1,1,U,,,,,False,REM_0089
+sobneyi,sobneyi,1,1,U,,,,,False,REM_0094
+soborete,soborete,1,1,U,,,,,False,REM_0407
+sohekete,sohekete,1,1,U,,,,,False,REM_0501
+soniyms,soniymsto,1,1,U,,,,,False,REM_0328
+sorkxror,sorkxror,1,1,U,,,,,False,REM_0002
+sotnkr,sotnkr,1,1,U,,,,,False,REM_0217
+sowte,sowte,1,1,U,,,,,False,REM_0408
+sq,sq,1,1,U,,,,,False,REM_0094
+sqdtelise,sqdtelise,1,1,U,,,,,False,REM_1044_D
+sqke,sqkelowi,1,1,U,,,,,False,REM_0129
+sqoltebmde,sqoltebmde,1,1,U,,,,,False,REM_0088
+sqori,sqoritowi,1,1,U,,,,,False,REM_0253
+sqoskin,sqoskinlo,1,1,U,,,,,False,REM_0091B
+sqoymo,sqoymo,1,1,U,,,,,False,F_O_35
+sqrliporese,sqrliporese,1,1,U,,,,,False,REM_1044_C
+sqtdon,sqtdon,1,1,U,,,,,False,REM_1044_C
+sqtelh,sqtelhlo,1,1,U,,,,,False,REM_0097
+sqyes,sqyes,1,1,U,,,,,False,REM_0094
+srbex,srbex,1,1,U,,,,,False,F_O_35
+sretk,sretklo,1,1,U,,,,,False,REM_1024
+srh,srh,1,1,U,,,,,False,REM_0311
+srq,srqlowi,1,1,U,,,,,False,REM_0270
+srw,srw,1,1,U,,,,,False,Meroe_41
+srwene,srwene,1,1,U,,,,,False,REM_0256
+srxi,srxi,1,1,U,,,,,False,F_O_8
+ssihe,ssihetelo,1,1,U,,,,,False,REM_0137
+ssihete,ssihete,1,1,U,,,,,False,REM_0406
+ssimetele,ssimetele,1,1,U,,,,,False,F_O_18
+ssinoli,ssinoli,1,1,U,,,,,False,Meroe_27
+ssorlh,ssorlh,1,1,U,,,,,False,REM_0503
+stebe,stebetowi,1,1,U,,,,,False,REM_0325
+stebese,stebese,1,1,U,,,,,False,REM_1044_E
+stedebte,s?tedebte,1,1,U,,,,,False,REM_1003
+stmd,stmd,1,1,U,,,,,False,REM_0544
+stmde,stmdetowi,1,1,U,,,,,False,REM_0288
+stmdet,stmdet,1,1,U,,,,,False,REM_0254
+stn,stn,1,1,U,,,,,False,REM_1044_B
+stq,stq,1,1,U,,,,,False,REM_0117
+stx,stx,1,1,U,,,,,False,F_O_39
+stxemo,stxemolowi,1,1,U,,,,,False,REM_0207
+stxne,stxne,1,1,U,,,,,False,F_O_39
+stxnebereke,stxnebereke,1,1,U,,,,,False,REM_1044_D
+sw,sw,1,1,U,,,,,False,REM_0094
+swey,swey,1,1,U,,,,,False,REM_1044_C
+sweyi,sweyi,1,1,U,,,,,False,REM_0229
+sweyxlbetke,sweyxlbetke,1,1,U,,,,,False,REM_1044_C
+sxe,sxe,1,1,U,,,,,False,REM_0243
+sxibehe,sxibehe,1,1,U,,,,,False,REM_0260
+sxkte,sxkte,1,1,U,,,,,False,REM_0542
+sxseli,sxseli,1,1,U,,,,,False,REM_1044_E
+sytl,sytl,1,1,U,,,,,False,REM_1044_C
+tbe,tbe,1,1,U,,,,,False,REM_1044_C
+tbhrey,tbhrey,1,1,U,,,,,False,REM_0282
+tbitnideb,tbitnideb,1,1,U,,,,,False,REM_1003
+tbkid,tbkid,1,1,U,,,,,False,REM_0043
+tblbl,tblbl,1,1,U,,,,,False,REM_0280
+tbrke,tbrke,1,1,U,,,,,False,REM_1003
+tbxemxr,tbxemxr,1,1,U,,,,,False,REM_0247
+tdb,tdbto,1,1,U,,,,,False,REM_0101
+tdomne,tdomne,1,1,U,,,,,False,REM_0094
+tdx,tdxlo,1,1,U,,,,,False,REM_0543
+tdxinetror,tdxinetror,1,1,U,,,,,False,REM_0083
+tdxsene,tdxsene,1,1,U,,,,,False,REM_1044_E
+tdxte,tdxte,1,1,U,,,,,False,REM_0516
+tebedekid,tebedekid,1,1,U,,,,,False,F_O_21
+tebey,tebeylowi,1,1,U,,,,,False,REM_0243
+tebisilh,tebisilhlowi,1,1,U,,,,,False,REM_0130
+tebwetelikolw,tebwetelik?o?lw?,1,1,U,,,,,False,REM_0122
+tedd,tedd,1,1,U,,,,,False,REM_1044_E
+tedeqel,tedeqel,1,1,U,,,,,False,REM_1044_B
+tedxte,tedxte,1,1,U,,,,,False,REM_0203
+teirrpxl,teirrpxl,1,1,U,,,,,False,REM_0327
+teke,teke,1,1,U,,,,,False,F_O_37
+tekeye,tekeye,1,1,U,,,,,False,REM_0533
+tele,tele,1,1,U,,,,,False,REM_0532
+telh,telh,1,1,U,,,,,False,F_O_36
+teli,teli,1,1,U,,,,,False,REM_0021
+telm,telm,1,1,U,,,,,False,REM_0128
+temkene,temkene,1,1,U,,,,,False,Sh_7
+tendtiney,tendtiney,1,1,U,,,,,False,REM_0406
+tenekelsesenseli,tenekel?sesenseli,1,1,U,,,,,False,REM_0075
+tenekelxenelteswi,tenekelxenelteswi,1,1,U,,,,,False,REM_0075
+tenekitnide,tenekitnide,1,1,U,,,,,False,REM_0504
+teni,teni,1,1,U,,,,,False,REM_0088
+tenke,tenke,1,1,U,,,,,False,REM_0075
+tenowitw,tenowitw,1,1,U,,,,,False,REM_0410
+tepeyetmite,tepeyetmite,1,1,U,,,,,False,REM_0131
+ter,ter,1,1,U,,,,,False,REM_0524
+terekelise,terekelise,1,1,U,,,,,False,REM_0094
+terekete,terekete,1,1,U,,,,,False,REM_0094
+tereqebte,tereqebte,1,1,U,,,,,False,REM_1044_C
+tereqosewi,tereqosewi,1,1,U,,,,,False,REM_1001
+terese,terese,1,1,U,,,,,False,REM_0049
+teriqqdr,teriqqdr,1,1,U,,,,,False,REM_0412
+teris,teris,1,1,U,,,,,False,REM_0407
+terise,terise,1,1,U,,,,,False,REM_0094
+terite,terite,1,1,U,,,,,False,REM_1044_B
+teriteqseqore,te?riteqseqore,1,1,U,,,,,False,REM_0092
+teritibre,teritibre,1,1,U,,,,,False,REM_1044_B
+teritk,teritkto,1,1,U,,,,,False,REM_1044_B
+terol,terol,1,1,U,,,,,False,REM_1044_D
+teselke,teselke,1,1,U,,,,,False,REM_1003
+tesont,tesont,1,1,U,,,,,False,REM_1044_B
+tetbl,tetbl,1,1,U,,,,,False,Sh_19
+tete,tete,1,1,U,,,,,False,REM_0286
+tewi,tewi,1,1,U,,,,,False,REM_0243
+tewwi,tewwi,1,1,U,,,,,False,REM_0075
+tewwibxe,tewwibxe,1,1,U,,,,,False,REM_1003
+tewwibxt,tewwibxt,1,1,U,,,,,False,REM_1003
+thelw,t?helw,1,1,U,,,,,False,REM_1044_C
+tidbli,tidbli,1,1,U,,,,,False,Meroe_47
+tike,tike,1,1,U,,,,,False,REM_0281
+tilyeyki,tilyeyki,1,1,U,,,,,False,REM_0094
+timhe,timhe,1,1,U,,,,,False,REM_1044_B
+timloqese,timloqese,1,1,U,,,,,False,F_O_5
+tineso,tineso,1,1,U,,,,,False,F_O_33
+tinneke,tinneke,1,1,U,,,,,False,REM_1003
+tinnki,tinnki,1,1,U,,,,,False,REM_1003
+tiselke,tiselke,1,1,U,,,,,False,REM_0076
+tit,tit,1,1,U,,,,,False,REM_0230
+tiy,tiy,1,1,U,,,,,False,REM_0116
+tk,tkto,1,1,U,,,,,False,REM_1044_E
+tkbte,tkbte,1,1,U,,,,,False,REM_0094
+tkbxe,tkbxelo,1,1,U,,,,,False,REM_0521
+tkid,tkid,1,1,U,,,,,False,F_O_18
+tkidemni,tkidemni,1,1,U,,,,,False,REM_0060
+tkinelw,tkinelw,1,1,U,,,,,False,F_O_3
+tkite,tkite,1,1,U,,,,,False,REM_0532
+tkkete,tkkete,1,1,U,,,,,False,Meroe_51
+tklise,tklise,1,1,U,,,,,False,REM_1044_E
+tklwi,tklwi,1,1,U,,,,,False,REM_0094
+tlo,tlo,1,1,U,,,,,False,REM_0119
+tlolise,tlolise,1,1,U,,,,,False,REM_0094
+tmd,tmd,1,1,U,,,,,False,REM_1039
+tme,tme,1,1,U,,,,,False,REM_1044_C
+tmeteke,tmeteke,1,1,U,,,,,False,REM_0408
+tmhyl,tmhy?l,1,1,U,,,,,False,REM_1039
+tmlloorde,tmlloorde,1,1,U,,,,,False,REM_0059
+tmlteke,tmlteke,1,1,U,,,,,False,REM_0408
+tmneteke,tmneteke,1,1,U,,,,,False,F_O_19
+tnbelile,tnbelile,1,1,U,,,,,False,Sh_6
+tne,tne,1,1,U,,,,,False,F_O_19
+tnese,tnese,1,1,U,,,,,False,F_O_21
+tneye,tneye,1,1,U,,,,,False,REM_0096
+tneyinewitw,tneyinewitw,1,1,U,,,,,False,REM_0407
+tnki,tnki,1,1,U,,,,,False,REM_1001
+tnnietilw,tnn?ietilw,1,1,U,,,,,False,REM_0409
+tnokedd,tnokedd,1,1,U,,,,,False,REM_0075
+tntete,tntete,1,1,U,,,,,False,REM_0504
+tokese,tokese,1,1,U,,,,,False,D_O_1
+tolise,tolise,1,1,U,,,,,False,B_O_3
+tom,tomlo,1,1,U,,,,,False,REM_0408
+tordekersol,tordekersol,1,1,U,,,,,False,D_O_1
+tpeloqe,tpeloqe,1,1,U,,,,,False,F_O_1
+tpke,tpke,1,1,U,,,,,False,REM_0094
+tqe,tqe,1,1,U,,,,,False,REM_0310
+tqneyoselisrote,tqneyoselis?rote,1,1,U,,,,,False,REM_1044_D
+trekete,trekete,1,1,U,,,,,False,REM_0059
+trene,trene,1,1,U,,,,,False,REM_0086
+trense,t?rense,1,1,U,,,,,False,REM_0092
+treqe,treqe,1,1,U,,,,,False,REM_0409
+trodeb,trodeb,1,1,U,,,,,False,REM_1003
+trodebkte,trod?ebkte,1,1,U,,,,,False,REM_1003
+trodeseli,trodeseli,1,1,U,,,,,False,F_O_3
+trodeselw,trodeselw,1,1,U,,,,,False,F_O_1
+tronel,t?ronel,1,1,U,,,,,False,REM_1003
+trose,trose,1,1,U,,,,,False,REM_0094
+trot,trot,1,1,U,,,,,False,REM_0101
+troy,troy,1,1,U,,,,,False,Meroe_51
+troyse,troyse,1,1,U,,,,,False,Meroe_44
+trqometeli,trqometeli,1,1,U,,,,,False,REM_0228
+tsemerehwy,tsemerehwy,1,1,U,,,,,False,REM_0543
+tseno,tseno,1,1,U,,,,,False,F_O_40
+tsiseml,tsiseml,1,1,U,,,,,False,D_O_1
+ttnetenwekid,ttnetenwekid,1,1,U,,,,,False,REM_1044_B
+twd,twdto,1,1,U,,,,,False,REM_0101
+twdkete,twdkete,1,1,U,,,,,False,REM_0059
+txbxte,txbxte,1,1,U,,,,,False,REM_0267
+txe,txelo,1,1,U,,,,,False,REM_0101
+txeb,txebto,1,1,U,,,,,False,REM_0101
+txeneye,txeneye,1,1,U,,,,,False,REM_0094
+txne,txne,1,1,U,,,,,False,REM_1044_B
+wbl,wbl,1,1,U,,,,,False,REM_1044_D
+wbqobte,wbqobte,1,1,U,,,,,False,REM_0094
+wdeplke,wdeplke,1,1,U,,,,,False,REM_0409
+wdtoartde,wdtoartde,1,1,U,,,,,False,REM_1044_E
+wdtr,wdtr,1,1,U,,,,,False,F_O_17
+weakidd,weakidd,1,1,U,,,,,False,REM_0092
+webxlit,webxlit,1,1,U,,,,,False,REM_0407
+wedi,wedi,1,1,U,,,,,False,REM_0094
+wene,wene,1,1,U,,,,,False,REM_0094
+wetelxe,wetelxe,1,1,U,,,,,False,REM_1003
+weteya,weteyato,1,1,U,,,,,False,REM_0409
+wetneyinoqeli,wetneyinoqeli,1,1,U,,,,,False,REM_0276
+widel,widel,1,1,U,,,,,False,REM_0412
+wil,wil,1,1,U,,,,,False,REM_0101
+wim,wim,1,1,U,,,,,False,F_O_32
+winqeremse,winqeremse,1,1,U,,,,,False,F_O_1
+witese,witese,1,1,U,,,,,False,REM_1003
+wiyleb,wiyleb,1,1,U,,,,,False,REM_0103
+wkdiwikete,wkdiwikete,1,1,U,,,,,False,REM_0094
+wkene,wkene?,1,1,U,,,,,False,REM_0092
+wkete,wkete,1,1,U,,,,,False,REM_1044_C
+wlbxetel,wlbxetel,1,1,U,,,,,False,REM_0407
+wleke,wleke,1,1,U,,,,,False,REM_0278
+wlikidbte,wlikidbte,1,1,U,,,,,False,REM_1003
+wneli,wneli,1,1,U,,,,,False,REM_0278
+wo,wo,1,1,U,,,,,False,REM_0311
+womnisekroro,womnisekrorolowi,1,1,U,,,,,False,REM_0241
+womnits,womnits,1,1,U,,,,,False,REM_0312
+wopike,wopike,1,1,U,,,,,False,REM_0094
+wople,wople,1,1,U,,,,,False,REM_0094
+woroteliye,woroteliyelo,1,1,U,,,,,False,REM_0221
+wospeykes,wospeykes,1,1,U,,,,,False,REM_0075
+wosqos,wosqos,1,1,U,,,,,False,REM_0075
+wosseperite,wosseperite,1,1,U,,,,,False,REM_0088
+wostkel,wostkel,1,1,U,,,,,False,Sh_19
+woswhe,woswhe,1,1,U,,,,,False,REM_0412
+wretxnms,wretxnmstowi,1,1,U,,,,,False,REM_0292
+wrewxeli,wrewxeli,1,1,U,,,,,False,REM_1003
+wrse,wrse,1,1,U,,,,,False,REM_0409
+wrtxn,wrtxn,1,1,U,,,,,False,REM_0332
+ws,ws,1,1,U,,,,,False,REM_0412
+wstsyeartsyete,wstsyeartsyete,1,1,U,,,,,False,REM_1044_C
+wteb,wteb,1,1,U,,,,,False,REM_0094
+wtedete,wtedete,1,1,U,,,,,False,REM_1003
+wtedetelebk,wtedetelebk,1,1,U,,,,,False,REM_1003
+wtemrosi,wtemrosi,1,1,U,,,,,False,REM_1044_B
+wtotrse,wtotrse,1,1,U,,,,,False,REM_1044_B
+wwike,wwikelo,1,1,U,,,,,False,REM_0247
+wxm,wxmlowi,1,1,U,,,,,False,REM_0539
+wyed,wyed,1,1,U,,,,,False,REM_0094
+wyskitewitkw,wyskitewitkw,1,1,U,,,,,False,REM_0521
+xbxs,xbxs,1,1,U,,,,,False,REM_0088
+xelbine,xelbine,1,1,U,,,,,False,REM_0510
+xheol,xheol,1,1,U,,,,,False,REM_0517
+xiretteneyi,xiretteneyi,1,1,U,,,,,False,REM_0094
+xirl,xirl,1,1,U,,,,,False,REM_0407
+xitkkete,xitkkete,1,1,U,,,,,False,REM_0130
+xiwr,xiwr,1,1,U,,,,,False,REM_0094
+xlbiwi,xlbiwi,1,1,U,,,,,False,REM_1044_C
+xlhlye,xlhlye,1,1,U,,,,,False,REM_0267
+xlmwi,xlmwi,1,1,U,,,blessing verb,,False,REM_0299
+xlosi,xlosi,1,1,U,,,,,False,REM_0088
+xmhelli,xmhelli,1,1,U,,,,,False,REM_0327
+xml,xml,1,1,U,,,,,False,Sh_15
+xmll,xmll,1,1,U,,,,,False,REM_0267
+xmlolp,xmlolp,1,1,U,,,,,False,Sh_10
+xmlot,xmlot,1,1,U,,,,,False,REM_0060
+xmomole,xmomole,1,1,U,,,,,False,REM_0130
+xmosidt,xmosidt,1,1,U,,,,,False,Meroe_27
+xmyl,xmyl,1,1,U,,,,,False,REM_0288
+xo,xo,1,1,U,,,,,False,F_O_39
+xris,xris?,1,1,U,,,,,False,REM_0409
+xrism,xrismlo,1,1,U,,,,,False,REM_0409
+xrke,xrke,1,1,U,,,,,False,REM_0528
+xrkete,xrkete,1,1,U,,,,,False,REM_0297
+xrkte,xrkte,1,1,U,,,,,False,Meroe_42
+xrpene,xrpene,1,1,U,,,,,False,REM_0297
+xrpne,xrpne,1,1,U,,,,,False,REM_0230
+xrpxeneyi,xrpxeneyi,1,1,U,,,,,False,REM_0094
+xrpxsemlol,xrpxsemlol,1,1,U,,,,,False,REM_1044_B
+xrqibliq,xrqibliq,1,1,U,,,,,False,REM_0406
+xtebemeyose,xtebemeyose,1,1,U,,,,,False,REM_1044_B
+xtekkesdestel,xtekkesdestel,1,1,U,,,,,False,REM_0247
+xtke,xtkelo,1,1,U,,,,,False,REM_0089
+xwitllw,xwitllw,1,1,U,,,,,False,REM_0028
+xwitror,xwitror,1,1,U,,,,,False,REM_0544
+ydekel,ydekel,1,1,U,,,,,False,REM_1001
+yeberwi,yeberwi,1,1,U,,,,,False,REM_0123
+yebye,yebye,1,1,U,,,,,False,REM_0121
+yedeyke,yedeyketelo,1,1,U,,,,,False,REM_0521
+yedk,yedk,1,1,U,,,,,False,REM_1003
+yekbx,yekbx,1,1,U,,,,,False,REM_0346
+yekseni,yekseni,1,1,U,,,,,False,REM_0408
+yel,yel,1,1,U,,,blessing verb,,False,Meroe_25
+yelbilise,yelbilise,1,1,U,,,,,False,REM_0408
+yelebil,yelebil,1,1,U,,,,,False,REM_0408
+yeli,yeli,1,1,U,,,,,False,REM_0408
+yeosebe,yeosebe,1,1,U,,,,,False,REM_1003
+yeplte,yeplte,1,1,U,,,blessing verb,,False,REM_0279
+yeqe,yeqe,1,1,U,,,,,False,REM_0126
+yeqoqebliso,yeqoqebliso,1,1,U,,,,,False,F_O_30
+yere,yere,1,1,U,,,,,False,REM_0088
+yereke,yereke,1,1,U,,,,,False,B_O_3
+yerilw,yerilw,1,1,U,,,,,False,REM_0408
+yerltxnke,yerl?txnke,1,1,U,,,,,False,REM_0409
+yeroteke,yeroteke,1,1,U,,,,,False,REM_0269
+yese,yese,1,1,U,,,,,False,REM_0408
+yesebe,yesebe,1,1,U,,,,,False,REM_1003
+yesebewitese,yesebewitese,1,1,U,,,,,False,REM_1003
+yeseqor,yeseqor,1,1,U,,,,,False,REM_0312
+yesw,yesw,1,1,U,,,,,False,REM_0410
+yet,yet,1,1,U,,,,,False,REM_0114
+yete,yete,1,1,U,,,,,False,F_O_10
+yetebxe,yetebxe,1,1,U,,,,,False,REM_0101
+yeteneye,yeteneye,1,1,U,,,,,False,REM_0537
+yetetke,yetetke,1,1,U,,,,,False,REM_0097
+yetkbxi,yetkbxi,1,1,U,,,,,False,REM_1003
+yetlw,yetlw,1,1,U,,,,,False,Meroe_51
+yetmdeqebl,yetmdeqebltowi,1,1,U,,,,,False,REM_0544
+yetmetlhl,yetmetlhl,1,1,U,,,,,False,REM_0217
+yetmetne,yetmetne,1,1,U,,,,,False,REM_0217
+yetoheter,yetoheter,1,1,U,,,,,False,REM_0511
+yetolxe,yetolxe,1,1,U,,,,,False,REM_0094
+yetre,yetre,1,1,U,,,,,False,REM_0410
+yetxte,yetxte,1,1,U,,,,,False,Meroe_34
+yewi,yewi,1,1,U,,,,,False,REM_0111
+yeyk,yeyk,1,1,U,,,,,False,REM_0094
+yh,yh,1,1,U,,,,,False,F_O_26
+yhi,yhi,1,1,U,,,,,False,REM_0407
+yibx,yibx,1,1,U,,,,,False,REM_0408
+yidokete,yidokete,1,1,U,,,,,False,REM_0243
+yidotediyekese,yidotediyekese,1,1,U,,,,,False,REM_0261
+yidoteni,yidoteni,1,1,U,,,blessing verb,,False,REM_0299
+yidwkte,yidwkte,1,1,U,,,,,False,REM_1001
+yidxlseni,yidxlseni,1,1,U,,,,,False,REM_0409
+yih,yih,1,1,U,,,,,False,REM_0205
+yihbxte,yihbxte,1,1,U,,,,,False,REM_0137
+yihkete,yihkete,1,1,U,,,,,False,REM_0507
+yilolise,yilolise,1,1,U,,,,,False,REM_0520
+yimte,yimte,1,1,U,,,blessing verb,,False,REM_0509
+yini,yini,1,1,U,,,,,False,REM_0101
+yinnid,yinnidtelo,1,1,U,,,,,False,REM_1001
+yinnido,yinnidolo,1,1,U,,,,,False,REM_1001
+yinnidteo,yinnidteo,1,1,U,,,,,False,REM_1001
+yinnidtesebabxli,yinnidtesebabxli,1,1,U,,,,,False,REM_1001
+yiremene,yiremene,1,1,U,,,,,False,REM_0289
+yiretwi,yiretwi,1,1,U,,,,,False,REM_0407
+yiroh,yiroh?,1,1,U,,,,,False,REM_1003
+yisebohe,yisebohe,1,1,U,,,,,False,Sh_6
+yisemeniye,yisemeniye,1,1,U,,,,,False,REM_0094
+yismeniye,yismeniye,1,1,U,,,,,False,REM_0094
+yiteb,yiteb,1,1,U,,,,,False,REM_0007
+yitek,yitek,1,1,U,,,,,False,REM_0056
+yiteseni,yiteseni,1,1,U,,,,,False,REM_0408
+yiti,yiti,1,1,U,,,,,False,REM_0094
+yitki,yitkitelo,1,1,U,,,,,False,REM_0132
+yitnidebxel,yitnidebxel,1,1,U,,,,,False,REM_1003
+yitxbxte,yitxbxte,1,1,U,,,,,False,REM_0137
+yiwdke,yi?wdkelo,1,1,U,,,,,False,REM_0521
+yiwebxte,yiwebxte,1,1,U,,,,,False,REM_0137
+yiwriyipno,yiwriyipno,1,1,U,,,,,False,REM_0123
+yixrtenkelw,yixrtenkelw,1,1,U,,,,,False,REM_0406
+ykle,ykle,1,1,U,,,,,False,REM_0094
+yl,yl,1,1,U,,,,,False,F_O_26
+yld,yld,1,1,U,,,,,False,F_O_24
+ylseni,ylseni,1,1,U,,,,,False,REM_0409
+ylxne,ylxne,1,1,U,,,,,False,REM_0430
+ymel,ymel,1,1,U,,,,,False,REM_0088
+yni,yni,1,1,U,,,,,False,REM_0101
+ynkteke,ynkteketo,1,1,U,,,,,False,REM_1044_C
+yoheb,yoheb,1,1,U,,,blessing verb,,False,REM_0135
+yokemln,yokemln,1,1,U,,,,,False,REM_0311
+yonpx,yonpxto,1,1,U,,,,,False,REM_1044_B
+yoplet,yoplet,1,1,U,,,,,False,REM_1044_D
+yotowkete,yotowke?te,1,1,U,,,,,False,REM_1044_C
+yotremlewidetopmsen,yotremlewidetopmsen,1,1,U,,,,,False,REM_1044_B
+yqot,yqot?,1,1,U,,,,,False,REM_1003
+yrohe,yrohetelo,1,1,U,,,,,False,REM_0089
+yrs,yrs,1,1,U,,,,,False,REM_0406
+ysdrpt,ys?drpt,1,1,U,,,,,False,REM_1044_D
+ysebet,ysebet,1,1,U,,,,,False,REM_0094
+ysebete,ysebete,1,1,U,,,,,False,REM_0094
+ysreseni,ysreseni,1,1,U,,,,,False,REM_0409
+yte,yte,1,1,U,,,,,False,REM_0408
+ytekes,ytekes,1,1,U,,,,,False,REM_0076
+ytese,ytese,1,1,U,,,,,False,REM_1003
+ytewdseni,ytewdsen?i,1,1,U,,,,,False,REM_0409
+ytlekete,ytlekete,1,1,U,,,,,False,REM_0410
+ytpo,ytpoto,1,1,U,,,,,False,REM_0094
+ytx,ytxto,1,1,U,,,,,False,REM_0089
+ywidl,ywidl,1,1,U,,,,,False,REM_0407
+yykel,yykel,1,1,U,,,,,False,REM_1001

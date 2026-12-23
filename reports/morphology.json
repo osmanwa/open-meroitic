@@ -1,0 +1,156 @@
+{
+ "types": 2649,
+ "MDL (Morfessor)": {
+  "recall_stem_boundary": 0.6938775510204082,
+  "precision": 0.6538461538461539,
+  "words": 147
+ },
+ "branching entropy": {
+  "recall_stem_boundary": 0.3401360544217687,
+  "precision": 0.21929824561403508,
+  "words": 147
+ },
+ "baseline: cut last sign": {
+  "recall_stem_boundary": 0.14285714285714285,
+  "precision": 0.14285714285714285,
+  "words": 147
+ },
+ "baseline: random cut": {
+  "recall_stem_boundary": 0.17816326530612245,
+  "precision": 0.17816326530612245,
+  "words": 147.0
+ },
+ "productive_endings": [
+  [
+   "l",
+   53,
+   "recognised"
+  ],
+  [
+   "wi",
+   42,
+   "recognised"
+  ],
+  [
+   "i",
+   40,
+   "recognised"
+  ],
+  [
+   "e",
+   34,
+   "recognised"
+  ],
+  [
+   "te",
+   34,
+   "recognised"
+  ],
+  [
+   "lo",
+   31,
+   "recognised"
+  ],
+  [
+   "se",
+   31,
+   "recognised"
+  ],
+  [
+   "li",
+   30,
+   "recognised"
+  ],
+  [
+   "o",
+   29,
+   "recognised"
+  ],
+  [
+   "lowi",
+   24,
+   "recognised"
+  ],
+  [
+   "owi",
+   22,
+   "recognised"
+  ],
+  [
+   "kete",
+   15,
+   "recognised"
+  ],
+  [
+   "eb",
+   15,
+   "not in list"
+  ],
+  [
+   "to",
+   15,
+   "recognised"
+  ],
+  [
+   "leb",
+   15,
+   "recognised"
+  ],
+  [
+   "ye",
+   15,
+   "recognised"
+  ],
+  [
+   "qowi",
+   13,
+   "recognised"
+  ],
+  [
+   "w",
+   12,
+   "recognised"
+  ],
+  [
+   "k",
+   12,
+   "recognised"
+  ],
+  [
+   "t",
+   10,
+   "not in list"
+  ],
+  [
+   "towi",
+   10,
+   "recognised"
+  ],
+  [
+   "yi",
+   10,
+   "not in list"
+  ],
+  [
+   "yeqowi",
+   10,
+   "not in list"
+  ],
+  [
+   "ne",
+   9,
+   "not in list"
+  ],
+  [
+   "lw",
+   9,
+   "recognised"
+  ],
+  [
+   "b",
+   9,
+   "recognised"
+  ]
+ ],
+ "null_max_99pct": 8.010000000000005
+}

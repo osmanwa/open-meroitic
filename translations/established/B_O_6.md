@@ -1,0 +1,5 @@
+# B O 6: established translation
+
+[...xtolw] ruler ‹helni› ‹e› 10 ‹y› ‹pe›.
+
+Only established meanings, and names identified by the formula around them, are translated. `‹word›` is a word of unknown meaning, `[...]` is damage.

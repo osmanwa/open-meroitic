@@ -2,3 +2,7 @@ vendor/
 *.pdf
 .DS_Store
 __pycache__/
+.venv/
+reports/layers.json
+reports/graph.json
+.pytest_cache/

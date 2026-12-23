@@ -1,0 +1,240 @@
+{
+ "languages": 11540,
+ "secure words only": {
+  "concepts": [
+   "water",
+   "man",
+   "woman",
+   "dog",
+   "foot",
+   "big",
+   "good",
+   "kill",
+   "give",
+   "flesh",
+   "earth",
+   "this"
+  ],
+  "families_scored": 471,
+  "groups": {
+   "Nubian": {
+    "mean_z": 0.6191013634866801,
+    "rank_of_genera": 134,
+    "n_languages": 1
+   },
+   "Nara": {
+    "mean_z": -0.07039990022757396,
+    "rank_of_genera": 266,
+    "n_languages": 1
+   },
+   "Taman": {
+    "mean_z": 0.3982435928326627,
+    "rank_of_genera": 178,
+    "n_languages": 1
+   },
+   "Nyimang": {
+    "mean_z": -0.4426866969241344,
+    "rank_of_genera": 343,
+    "n_languages": 2
+   }
+  },
+  "NES_mean_z": 0.1260645897919086,
+  "NES_vs_random_genera_p": 0.51,
+  "all_genera_mean_z": 0.1628658895807638,
+  "top_genera": [
+   [
+    "Krm.AP_MA",
+    3.36,
+    1
+   ],
+   [
+    "AuA.KATUIC",
+    3.16,
+    1
+   ],
+   [
+    "Tim.TIMUCUA",
+    3.13,
+    1
+   ],
+   [
+    "AuA.KHMER",
+    3.11,
+    1
+   ],
+   [
+    "OM.SUBTIABA-TLAPANEC",
+    3.03,
+    1
+   ],
+   [
+    "AuA.ASLIAN",
+    2.87,
+    1
+   ],
+   [
+    "AuA.MONIC",
+    2.74,
+    2
+   ],
+   [
+    "An.BATANIC",
+    2.61,
+    1
+   ],
+   [
+    "AuA.MUNDA",
+    2.59,
+    4
+   ],
+   [
+    "Ya.PAHOTURI",
+    2.56,
+    1
+   ],
+   [
+    "MGe.JE_SETENTRIONAL",
+    2.53,
+    1
+   ],
+   [
+    "IE.ALBANIAN",
+    2.5,
+    1
+   ]
+  ]
+ },
+ "with eat and drink": {
+  "concepts": [
+   "water",
+   "man",
+   "woman",
+   "dog",
+   "foot",
+   "big",
+   "good",
+   "kill",
+   "give",
+   "flesh",
+   "earth",
+   "this",
+   "eat",
+   "drink"
+  ],
+  "families_scored": 495,
+  "groups": {
+   "Nubian": {
+    "mean_z": 1.003286212957369,
+    "rank_of_genera": 80,
+    "n_languages": 1
+   },
+   "Nara": {
+    "mean_z": 0.3092978658625427,
+    "rank_of_genera": 188,
+    "n_languages": 1
+   },
+   "Taman": {
+    "mean_z": -0.11363310165662073,
+    "rank_of_genera": 278,
+    "n_languages": 1
+   },
+   "Nyimang": {
+    "mean_z": -0.9843389462731191,
+    "rank_of_genera": 442,
+    "n_languages": 2
+   }
+  },
+  "NES_mean_z": 0.05365300772254296,
+  "NES_vs_random_genera_p": 0.5296,
+  "all_genera_mean_z": 0.11121075190681531,
+  "top_genera": [
+   [
+    "OM.SUBTIABA-TLAPANEC",
+    3.44,
+    1
+   ],
+   [
+    "MGe.JE_SETENTRIONAL",
+    3.39,
+    1
+   ],
+   [
+    "Krm.AP_MA",
+    3.39,
+    1
+   ],
+   [
+    "Tim.TIMUCUA",
+    3.34,
+    1
+   ],
+   [
+    "AuA.KHMER",
+    3.27,
+    1
+   ],
+   [
+    "An.BATANIC",
+    3.06,
+    1
+   ],
+   [
+    "Tor.WANAP",
+    2.78,
+    3
+   ],
+   [
+    "AuA.KATUIC",
+    2.74,
+    1
+   ],
+   [
+    "Pau.USKU",
+    2.69,
+    1
+   ],
+   [
+    "IE.ALBANIAN",
+    2.65,
+    1
+   ],
+   [
+    "OM.AMUZGOAN",
+    2.58,
+    1
+   ],
+   [
+    "Krd.KATLA-TIMA",
+    2.55,
+    1
+   ]
+  ]
+ },
+ "meaning_recovery": {
+  "candidates": 100,
+  "nes_languages": 24,
+  "rank_of_true_meaning": {
+   "water": 18.0,
+   "man": 60.5,
+   "woman": 40.0,
+   "dog": 1.0,
+   "foot": 18.0,
+   "big": 94.5,
+   "good": 25.5,
+   "kill": 62.0,
+   "give": 75.5,
+   "flesh": 97.5,
+   "earth": 91.0,
+   "this": 69.0,
+   "eat": 14.0,
+   "drink": 94.5
+  },
+  "top1": 1,
+  "top5": 1,
+  "n": 14,
+  "control_top1_mean": 0.48,
+  "control_top5_mean": 1.0,
+  "p_top5": 0.76,
+  "chance_top5": 0.7
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "inscriptions": 773,
+ "unique_ids": 773,
+ "quality": {
+  "edition": 384,
+  "ocr": 366,
+  "reviewed": 23
+ },
+ "ocr_vs_edition": {
+  "n": 242,
+  "error_all_signs": [
+   0.3370364183093886,
+   0.3016129804882412,
+   0.3754843228325149
+  ],
+  "error_local": [
+   0.2474314639402596,
+   0.22910688198113144,
+   0.2686489537433904
+  ],
+  "median_full": 0.3082579185520362,
+  "share_over_20pct_local": 0.6528925619834711,
+  "corr_doubt_error": 0.7639210852345296
+ },
+ "ocr_words_correct": [
+  792,
+  2552,
+  0.3103448275862069
+ ],
+ "near_duplicates": [
+  [
+   "REM_0005",
+   "REM_0017",
+   0.0
+  ],
+  [
+   "REM_0005",
+   "REM_0020",
+   0.0
+  ],
+  [
+   "REM_0017",
+   "REM_0020",
+   0.0
+  ],
+  [
+   "REM_0023",
+   "REM_0036",
+   0.0
+  ],
+  [
+   "REM_0024",
+   "REM_0035",
+   0.0
+  ],
+  [
+   "REM_0026",
+   "REM_0030",
+   0.0
+  ],
+  [
+   "REM_0028",
+   "REM_0032",
+   0.0
+  ],
+  [
+   "REM_0066",
+   "REM_0067",
+   0.0
+  ],
+  [
+   "REM_0119",
+   "REM_0120",
+   0.028
+  ],
+  [
+   "REM_0368",
+   "Sh_1",
+   0.144
+  ],
+  [
+   "REM_0371",
+   "Sh_4",
+   0.1
+  ],
+  [
+   "REM_0372",
+   "Sh_5",
+   0.112
+  ],
+  [
+   "REM_0406",
+   "Meroe_6",
+   0.133
+  ],
+  [
+   "REM_0413",
+   "Meroe_13",
+   0.145
+  ],
+  [
+   "REM_0520",
+   "REM_0520_F2",
+   0.089
+  ],
+  [
+   "REM_0527",
+   "REM_0527_F2",
+   0.13
+  ],
+  [
+   "REM_0534",
+   "REM_0534_F2",
+   0.124
+  ],
+  [
+   "REM_0539",
+   "REM_0539_F2",
+   0.065
+  ],
+  [
+   "F_O_12",
+   "F_O_13",
+   0.0
+  ]
+ ],
+ "nothing_recognisable": {
+  "n": 265,
+  "quality": {
+   "edition": 57,
+   "ocr": 207,
+   "reviewed": 1
+  },
+  "under_8_signs": 66,
+  "under_8_signs_by_quality": {
+   "edition": 14,
+   "ocr": 52
+  },
+  "edition_ids": [
+   [
+    "REM_0002",
+    "sorkxror .qnxlme"
+   ],
+   [
+    "REM_0003",
+    ".....mteteli ....ni ...qoro ...wi yitetbxte"
+   ],
+   [
+    "REM_0004",
+    ".....mteteli ...ktkel ...wi yitetbxte"
+   ],
+   [
+    "REM_0006",
+    "....mk pwri. .bxte mlo.. .itebxte"
+   ],
+   [
+    "REM_0009",
+    "aqediselo"
+   ],
+   [
+    "REM_0031",
+    "mn.berote m.stohepteke."
+   ],
+   [
+    "REM_0042",
+    "arkiwl nkdyteliso"
+   ],
+   [
+    "REM_0043",
+    "tbkid"
+   ],
+   [
+    "REM_0044",
+    "womnith kttre dtsehro lo"
+   ],
+   [
+    "REM_0050",
+    "...rmlolw tw.kete xm...... holkete"
+   ],
+   [
+    "REM_0056",
+    "yitek ..nisxeto .....reyi"
+   ],
+   [
+    "REM_0057",
+    "qoresemle"
+   ],
+   [
+    "REM_0058",
+    "..qo.idmni"
+   ],
+   [
+    "REM_0059",
+    "tmlloorde amnimolwi arqtnemkse arotnide athemehlw trekete yermlolw twdkete xmlolw holkete"
+   ],
+   [
+    "REM_0060",
+    "tkidemni athemhelw ptrekete yermlolw ptwdkete xmlot lot ed pholkete"
+   ],
+   [
+    "REM_0061",
+    ".wi holkte"
+   ],
+   [
+    "REM_0066",
+    "mnitenmomide"
+   ],
+   [
+    "REM_0067",
+    "mnitenmomide"
+   ],
+   [
+    "REM_0074",
+    "[.]ne : x : r[k?] / tel : apile : p[ne]li?msi / [t?]i : pxemlo : qesewi : epx / [.]me [.] "
+   ],
+   [
+    "REM_0079",
+    "mrok lolne pmxeq ase.to pim. .okeml."
+   ],
+   [
+    "REM_0086",
+    "trene peseyto arwito"
+   ],
+   [
+    "REM_0091B",
+    "sqoskinlo"
+   ],
+   [
+    "REM_0108",
+    "snneblilo mseqeto"
+   ],
+   [
+    "REM_0313",
+    "semldolh"
+   ],
+   [
+    "REM_0430",
+    "ylxne"
+   ],
+   [
+    "B_O_2",
+    "li mr sle"
+   ],
+   [
+    "B_O_4",
+    "antosso"
+   ],
+   [
+    "B_O_5",
+    "tb...sb...sb..."
+   ],
+   [
+    "F_O_1",
+    "mlewose winqeremse abelte mn arbte trodeselw 22 atr 6 3 teperet do lhlik abelte 12 1 aloh "
+   ],
+   [
+    "F_O_16",
+    "abel lw 1 1 3 2 a pe...."
+   ],
+   [
+    "F_O_2",
+    "mlewose adxblose 33 mnose 25"
+   ],
+   [
+    "F_O_22",
+    "yo mleqe 2 erqoto"
+   ],
+   [
+    "F_O_23",
+    "aq dwi dote 15 6"
+   ],
+   [
+    "F_O_24",
+    "d ser 1 3 sbk 1 3 ar..i mh 7 lw 15 etose 1 de yld"
+   ],
+   [
+    "F_O_25",
+    "rob nte x ibrese sekese 1 l mole 10 se 1"
+   ],
+   [
+    "F_O_26",
+    "...yik eb yh me l yl 9 eti"
+   ],
+   [
+    "F_O_28",
+    "ose 1 ehlto mrke 1 li ke"
+   ],
+   [
+    "F_O_29",
+    "pese do 8"
+   ],
+   [
+    "F_O_3",
+    "arbte trodese li tkinelw 9 2"
+   ],
+   [
+    "F_O_30",
+    "yeqoqebliso"
+   ],
+   [
+    "F_O_31",
+    "..qorliso"
+   ],
+   [
+    "F_O_32",
+    "wim idso"
+   ],
+   [
+    "F_O_33",
+    "tineso 4"
+   ],
+   [
+    "F_O_34",
+    "mimnli"
+   ],
+   [
+    "F_O_35",
+    "yedo srbex mseliy sderb sqoymo metemso"
+   ],
+   [
+    "F_O_36",
+    "me telh"
+   ],
+   [
+    "F_O_37",
+    "detedometoli teke 3 deteyi doli se kepone"
+   ],
+   [
+    "F_O_39",
+    "dle 110 resi stxne stx xo ep"
+   ],
+   [
+    "F_O_4",
+    "asitbre a...arenose 4 ...selimno aloh bli"
+   ],
+   [
+    "F_O_5",
+    "mhdi smenetone blxe 125 qoleb timloqese abet 3"
+   ],
+   [
+    "Meroe_13",
+    "wbrxmlo yesorli yinsi dekeli nkeyi mkedokeli yinsi dekeli nmero"
+   ],
+   [
+    "Meroe_22",
+    "loq"
+   ],
+   [
+    "Meroe_31",
+    "xmlol holkte"
+   ],
+   [
+    "Meroe_34",
+    "atohe yetxte"
+   ],
+   [
+    "Meroe_37",
+    "nnibess xmlol pholkete"
+   ],
+   [
+    "Meroe_38",
+    "ye pditto kebow psixri"
+   ],
+   [
+    "Meroe_45",
+    "holkete"
+   ],
+   [
+    "Sh_18",
+    "sl eyi be do peml"
+   ]
+  ]
+ }
+}

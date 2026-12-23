@@ -1,0 +1,663 @@
+{
+ "after_sound": {
+  "r": {
+   "kte": 23,
+   "kete": 51,
+   "to": 3,
+   "ke": 4,
+   "k": 2
+  },
+  "l": {
+   "kete": 44,
+   "to": 1,
+   "kte": 15,
+   "ke": 2,
+   "te": 2
+  },
+  "h": {
+   "te": 54
+  },
+  "e": {
+   "kete": 49,
+   "to": 2,
+   "te": 7,
+   "ke": 3,
+   "kte": 1
+  },
+  "o": {
+   "kete": 2,
+   "te": 1
+  },
+  "x": {
+   "kete": 6,
+   "kte": 1,
+   "te": 13,
+   "ke": 3
+  },
+  "i": {
+   "kete": 1,
+   "kte": 2
+  },
+  "s": {
+   "te": 1
+  },
+  "b": {
+   "kete": 1
+  },
+  "m": {
+   "te": 3
+  }
+ },
+ "examples": {
+  "r|kte": [
+   [
+    "psixrkte",
+    12
+   ],
+   [
+    "psxrkte",
+    4
+   ],
+   [
+    "pisixrkte",
+    3
+   ],
+   [
+    "axrkte",
+    1
+   ],
+   [
+    "yixrkte",
+    1
+   ],
+   [
+    "pxrkte",
+    1
+   ]
+  ],
+  "l|kete": [
+   [
+    "holkete",
+    21
+   ],
+   [
+    "pholkete",
+    17
+   ],
+   [
+    "psholkete",
+    3
+   ],
+   [
+    "holketese",
+    1
+   ],
+   [
+    "phlkete",
+    1
+   ],
+   [
+    "pholketese",
+    1
+   ]
+  ],
+  "h|te": [
+   [
+    "psihte",
+    22
+   ],
+   [
+    "psohte",
+    16
+   ],
+   [
+    "pisihte",
+    9
+   ],
+   [
+    "pisohte",
+    3
+   ],
+   [
+    "psehte",
+    1
+   ],
+   [
+    "yihte",
+    1
+   ]
+  ],
+  "e|kete": [
+   [
+    "psohekete",
+    16
+   ],
+   [
+    "psihekete",
+    11
+   ],
+   [
+    "yihekete",
+    4
+   ],
+   [
+    "psohebxekete",
+    3
+   ],
+   [
+    "psixrbxekete",
+    3
+   ],
+   [
+    "pisohekete",
+    3
+   ]
+  ],
+  "r|kete": [
+   [
+    "psxrkete",
+    27
+   ],
+   [
+    "psixrkete",
+    13
+   ],
+   [
+    "yixrkete",
+    3
+   ],
+   [
+    "psxrketese",
+    2
+   ],
+   [
+    "pisixrkete",
+    2
+   ],
+   [
+    "yexrkete",
+    1
+   ]
+  ],
+  "e|to": [
+   [
+    "bsiheto",
+    1
+   ],
+   [
+    "psoheto",
+    1
+   ]
+  ],
+  "r|to": [
+   [
+    "bsxrto",
+    1
+   ],
+   [
+    "psixrto",
+    1
+   ],
+   [
+    "pisixrto",
+    1
+   ]
+  ],
+  "o|kete": [
+   [
+    "psokete",
+    1
+   ],
+   [
+    "bsokete",
+    1
+   ]
+  ],
+  "e|te": [
+   [
+    "psohete",
+    5
+   ],
+   [
+    "psihete",
+    1
+   ],
+   [
+    "psohetese",
+    1
+   ]
+  ],
+  "x|kete": [
+   [
+    "psitxkete",
+    2
+   ],
+   [
+    "psixkete",
+    1
+   ],
+   [
+    "psexkete",
+    1
+   ],
+   [
+    "yetxkete",
+    1
+   ],
+   [
+    "pxkete",
+    1
+   ]
+  ],
+  "l|to": [
+   [
+    "pisihoolto",
+    1
+   ]
+  ],
+  "e|ke": [
+   [
+    "psihekese",
+    2
+   ],
+   [
+    "psohebxekese",
+    1
+   ]
+  ],
+  "i|kete": [
+   [
+    "psidotedikete",
+    1
+   ]
+  ],
+  "l|kte": [
+   [
+    "holkte",
+    13
+   ],
+   [
+    "hlkte",
+    2
+   ]
+  ],
+  "i|kte": [
+   [
+    "yidotedikte",
+    2
+   ]
+  ],
+  "x|kte": [
+   [
+    "pisitxkte",
+    1
+   ]
+  ],
+  "x|te": [
+   [
+    "elxte",
+    3
+   ],
+   [
+    "psixrbxte",
+    2
+   ],
+   [
+    "holbxte",
+    1
+   ],
+   [
+    "psobxte",
+    1
+   ],
+   [
+    "psxrbxte",
+    1
+   ],
+   [
+    "pholbxte",
+    1
+   ]
+  ],
+  "r|ke": [
+   [
+    "psixrkese",
+    2
+   ],
+   [
+    "psixrke",
+    1
+   ],
+   [
+    "pisixrke",
+    1
+   ]
+  ],
+  "l|ke": [
+   [
+    "holkese",
+    2
+   ]
+  ],
+  "x|ke": [
+   [
+    "yetxkese",
+    2
+   ],
+   [
+    "pstxke",
+    1
+   ]
+  ],
+  "s|te": [
+   [
+    "pste",
+    1
+   ]
+  ],
+  "l|te": [
+   [
+    "yeplte",
+    1
+   ],
+   [
+    "iplte",
+    1
+   ]
+  ],
+  "r|k": [
+   [
+    "psxrkse",
+    1
+   ],
+   [
+    "psixrk",
+    1
+   ]
+  ],
+  "e|kte": [
+   [
+    "psohekte",
+    1
+   ]
+  ],
+  "o|te": [
+   [
+    "yidote",
+    1
+   ]
+  ],
+  "b|kete": [
+   [
+    "psixrbkete",
+    1
+   ]
+  ],
+  "m|te": [
+   [
+    "psmte",
+    1
+   ],
+   [
+    "psimte",
+    1
+   ],
+   [
+    "pismte",
+    1
+   ]
+  ]
+ },
+ "texts_h_x_vs_r_l": [
+  [
+   59,
+   7
+  ],
+  [
+   2,
+   94
+  ]
+ ],
+ "fisher_p": 1.3851089929868868e-33,
+ "pairs_water_bread": [
+  [
+   "ekete",
+   "simple",
+   "rkete",
+   "simple",
+   26
+  ],
+  [
+   "hte",
+   "simple",
+   "rkte",
+   "simple",
+   18
+  ],
+  [
+   "hte",
+   "simple",
+   "rkete",
+   "simple",
+   14
+  ],
+  [
+   "ekete",
+   "bx",
+   "ekete",
+   "bx",
+   3
+  ],
+  [
+   "eto",
+   "simple",
+   "rto",
+   "simple",
+   2
+  ],
+  [
+   "xte",
+   "bx",
+   "xte",
+   "bx",
+   2
+  ],
+  [
+   "eke",
+   "simple",
+   "rke",
+   "simple",
+   2
+  ],
+  [
+   "ete",
+   "simple",
+   "rkte",
+   "simple",
+   2
+  ],
+  [
+   "okete",
+   "simple",
+   "rkete",
+   "simple",
+   1
+  ],
+  [
+   "ekete",
+   "bx",
+   "rkete",
+   "simple",
+   1
+  ],
+  [
+   "ete",
+   "simple",
+   "rkete",
+   "simple",
+   1
+  ],
+  [
+   "ekete",
+   "simple",
+   "xkete",
+   "simple",
+   1
+  ],
+  [
+   "xte",
+   "simple",
+   "rkete",
+   "simple",
+   1
+  ],
+  [
+   "ete",
+   "simple",
+   "xkete",
+   "simple",
+   1
+  ],
+  [
+   "hte",
+   "simple",
+   "hte",
+   "simple",
+   1
+  ],
+  [
+   "ekete",
+   "simple",
+   "rke",
+   "simple",
+   1
+  ]
+ ],
+ "sites": [
+  [
+   "Karanog",
+   "hte",
+   45
+  ],
+  [
+   "Karanog",
+   "ekete",
+   29
+  ],
+  [
+   "Karanog",
+   "xte",
+   9
+  ],
+  [
+   "Faras",
+   "ekete",
+   7
+  ],
+  [
+   "Faras",
+   "hte",
+   7
+  ],
+  [
+   "Shablul",
+   "ekete",
+   6
+  ],
+  [
+   "unknown",
+   "ekete",
+   5
+  ],
+  [
+   "Karanog",
+   "ete",
+   5
+  ],
+  [
+   "Karanog",
+   "xkete",
+   5
+  ],
+  [
+   "Karanog",
+   "eto",
+   2
+  ],
+  [
+   "Karanog",
+   "eke",
+   2
+  ],
+  [
+   "Karanog",
+   "xke",
+   2
+  ],
+  [
+   "Faras",
+   "ete",
+   2
+  ],
+  [
+   "Meroe",
+   "xte",
+   2
+  ],
+  [
+   "Wadi es-Sabu'",
+   "hte",
+   1
+  ],
+  [
+   "Purchased with nos. 134",
+   "ekete",
+   1
+  ],
+  [
+   "Karanog",
+   "xkte",
+   1
+  ],
+  [
+   "Karanog",
+   "ekte",
+   1
+  ],
+  [
+   "Faras",
+   "xkete",
+   1
+  ],
+  [
+   "Faras",
+   "xte",
+   1
+  ],
+  [
+   "Meroe",
+   "ekete",
+   1
+  ],
+  [
+   "Shablul",
+   "xte",
+   1
+  ],
+  [
+   "Shablul",
+   "eke",
+   1
+  ],
+  [
+   "Shablul",
+   "xke",
+   1
+  ],
+  [
+   "Shablul",
+   "hte",
+   1
+  ]
+ ]
+}

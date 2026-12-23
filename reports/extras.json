@@ -1,0 +1,55 @@
+{
+ "by_genre": {
+  "epitaphs": {
+   "tested_on": "epitaphs",
+   "trained_on": "the rest",
+   "n": 59,
+   "accuracy": 0.5084745762711864,
+   "majority": 0.423728813559322
+  },
+  "other genres": {
+   "tested_on": "other genres",
+   "trained_on": "the rest",
+   "n": 69,
+   "accuracy": 0.43478260869565216,
+   "majority": 0.4057971014492754
+  }
+ },
+ "names_forced_into_a_class": {
+  "n": 346,
+  "share_scored_over": {
+   "0.5": 0.7456647398843931,
+   "0.7": 0.4479768786127168,
+   "0.9": 0.2254335260115607
+  },
+  "called": {
+   "noun/adjective": 66,
+   "title": 244,
+   "place": 17,
+   "deity": 7,
+   "verb": 12
+  },
+  "seen_3_times_or_more": {
+   "n": 15,
+   "over_0.7": 0.3333333333333333
+  }
+ },
+ "sex_accuracy_by_score": {
+  "0.5-0.6": [
+   0.5128205128205128,
+   78
+  ],
+  "0.6-0.7": [
+   0.5517241379310345,
+   58
+  ],
+  "0.7-1.01": [
+   0.8028169014084507,
+   142
+  ]
+ },
+ "sex_predicted_for": [
+  182,
+  100
+ ]
+}

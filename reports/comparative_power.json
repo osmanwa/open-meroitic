@@ -1,0 +1,126 @@
+{
+ "known_relatives": [
+  {
+   "lists": "same 14 concepts",
+   "pairs": "within one branch",
+   "n_pairs": 1,
+   "mean_concepts": 13.0,
+   "mean_z": 5.148468375983955,
+   "detected_at_p05": 1.0
+  },
+  {
+   "lists": "same 14 concepts",
+   "pairs": "between branches",
+   "n_pairs": 9,
+   "mean_concepts": 13.666666666666666,
+   "mean_z": 1.785251577885335,
+   "detected_at_p05": 0.7777777777777778
+  },
+  {
+   "lists": "all concepts",
+   "pairs": "within one branch",
+   "n_pairs": 140,
+   "mean_concepts": 23.035714285714285,
+   "mean_z": 5.083998216709859,
+   "detected_at_p05": 0.8928571428571429
+  },
+  {
+   "lists": "all concepts",
+   "pairs": "between branches",
+   "n_pairs": 132,
+   "mean_concepts": 31.62878787878788,
+   "mean_z": 1.298472387504039,
+   "detected_at_p05": 0.3333333333333333
+  }
+ ],
+ "reconstructed": {
+  "proto_nubian": {
+   "z": 2.7169659435618825,
+   "concepts": 20,
+   "p": 0.007330889703432189,
+   "words": [
+    "brother",
+    "bull",
+    "child",
+    "cow",
+    "dog",
+    "drink",
+    "eat",
+    "foot",
+    "give",
+    "god",
+    "good",
+    "kill",
+    "like",
+    "man",
+    "meat",
+    "milk",
+    "sister",
+    "take",
+    "water",
+    "wife"
+   ]
+  },
+  "proto_taman": {
+   "z": 0.16902186568970282,
+   "concepts": 17,
+   "p": 0.44018660446517827,
+   "words": [
+    "brother",
+    "bull",
+    "child",
+    "cow",
+    "dog",
+    "drink",
+    "eat",
+    "foot",
+    "give",
+    "good",
+    "kill",
+    "man",
+    "meat",
+    "milk",
+    "sister",
+    "take",
+    "water"
+   ]
+  },
+  "proto_nyima": {
+   "z": -0.9616270242167219,
+   "concepts": 9,
+   "p": 0.8940353215594802,
+   "words": [
+    "child",
+    "cow",
+    "eat",
+    "give",
+    "kill",
+    "meat",
+    "milk",
+    "water",
+    "wife"
+   ]
+  }
+ },
+ "contact_languages": [
+  [
+   "BEDJA_BEDAWI",
+   8,
+   [
+    -1.1666295148693127,
+    8,
+    0.8890369876707764
+   ]
+  ],
+  [
+   "COPTIC",
+   3,
+   null
+  ],
+  [
+   "LATE_EGYPTIAN",
+   3,
+   null
+  ]
+ ]
+}

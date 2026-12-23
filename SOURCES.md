@@ -22,3 +22,15 @@ The PDFs are not in this repository. Unpublished or self-published "decipherment
 ## Reuse
 
 The inscription data is CC BY 4.0: credit the two projects above and Griffith. No licence has been chosen for the rest of this repository.
+
+## Added for the research branch
+
+| Source | Used for | Terms |
+|---|---|---|
+| ASJP database (word lists of 11,540 languages) | Comparison test, `src/comparative` | CC BY 4.0; not copied here |
+| Reconstructed Nubian, Taman and Nyima words from Wiktionary, after Rilly 2010, through `richardsondx/meroitic-decipherment` | `data/proposed_cognates.csv` | CC BY-SA |
+| Rilly 2020, "Personal Markers and Verbal Number in Meroitic", *Dotawo* 7 | Verb grammar | CC BY-NC; cited, not copied |
+| Schenkel 1973, *Meroitic Newsletter* 12 | The ending *-hte* | Cited, not copied |
+| Griffith's lettering notes and English renderings, 1911 and 1922, through the two projects listed above | Relative dates; comparison in the dashboard | Public domain |
+
+The other works consulted are in `research/references.csv`.

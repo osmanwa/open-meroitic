@@ -1,0 +1,39 @@
+subject,hypothesis,evidence_for,evidence_against,class,status,source
+yesebohe,short form of the royal name Yesebokheamani,"REM 0407 opens *yesebohe qore*, the name before 'ruler'","the word is also part of other names, so it has a meaning of its own",B,leading reading in REM 0407,"Rilly 2003 II, p. 270; adversarial review"
+yesebohe,'incarnation' or 'beloved of',closes royal labels after a god's name,"several rival readings, none tested",E,open,"Rilly 2003 II, p. 270"
+yesebohe,'blessed by' or 'gift of' a god,fits royal names built with a god's name,"several rival readings, none tested",E,open,"Rilly 2003 II, p. 270"
+yesebohe,used only of goddesses,Isis 3 of 3 in REM 0407,joined to male gods in royal names,X,rejected,this study
+ytkide,"'loved by' the god, from *tk* 'love'","stands where *yesebohe* stands, after Horus and Amun; the name Tkidemni joins *tkide* to Amun",one text; the link to *tk* is a resemblance,E,open,"Rilly 2003 II, p. 236-238 for *tk* and Tkidemni; the link here is this study's"
+ytkide,'born of' or 'son of' the god,kings are called sons of Amun,no internal support,E,open,this study
+pl,'lord' or 'lady' of a place,follows place names after a god,also read as a postposition,B,open,"Griffith; Rilly 2003 II, p. 174"
+pl,a postposition,position after the noun,does not explain its use with gods only,D,open,"Zyhlarz; Rilly 2003 II, p. 174"
+atepedemo,"a title, 'at Primis'",stands where *snte* and *stmdese* stand; takes the plural; Pedeme is Primis,the derivation is uncertain,B,open,"Rilly 2003 II, p. 47"
+atepedemo,a personal name,personal names stand in similar slots,takes the plural *-leb*,E,unlikely,this study
+mleke,priestly title in the cult of Mash,always before 'of Mash'; held by father and child,three texts,B,open,"Rilly 2003 II, p. 130"
+meno,"a place, perhaps a spelling of Amnote (Napata region)",stands in the place slot once,one occurrence,E,open,this study
+kene,'and' or 'total' in accounts,follows the heading *qo li* on ostraca,three rival readings,B,open,"Rilly 2003 II, p. 106"
+arbte,a grain measure (artaba),always before a number,could also be a place or a kind of tax,B,open,"Griffith; Rilly 2003 II, p. 34"
+pro,noun/adjective,context only; model score 0.703; second choice verb,"Zyhlarz read it as 'king', which Rilly does not accept (Rilly 2003 II, p. 294); personal names often score as titles; the model does not carry over between genres",D,open,this study
+pro,verb,model score 0.136,scored below the first choice,E,open,this study
+pso,noun/adjective,context only; model score 0.743; second choice title,"in print as a possible title, against the model (Rilly 2003 II, p. 178); personal names often score as titles; the model does not carry over between genres",D,open,this study
+pso,title,model score 0.126,scored below the first choice,E,open,this study
+asy,noun/adjective,context only; model score 0.727; second choice deity,"in print as an adverb or adjective, both weakly based (Rilly 2003 II, p. 45); personal names often score as titles; the model does not carry over between genres",D,open,this study
+asy,deity,model score 0.107,scored below the first choice,E,open,this study
+bekeme,place,context only; model score 0.818; second choice title,"in print both as a place (Griffith, Zyhlarz) and as a personal name (Millet, Haycock, Hofmann) (Rilly 2003 II, p. 282); personal names often score as titles; the model does not carry over between genres",D,open,this study
+bekeme,title,model score 0.066,scored below the first choice,E,open,this study
+kror,title or personal name,context only; model score 0.822; second choice place,"in print as a part of men's names (Rilly 2003 II, p. 110); personal names often score as titles; the model does not carry over between genres",D,open,this study
+kror,place,model score 0.07,scored below the first choice,E,open,this study
+xrpxl,title or personal name,context only; model score 0.726; second choice noun/adjective,"in print as a word of authority, 'command' (Rilly 2003 II, p. 87); personal names often score as titles; the model does not carry over between genres",D,open,this study
+xrpxl,noun/adjective,model score 0.121,scored below the first choice,E,open,this study
+bekemete,place,context only; model score 0.818; second choice title,"in print both as a place (Griffith, Zyhlarz) and as a personal name (Millet, Haycock, Hofmann) (Rilly 2003 II, p. 282); personal names often score as titles; the model does not carry over between genres",D,open,this study
+bekemete,title,model score 0.066,scored below the first choice,E,open,this study
+doke,title or personal name,context only; model score 0.922; second choice deity,"in print as a part of names, perhaps from 'give' (Rilly 2003 II, p. 74); personal names often score as titles; the model does not carry over between genres",D,open,this study
+doke,deity,model score 0.028,scored below the first choice,E,open,this study
+krorl,title or personal name,context only; model score 0.822; second choice place,"in print as a part of men's names (Rilly 2003 II, p. 110); personal names often score as titles; the model does not carry over between genres",D,open,this study
+krorl,place,model score 0.07,scored below the first choice,E,open,this study
+sotnkel,place,context only; model score 0.752; second choice title,"stands where a relative's name or title is expected, so 'place' is doubtful; personal names often score as titles; the model does not carry over between genres",D,open,this study
+sotnkel,title,model score 0.172,scored below the first choice,E,open,this study
+tewineye,title or personal name,context only; model score 0.727; second choice noun/adjective,"probably a personal name, by its ending; personal names often score as titles; the model does not carry over between genres",D,open,this study
+tewineye,noun/adjective,model score 0.235,scored below the first choice,E,open,this study
+xrpxli,title or personal name,context only; model score 0.726; second choice noun/adjective,"in print as a word of authority, 'command' (Rilly 2003 II, p. 87); personal names often score as titles; the model does not carry over between genres",D,open,this study
+xrpxli,noun/adjective,model score 0.121,scored below the first choice,E,open,this study
