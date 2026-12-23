@@ -1,0 +1,464 @@
+{
+ "texts": 151,
+ "mothers": [
+  "ktoyli",
+  "ktoyetd",
+  "yeyitidye",
+  "boqeke",
+  "yele",
+  "kdiliye",
+  "dbonelhmeteyeteriasemiyetedli",
+  "woswetneyinoqelisowye",
+  "mresemeteyewiadomiye",
+  "miyeteli",
+  "ihesito",
+  "arbrye",
+  "pesebse",
+  "piyese",
+  "dxeye",
+  "pqdl",
+  "anqimkse",
+  "kdikir",
+  "ameteye"
+ ],
+ "fathers": [
+  "xrwtelipileqemdtni",
+  "tebwewwitni",
+  "meteseyne",
+  "wetrrintemhbli",
+  "aboroy",
+  "ameroye",
+  "pmreye",
+  "psdlhyetekeli",
+  "mni",
+  "etsible",
+  "axetkkid",
+  "tmetemome",
+  "xmtetekdiyetete",
+  "myeqopresible",
+  "mesenl",
+  "sedxnyitokeqoodslipeboliedxliendpo",
+  "yibretey"
+ ],
+ "enough_names": true,
+ "P1": {
+  "table": [
+   [
+    7,
+    12
+   ],
+   [
+    2,
+    15
+   ]
+  ],
+  "p": 0.08742036606330264,
+  "result": "not confirmed"
+ },
+ "P2": {
+  "table": [
+   [
+    0,
+    17
+   ],
+   [
+    1,
+    18
+   ]
+  ],
+  "p": 1.0,
+  "result": "not confirmed"
+ },
+ "P3": {
+  "auc": 0.7616099071207431,
+  "p": 0.003199360127974405,
+  "result": "confirmed"
+ },
+ "P4": {
+  "table": [
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    7
+   ]
+  ],
+  "p": 0.06666666666666667,
+  "result": "not confirmed"
+ },
+ "P5": {
+  "table": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "exceptions": [
+   "REM 1088",
+   "REM 1064B"
+  ],
+  "p": 0.2,
+  "result": "not confirmed"
+ },
+ "dropped": [
+  [
+   "REM 1091",
+   "copy of REM_0546"
+  ],
+  [
+   "REM 1088 + REM 0321",
+   "same REM number"
+  ],
+  [
+   "REM 0544",
+   "same REM number"
+  ],
+  [
+   "REM 0247",
+   "same REM number"
+  ],
+  [
+   "REM 0278",
+   "same REM number"
+  ],
+  [
+   "REM 1064A",
+   "copy of REM_0546"
+  ],
+  [
+   "REM 1019",
+   "copy of REM_0546"
+  ],
+  [
+   "REM 1076",
+   "copy of Meroe_23"
+  ],
+  [
+   "REM 1096",
+   "same REM number"
+  ],
+  [
+   "REM 0277",
+   "same REM number"
+  ],
+  [
+   "REM 1024A",
+   "copy of REM_1024"
+  ],
+  [
+   "REM 1360",
+   "copy of Meroe_31"
+  ],
+  [
+   "REM 1168",
+   "same REM number"
+  ],
+  [
+   "REM 0094",
+   "same REM number"
+  ],
+  [
+   "REM 1068",
+   "copy of REM_0204"
+  ],
+  [
+   "REM 1056",
+   "same REM number"
+  ],
+  [
+   "REM 1059",
+   "copy of REM_0211"
+  ],
+  [
+   "REM 1169",
+   "same REM number"
+  ],
+  [
+   "REM 1041A",
+   "same REM number"
+  ],
+  [
+   "REM 1347Ec",
+   "same REM number"
+  ],
+  [
+   "REM 1347Ed",
+   "same REM number"
+  ],
+  [
+   "REM 0532",
+   "same REM number"
+  ],
+  [
+   "REM 1085",
+   "same REM number"
+  ],
+  [
+   "REM 1041B",
+   "same REM number"
+  ],
+  [
+   "REM 0541",
+   "same REM number"
+  ],
+  [
+   "REM 1298",
+   "copy of F_O_6"
+  ],
+  [
+   "REM 1087",
+   "copy of REM_0512"
+  ],
+  [
+   "REM 1087",
+   "copy of REM_0206"
+  ],
+  [
+   "REM 1170",
+   "copy of REM_0123"
+  ],
+  [
+   "REM 1347Gc",
+   "same REM number"
+  ],
+  [
+   "REM 1347Fd",
+   "same REM number"
+  ],
+  [
+   "REM 1347Ga",
+   "same REM number"
+  ],
+  [
+   "REM 1024B",
+   "copy of REM_1024"
+  ]
+ ],
+ "after_the_fact_less_strict_duplicate_rule": {
+  "texts": 158,
+  "mothers": [
+   "mlisdse",
+   "ktoyli",
+   "ktoyetd",
+   "yeyitidye",
+   "boqeke",
+   "yele",
+   "sweremeteli",
+   "teweli",
+   "kdiliye",
+   "dbonelhmeteyeteriasemiyetedli",
+   "woswetneyinoqelisowye",
+   "mresemeteyewiadomiye",
+   "miyeteli",
+   "ihesito",
+   "arbrye",
+   "pesebse",
+   "piyese",
+   "dxeye",
+   "pqdl",
+   "anqimkse",
+   "kdikir",
+   "ameteye"
+  ],
+  "fathers": [
+   "xrwtelipileqemdtni",
+   "tebwewwitni",
+   "meteseyne",
+   "wetrrintemhbli",
+   "aboroy",
+   "ameroye",
+   "setebolh",
+   "pmreye",
+   "pesebixtkkid",
+   "psdlhyetekeli",
+   "mni",
+   "etsible",
+   "axetkkid",
+   "tmetemome",
+   "xmtetekdiyetete",
+   "myeqopresible",
+   "mesenl",
+   "sedxnyitokeqoodslipeboliedxliendpo",
+   "yibretey"
+  ],
+  "enough_names": true,
+  "P1": {
+   "table": [
+    [
+     7,
+     15
+    ],
+    [
+     2,
+     17
+    ]
+   ],
+   "p": 0.10200294102733128,
+   "result": "not confirmed"
+  },
+  "P2": {
+   "table": [
+    [
+     0,
+     19
+    ],
+    [
+     1,
+     21
+    ]
+   ],
+   "p": 1.0,
+   "result": "not confirmed"
+  },
+  "P3": {
+   "auc": 0.7057416267942583,
+   "p": 0.01279744051189762,
+   "result": "confirmed"
+  },
+  "P4": {
+   "table": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "p": 0.038461538461538464,
+   "result": "confirmed"
+  },
+  "P5": {
+   "table": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "exceptions": [
+    "REM 1088",
+    "REM 1064A",
+    "REM 1064B"
+   ],
+   "p": 0.20000000000000004,
+   "result": "not confirmed"
+  },
+  "dropped": [
+   [
+    "REM 1088 + REM 0321",
+    "same REM number"
+   ],
+   [
+    "REM 0544",
+    "same REM number"
+   ],
+   [
+    "REM 0247",
+    "same REM number"
+   ],
+   [
+    "REM 0278",
+    "same REM number"
+   ],
+   [
+    "REM 1096",
+    "same REM number"
+   ],
+   [
+    "REM 0277",
+    "same REM number"
+   ],
+   [
+    "REM 1024A",
+    "copy of REM_1024"
+   ],
+   [
+    "REM 1168",
+    "same REM number"
+   ],
+   [
+    "REM 0094",
+    "same REM number"
+   ],
+   [
+    "REM 1068",
+    "copy of REM_0266"
+   ],
+   [
+    "REM 1056",
+    "same REM number"
+   ],
+   [
+    "REM 1059",
+    "copy of REM_0266"
+   ],
+   [
+    "REM 1169",
+    "same REM number"
+   ],
+   [
+    "REM 1041A",
+    "same REM number"
+   ],
+   [
+    "REM 1347Ec",
+    "same REM number"
+   ],
+   [
+    "REM 1347Ed",
+    "same REM number"
+   ],
+   [
+    "REM 0532",
+    "same REM number"
+   ],
+   [
+    "REM 1085",
+    "same REM number"
+   ],
+   [
+    "REM 1041B",
+    "same REM number"
+   ],
+   [
+    "REM 0541",
+    "same REM number"
+   ],
+   [
+    "REM 1298",
+    "copy of F_O_6"
+   ],
+   [
+    "REM 1087",
+    "same REM number"
+   ],
+   [
+    "REM 1270",
+    "copy of REM 1332"
+   ],
+   [
+    "REM 1347Gc",
+    "same REM number"
+   ],
+   [
+    "REM 1347Fd",
+    "same REM number"
+   ],
+   [
+    "REM 1347Ga",
+    "same REM number"
+   ]
+  ]
+ }
+}

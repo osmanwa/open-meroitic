@@ -31,3 +31,7 @@ All on 23 December 2026.
 18. Added 18 entries from Rilly 2020 that the lexicon lacked, mostly from the war reports. *wse, wsi* are read "his or her" in REM 0094 only; *wsi* there had been wrongly read as "O Isis".
 19. Compared every frame in which a known and an unknown word share the same neighbours. The strongest case was *mtr* in REM 0094 ("northwards to Philae, its *mtr*"), which points to "boundary". Zyhlarz and Millet had already said so. The method therefore finds a true meaning, but not a new one.
 20. REM 0408: *yelbi-li-se* stands beside *dime-li-se* "of the cow". Suspected a misprint for *xlbi* "bull". The 1911 edition prints *ye*, repeats the word as *yelebi-l*, and writes *x* differently in the same text. Rejected; the meaning stays unknown.
+21. Typed 184 texts from the *Meroitic Newsletter* and ran the five fixed predictions once. One confirmed, four not. The duplicate filter had a fault; a repaired run is reported beside the registered one.
+22. Read the war reports in the new texts. In REM 1333 an unexplained verb follows counts of donkeys. Found that *dm* "take" is in Rilly 2003 with counted cattle, and that *henese* and *anese* share a slot. Rilly 2003 (both volumes), Rilly 2020 and Carrier 2001 do not link them.
+23. A hostile reviewer checked both against the page and the literature. Not refuted, marked down from C to D (the link of *ttmdebxelo* to *dm* to E). Accepted.
+24. Searched only open copies. Two commercial books on file-sharing sites were left alone.

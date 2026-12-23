@@ -16,15 +16,17 @@ def typed():
             R.append({"id": r["id"].strip(), "rem": r["id"].strip(), "site": r.get("site", "") or "", "object": r.get("object", ""), "kind": r.get("kind", "unknown") or "unknown", "quality": "edition", "text": t, "readings": [{"source": r.get("source", "")}], "reader": f.stem, "notes": r.get("notes", "")})
     return R
 def grams(ws): s = "".join(ws).replace(".", ""); return {s[i:i+4] for i in range(len(s) - 3)}
-def fresh():
-    """typed texts that are not copies of a text already used, nor of each other"""
+def fresh(strict=True):
+    """Typed texts that are not copies of a text already used, nor of each other.
+    strict=True is the rule as committed before the data. It divides by the shorter text, so a fragment that is only formula matches every epitaph;
+    strict=False (written afterwards) divides by the longer one."""
     key = lambda s: "".join(re.findall(r"\d+[a-z]?", s.lower().replace("_", " "))[:1]).lstrip("0") if "rem" in s.lower() else ""
     old = C0.core(); nums = {key(r["id"]) for r in old} - {""}; G4 = [(r["id"], grams(r["words"])) for r in old]; out, drop = [], []
     for r in sorted(typed(), key=lambda r: -len(r["text"])):
         g = grams(words(r["text"])); why = "same REM number" if key(r["id"]) in nums else ""
         if not why and len(g) >= 8:
             for i, h in G4:
-                if len(g & h) / max(1, min(len(g), len(h))) > .75 and len(h) >= 8: why = f"copy of {i}"; break
+                if len(g & h) / max(1, (min if strict else max)(len(g), len(h))) > (.75 if strict else .6) and len(h) >= 8: why = f"copy of {i}"; break
         if why: drop.append([r["id"], why]); continue
         G4.append((r["id"], g)); nums.add(key(r["id"])) if key(r["id"]) else 0; out.append(r)
     return out, drop
@@ -57,5 +59,9 @@ def run(T, exclude_old=True):
     return o
 if __name__ == "__main__":
     if "--check" in sys.argv: o = run(C0.core(), exclude_old=False)
-    else: N, drop = fresh(); o = run(prepare(N)); o["dropped"] = drop; save("round3", o)
+    else:
+        N, drop = fresh(); core0 = NG.core; o = run(prepare(N))
+        def OLD(T): NG.core = core0; return run(T)
+        o["dropped"] = drop
+        N2, d2 = fresh(False); o["after_the_fact_less_strict_duplicate_rule"] = {**OLD(prepare(N2)), "dropped": d2}; save("round3", o)
     print(json.dumps({k: v for k, v in o.items() if k not in ("dropped",)}, ensure_ascii=False))

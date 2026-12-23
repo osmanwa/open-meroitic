@@ -8935,7 +8935,7 @@
     </node>
     <node id="claim:C04">
       <data key="d0">claim</data>
-      <data key="d1">Names ending in *-r* belong to men.</data>
+      <data key="d1">In this corpus, names ending in *-r* belong to men.</data>
       <data key="d5">B</data>
     </node>
     <node id="claim:C05">
@@ -8978,6 +8978,16 @@
       <data key="d1">A hidden word can often be restored in epitaphs but almost never elsewhere.</data>
       <data key="d5">B</data>
     </node>
+    <node id="claim:C13">
+      <data key="d0">claim</data>
+      <data key="d1">In REM 1333 *tdmlo* and *ttmdebxelo*, which follow counts of 72 and 100 donkeys, are verbs for taking them. *tdmlo* may contain the known verb *dm* 'take, receive'.</data>
+      <data key="d5">D</data>
+    </node>
+    <node id="claim:C14">
+      <data key="d0">claim</data>
+      <data key="d1">*henese* (REM 1333, line 21) is another spelling of *anese* 'donkey'.</data>
+      <data key="d5">D</data>
+    </node>
     <node id="claim:X01">
       <data key="d0">claim</data>
       <data key="d1">Meroitic resembles the Northern East Sudanic languages more than chance on independent word lists.</data>
@@ -9016,6 +9026,16 @@
     <node id="claim:X08">
       <data key="d0">claim</data>
       <data key="d1">Certain titles belong to one sex.</data>
+      <data key="d5">X</data>
+    </node>
+    <node id="claim:X09">
+      <data key="d0">claim</data>
+      <data key="d1">A word in the account lists means 'total'.</data>
+      <data key="d5">X</data>
+    </node>
+    <node id="claim:X10">
+      <data key="d0">claim</data>
+      <data key="d1">*yelbi-* beside 'of the cow' in REM 0408 is a misprint for *xlbi* 'bull'.</data>
       <data key="d5">X</data>
     </node>
     <node id="DATA:texts with two readings">
@@ -9058,9 +9078,33 @@
       <data key="d0">data</data>
       <data key="d1">reliable texts</data>
     </node>
+    <node id="DATA:REM 1333 in Carrier 2001, Meroitic Newsletter 28">
+      <data key="d0">data</data>
+      <data key="d1">REM 1333 in Carrier 2001, Meroitic Newsletter 28</data>
+    </node>
+    <node id="DATA:published meanings in Rilly 2003 and 2020">
+      <data key="d0">data</data>
+      <data key="d1">published meanings in Rilly 2003 and 2020</data>
+    </node>
+    <node id="DATA:REM 1333 in Carrier 2001">
+      <data key="d0">data</data>
+      <data key="d1">REM 1333 in Carrier 2001</data>
+    </node>
+    <node id="DATA:published meaning of anese in Rilly 2020">
+      <data key="d0">data</data>
+      <data key="d1">published meaning of anese in Rilly 2020</data>
+    </node>
     <node id="DATA:ASJP word lists">
       <data key="d0">data</data>
       <data key="d1">ASJP word lists</data>
+    </node>
+    <node id="DATA:account ostraca">
+      <data key="d0">data</data>
+      <data key="d1">account ostraca</data>
+    </node>
+    <node id="DATA:REM 0408 in Garstang, Sayce and Griffith 1911, p. 68">
+      <data key="d0">data</data>
+      <data key="d1">REM 0408 in Garstang, Sayce and Griffith 1911, p. 68</data>
     </node>
     <edge source="text:REM_0001" target="site:Soba" id="0">
       <data key="d8">found at</data>
@@ -33777,6 +33821,26 @@
       <data key="d9">B</data>
       <data key="d10">src/linguistics/structure.py</data>
     </edge>
+    <edge source="claim:C13" target="DATA:REM 1333 in Carrier 2001, Meroitic Newsletter 28" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">D</data>
+      <data key="d10">src/validation/round3.py</data>
+    </edge>
+    <edge source="claim:C13" target="DATA:published meanings in Rilly 2003 and 2020" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">D</data>
+      <data key="d10">src/validation/round3.py</data>
+    </edge>
+    <edge source="claim:C14" target="DATA:REM 1333 in Carrier 2001" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">D</data>
+      <data key="d10">src/validation/round3.py</data>
+    </edge>
+    <edge source="claim:C14" target="DATA:published meaning of anese in Rilly 2020" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">D</data>
+      <data key="d10">src/validation/round3.py</data>
+    </edge>
     <edge source="claim:X01" target="DATA:ASJP word lists" id="0">
       <data key="d8">depends on</data>
       <data key="d9">X</data>
@@ -33816,6 +33880,16 @@
       <data key="d8">depends on</data>
       <data key="d9">X</data>
       <data key="d10">src/inference/slots.py</data>
+    </edge>
+    <edge source="claim:X09" target="DATA:account ostraca" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">X</data>
+      <data key="d10">src/inference/totals.py</data>
+    </edge>
+    <edge source="claim:X10" target="DATA:REM 0408 in Garstang, Sayce and Griffith 1911, p. 68" id="0">
+      <data key="d8">depends on</data>
+      <data key="d9">X</data>
+      <data key="d10">src/validation/novelty.py</data>
     </edge>
   </graph>
 </graphml>

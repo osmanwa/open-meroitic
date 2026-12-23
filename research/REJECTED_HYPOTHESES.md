@@ -73,3 +73,21 @@ Kept so that nobody has to try them again.
 - **Against it:** Fathers and mothers are listed differently in the formulas, which could produce this alone.
 - **Rests on:** people in epitaphs
 - **Reproduce:** `src/inference/slots.py`
+
+### X09. A word in the account lists means 'total'.
+
+- **Class:** X. **Status:** rejected
+- **Is it new?** Tried here.
+- **Evidence:** Three numbers equal the sum of those before them.
+- **Against it:** About four are expected by chance (p = 0.83), and no word fits in two texts.
+- **Rests on:** account ostraca
+- **Reproduce:** `src/inference/totals.py`
+
+### X10. *yelbi-* beside 'of the cow' in REM 0408 is a misprint for *xlbi* 'bull'.
+
+- **Class:** X. **Status:** rejected; meaning unknown
+- **Is it new?** Raised here.
+- **Evidence:** 'Bull' and 'cow' are paired in REM 0064.
+- **Against it:** Griffith's 1911 type has *ye*, repeats the word as *yelebi-l*, and has a different sign for *x* in the same text.
+- **Rests on:** REM 0408 in Garstang, Sayce and Griffith 1911, p. 68
+- **Reproduce:** `src/validation/novelty.py`

@@ -11,7 +11,7 @@
   ],
   "established_plus_published_proposals_pct": [
    25.9,
-   26.6
+   27.0
   ],
   "vocabulary": 3254,
   "established_vocabulary": [
@@ -20,11 +20,11 @@
   ],
   "proposed_vocabulary": [
    75,
-   93
+   119
   ],
   "unknown_vocabulary": [
    2980,
-   2957
+   2920
   ]
  },
  "393 reliable texts": {
@@ -39,7 +39,7 @@
   ],
   "established_plus_published_proposals_pct": [
    44.9,
-   46.0
+   46.7
   ],
   "vocabulary": 1832,
   "established_vocabulary": [
@@ -48,11 +48,11 @@
   ],
   "proposed_vocabulary": [
    73,
-   91
+   117
   ],
   "unknown_vocabulary": [
    1579,
-   1557
+   1519
   ]
  },
  "other": {
@@ -61,6 +61,7 @@
   "nothing_recognised_before": 265,
   "of_those_now_with_a_published_reading": [
    "REM_0044",
+   "REM_0057",
    "REM_0059",
    "F_O_1",
    "F_O_16",
@@ -84,13 +85,13 @@
   ],
   "new_word_meanings_established": 0,
   "words_given_a_class_guess_only": 12,
-  "published_meanings_added": 18,
+  "published_meanings_added": 60,
   "claims": {
    "B": 8,
-   "D": 3,
+   "D": 5,
    "E": 1,
-   "X": 8
+   "X": 10
   },
-  "hypotheses_rejected": 8
+  "hypotheses_rejected": 10
  }
 }

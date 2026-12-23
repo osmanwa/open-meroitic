@@ -35,6 +35,8 @@ HARVEST = [  # form, variants, kind, gloss, Rilly page, proposer
  ("pelmosneyi", "", "title", "general", 167, "Griffith 1911"), ("pwide", "", "noun", "pwide (epithet of the king)", 179, "Hintze 1955"), ("atepo", "", "noun", "offerings", 47, "Macadam 1950"),
 ]
 CONTEXT = {"REM_0094": [("wse", "wsi,wese", "function", "his or her", 50, "Rilly: a late variant of qese; Millet 2003 also reads 'his, her, its'")]}
+# Wording rewritten with the meanings above, in place of the hand-written guess on main. Published meanings only (Rilly 2003, 2020; Millet 1973, 2003).
+REVISED = {"REM_0094": "Lines 1-2: Kharamadoye, the ruler, descendant (?) of Aritene, beloved (?) of Amun. Lines 7-13: from Qurta (?) all the way to Philae he took control (?); from Simlo all the way to Philae he took control (?). Lines 18-20: they killed ...; the women and others were seized (?). Lines 22-23: ... to Adere, its boundary (?); northwards to Philae, its boundary (?). 8 rulers of the north ... Lines 24-26: control was taken (?) of two young daughters of Aqatoye; his wife was seized (?), control was taken (?) of his mother. Line 27: from Simlo all the way to Selele ... women and men of the Nakhabar (?) were seized (?). Lines 30-32: northwards to Selele, its boundary (?); southwards to Adere, its boundary (?)."}
 def row(f, v, k, g, cite): return {"form": f, "variants": v, "kind": k, "gloss": g, "status": "proposed", "citation": cite}
 def install(LEX):
     for table, src in ((ADD, "Rilly 2003 II, p. "), (LATER, R20)):

@@ -40,7 +40,7 @@ Share of words by how reliable the reading of the text is:
 
 ## Research branch
 
-`research/decipherment` adds a study of what the corpus can and cannot show. **It deciphered no new word.** Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md), or open `dashboard/index.html` in a browser. Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything.
+`research/decipherment` adds a study of what the corpus can and cannot show. **It securely deciphered no new word**, and proposes two readings that still need checking ([research/ROUND3_RESULTS.md](research/ROUND3_RESULTS.md)). Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md), or open `dashboard/index.html` in a browser. Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything.
 
 ## Checks, and where this disagrees with others
 

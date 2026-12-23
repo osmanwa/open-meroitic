@@ -1,8 +1,8 @@
 # Findings
 
-No new word was deciphered. The project measured how far the known evidence reaches, gave firmer numbers to three known points of grammar and naming, noticed one weak pattern in names that may be new, and showed that several attractive routes to new meanings do not work.
+No word was securely deciphered. A third round, on 151 newly read texts, produced two plausible readings in one inscription: a verb for taking captured animals, and a second spelling of the word for donkey. Both need checking against the stone and against books we could not consult. Five predictions fixed in advance were tested on the new texts and one was confirmed. The rest of the study measures how far the known evidence reaches and shows that several attractive routes to new meanings do not work.
 
-No finding reached class C (new, with several independent lines of evidence).
+No finding reached class C (new, with several independent lines of evidence). C13 and C14 are the closest and stand at class D.
 
 ## Known results, now measured (class B)
 
@@ -33,12 +33,12 @@ No finding reached class C (new, with several independent lines of evidence).
 - **Rests on:** blessing formulas in epitaphs; people in epitaphs
 - **Reproduce:** `src/inference/benediction.py`
 
-### C04. Names ending in *-r* belong to men.
+### C04. In this corpus, names ending in *-r* belong to men.
 
 - **Class:** B. **Status:** accepted
 - **Is it new?** Not new: Griffith proposed it and Rilly calls it solid (Rilly 2003 II, p. 197). The count is new as far as our sources show.
-- **Evidence:** 0 of 128 mothers against 21 of 123 fathers, one vote per family of similar names (corrected p = 0.000006). It holds outside Karanog (0 of 54 against 5 of 42).
-- **Against it:** Three possible women with the ending are on record. One, *xr* in REM 0234, was left out here because names under three signs were skipped.
+- **Evidence:** 0 of 128 mothers against 21 of 123 fathers in the old corpus, one vote per family of similar names (corrected p = 0.000006). It holds outside Karanog (0 of 54 against 5 of 42).
+- **Against it:** Not confirmed on new texts: none of 17 new fathers has it, so it may be regional. Three possible women with the ending are on record. One, *xr* in REM 0234, was left out here because names under three signs were skipped.
 - **Rests on:** mothers and fathers in epitaphs
 - **Reproduce:** `src/inference/names_gender.py`
 
@@ -46,7 +46,7 @@ No finding reached class C (new, with several independent lines of evidence).
 
 - **Class:** B. **Status:** accepted
 - **Is it new?** New measurement of a tendency known in part.
-- **Evidence:** Learned from parents, tested on 29 deceased people whose sex is stated separately: ranking score (AUC) 0.87, balanced accuracy 0.79, p = 0.012. Between sites the AUC is 0.66 to 0.67.
+- **Evidence:** Learned from parents, tested on 29 deceased people whose sex is stated separately: ranking score (AUC) 0.87, balanced accuracy 0.79, p = 0.012. Confirmed in advance-registered form on 36 parents in new texts: AUC 0.76, p = 0.003. Between sites the AUC is 0.66 to 0.67.
 - **Against it:** 22 of the 29 are women, so always answering 'woman' gets as many right (22) as the model does. Scores below 0.7 are no better than chance.
 - **Rests on:** C04; sex stated by kin terms
 - **Reproduce:** `src/inference/names_gender.py`
@@ -85,7 +85,7 @@ No finding reached class C (new, with several independent lines of evidence).
 - **Class:** D. **Status:** open
 - **Is it new?** Not found in the sources held here. *-ye* is known as a name suffix, without a sex tendency.
 - **Evidence:** 46 of 128 mothers against 18 of 123 fathers (corrected p = 0.006).
-- **Against it:** Outside Karanog the lean is the same but not significant (22 of 54 against 11 of 42, p = 0.19). Many men have it, including the viceroy Abratoye. It gives no meaning.
+- **Against it:** New texts: 7 of 19 mothers against 2 of 17 fathers, the same lean but p = 0.09, so not confirmed. Outside Karanog the lean is the same but not significant (22 of 54 against 11 of 42, p = 0.19). Many men have it, including the viceroy Abratoye. It gives no meaning.
 - **Rests on:** mothers and fathers in epitaphs
 - **Reproduce:** `src/inference/names_gender.py`
 
@@ -106,6 +106,24 @@ No finding reached class C (new, with several independent lines of evidence).
 - **Against it:** It rests on the seven earliest texts. Without them rho is 0.16 and p = 0.26. No single spelling passes correction for multiple tests.
 - **Rests on:** Griffith's lettering stages
 - **Reproduce:** `src/inference/chronology.py`
+
+### C13. In REM 1333 *tdmlo* and *ttmdebxelo*, which follow counts of 72 and 100 donkeys, are verbs for taking them. *tdmlo* may contain the known verb *dm* 'take, receive'.
+
+- **Class:** D. **Status:** open; needs a new photograph of lines 20, 21 and 24
+- **Is it new?** Not found in Rilly 2003 (both volumes), Rilly 2020, Carrier 2001 or the Newsletter. Millet 1996, Rilly 2007 and 2010, and Rilly and de Voogt 2012 were not read in full, so it may be in print.
+- **Evidence:** After counted animals the known verbs in this text are ones of seizing (*kbxelo*, *arohebx*), never *ked* 'kill'. *-bxe-l-o* is built like *kbxe-l-o* 'seized'. *dm* takes counted animals in REM 0064: 'receive this: 3 bulls and also 24 cows' (Rilly 2003 I).
+- **Against it:** The link of *ttmdebxelo* to *dm* is only class E: *-de-* is unexplained, and *t* for *d* is not attested in this verb. No verb is securely known both with and without *t-*. The counts are small: 0 of 5 animal counts against 4 of 9 for men have *ked*, p = 0.13. It was noticed after reading the text.
+- **Rests on:** REM 1333 in Carrier 2001, Meroitic Newsletter 28; published meanings in Rilly 2003 and 2020
+- **Reproduce:** `src/validation/round3.py`
+
+### C14. *henese* (REM 1333, line 21) is another spelling of *anese* 'donkey'.
+
+- **Class:** D. **Status:** open; needs a new photograph
+- **Is it new?** Carrier 2001 lists both forms without linking them. Not found elsewhere; the same books remain unread.
+- **Evidence:** Both stand before a number and the same kind of verb, one line apart.
+- **Against it:** No secure case of *h-* alternating with a vowel was found. The *h* stands at a damaged edge, and the editor warns that *h, m, s* look alike on this stone.
+- **Rests on:** REM 1333 in Carrier 2001; published meaning of anese in Rilly 2020
+- **Reproduce:** `src/validation/round3.py`
 
 ## Observation only (class E)
 

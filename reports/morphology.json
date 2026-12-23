@@ -1,8 +1,8 @@
 {
  "types": 2649,
  "MDL (Morfessor)": {
-  "recall_stem_boundary": 0.6938775510204082,
-  "precision": 0.6538461538461539,
+  "recall_stem_boundary": 0.673469387755102,
+  "precision": 0.6346153846153846,
   "words": 147
  },
  "branching entropy": {
