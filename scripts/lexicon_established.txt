@@ -1,0 +1,117 @@
+# form | variants | kind | gloss | citation (R = Rilly 2003 vol. II page, U = Rilly 2016 UEE page)
+wosi|wos,wisi,wis,wose,wsi|invocation|O Isis|R259,U8
+soreyi|asoreyi,sorey,asorey,sorei,soriyi,asori,sori,sore,aseri,asore,soryi,asoriyi,asorei,soreye|invocation|O Osiris|R44,R217
+ato|ate,yeto|noun|water|R49,U9
+at||noun|bread|R46,U9
+mhe|mxe,mho|adjective|abundant|R124,U9
+abr|br,ber|noun|man|R14,U9
+asr|sr|noun|meat, animal|U9
+kdi|kadi|noun|woman|R98,U9
+kdise|kdite|noun|sister|R100,U9
+sem|sm|noun|wife|R205,U9
+ste||noun|mother (or tutor)|R222,U9
+wi|wide|noun|brother|R254,U9
+mte|mete|noun|child|U9
+ar||noun|boy|R33,U9
+st|stqo|noun|feet|U9
+dime||noun|cow|R72,U9
+xre|xr|noun|meal|R83,U9
+xlbi||noun|bull|R85,U9
+pwrite|pwrit,pwirite,pwri|noun|life|R179,U7
+wle||noun|dog|R257,U9
+yer|yeri|noun|milk|R267,U9
+ns|nse|noun|offering|R159
+adb|db,adebe|noun|land|R16
+nbr||noun|gold|U9
+teneke|tene|noun|west|R232,U9
+mk|mke,meke|noun|god|R126,U7
+mkdi|mkde|noun|goddess|R127,U7
+tewiseti||noun|adoration|R234,U9
+athe||noun|bread and beer|R48
+slw||noun|one who holds authority|R212
+mlo|mle,mli|adjective|good|R132,U9
+lh||adjective|great|R115,U9
+nobo||adjective|Nubian|R157
+ked|kede,yeked,eked,kedd,yekedi,kedeto,ekedeto,ekedtd,ekedbto,kedebx,kedebxe|verb|kill|R104,U9,D42
+tkk||verb|plunder or seize|R239,D42
+abrsel|abrselw|noun|each man|R14,D41
+kdisel|kdiselw|noun|each woman|R98,D41
+are|dm|verb|take, receive|R34,R73,U9
+tke||verb|love|R237,U9
+tre||verb|offer|R246,U8
+dik||function|all the way|R71
+nlw|nl|function|before|R156
+qo|qe|function|this|R185,U8
+qowi|qewi,qwi|function|this is|R195,U9
+qoli|qol|function|this|R187
+kelw||function|also|R105
+aqese|qese|function|his or her|R33,R184
+qebese|aqebese,aqobese|function|their|R181
+lxte|lxyte|verb|give him or her|U7
+lbxte|lbxyte|verb|give them|U7
+qore|qoro|title|ruler|R189,U9
+qor||title|the ruler|R188
+qorise|qorese|title|royal|R194
+ktke|kdke,kdwe,ktwe|title|Candace|R110,U8
+pqr|pqor,pqore|title|prince|U8
+peseto|pesto,peste,pesate|title|viceroy|R170,R171
+pelmos|pelamos,plmos,polmos,pelmo|title|general|R167,U9
+ant|an|title|priest|R29,U7
+apote|apete,epote|title|envoy|R31,U8
+apotelh||title|great envoy|R32
+ssor|sesor|title|scribe|R221,U9
+perite|prite,pirite|title|agent (temple official)|R169
+xrpxene|xrpxne,xrpxn,xrpxen,xrpen|title|governor|R88
+beloloke|beliloke,ameloloke|title|senior priest (beloloke)|R58
+soni||title|priest (soni)|R216
+tqi|teqi,ateqi,atewi|title|priest (tqi)|R246
+slhs||title|priest (slhs)|R211
+slh||title|priest (slh)|R211
+teter|tetere|title|priest (teter)|R234
+deseke|dseke,dske|title|priest (deseke)|R69
+sleqene|sleqel,sleqol|title|official (sleqene)|R210
+snte|senete,sente,asente|title|senior priest (snte)|R215
+stmdese||title|high official of the viceroy (stmdese)|R222
+siremroke||title|high state official (siremroke)|R209
+xbxne|xbxn,xbxene|title|official of the royal household (xbxne)|R84
+xlbine|xlbene|title|official of the viceroy (xlbine)|R86
+ttne||title|official of the royal household (ttne)|R248
+trtekese||title|priest of Apedemak (trtekese)|R248
+kroro|akroro|title|kroro (title)|R21,R110
+amni|mni,amn|god|Amun|R25,R136,U4
+amnp|mnp|god|Amanap (Amun of Thebes)|R27,R138,U8
+amnpte|mnpte,amnepte|god|Amun of Napata|R27,R139
+amnote|mnote,mnt|god|Amun of Thebes (Amnote)|R26
+amnbse|amnbs|god|Amun of Pnubs|R24
+apedemk|pedemk,apdmk,pdmk|god|Apedemak|R30,R167
+mkedeke||god|Mkedeke|R128
+arette||god|Harendotes (arette)|R36
+snptete|sneptete|epithet|Napatan|R214
+mnitke||epithet|mnitke (epithet built on Amun)|R137
+bedewi|bedewe,medewi,medewe,mdewi,mdewe|place|Meroe|R121,U6
+npte|nepte,npt|place|Napata|R158
+pilqe|pileqe,pelqe,pilqo,pileq,pelq|place|Philae|R173
+atiye|atye|place|Sedeinga|R49
+phrse|phrs|place|Faras|R172
+pedeme|pdeme|place|Primis (Qasr Ibrim or Amara)|R166
+sye||place|Sai|R223
+nlote|nlo|place|Karanog|R156
+tolkte||place|Naga|R245,U6
+adomn||place|Arminna|R18
+arome|areme|place|Rome|R41
+qoreti||place|Qurta|R193,U5
+aborepi||place|Musawwarat es-Sufra|R14
+qes||place|Kush|R183
+ntkmni||person|Natakamani|R161
+mnitore|amnitore|person|Amanitore|R137
+arikxror||person|Arikankharor|R38
+arkxtni||person|Arikakahtani|R39
+sorkror||person|Sherkaror|R217
+tneyidmni|tneyidamani|person|Taneyidamani|R241
+amnisxeto||person|Amanishakheto|R26,U8
+snkdxete||person|Shanakdakhete|R213,U4
+amnirense|amniren|person|Amanirenas|U8
+xrmdoye||person|Kharamadoye|R87
+yetmde||noun|nephew or niece|R272
+atri||god|Hathor|R50
+mklh|mklhl,mklhli|epithet|great god|R115,R126

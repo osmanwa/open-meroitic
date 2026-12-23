@@ -1,0 +1,83 @@
+# form | variants | kind | gloss | citation    -- meanings Rilly or others put forward but do not regard as secure
+xmlol|xmloli,xmlole,xmlolw,xblol|noun|fine meal|R86
+xlhl|xlhle|noun|great meal|R85
+ntki|ntke|noun|strength|R161
+mlowi|mleyi|noun|health or beauty|R134
+pke|pki|noun|favour or protection|R173
+nsedoke|nsedokel,nsedokelw|noun|fine offering|R159
+akine|akin,kine|place|Akine (northern Nubia)|R20
+simlo||place|Simlo (Qasr Ibrim?)|R208
+selele||place|Selele (Shellal?)|R203
+tebwe||place|the Abaton (Biggeh)|R230
+tmne||place|Tmne|R241
+adere||place|Adere|R17
+dqri||place|Dangeil|R76
+aritene||god|Aritene (divine name or epithet)|R38
+ms|ams|god|Mash (sun god?)|R143
+ptroti||god|Lord (ptroti)|R178
+hshseli|xsxseli|god|Hshseli|R89
+xs||god|Khonsu|R89
+mt||god|Mut|R146
+mlomrse|mlomr,mlomrto|title|native (mlomrse)|R133
+mreperi|mrepero|title|official of the royal household (mreperi)|R142
+qorene|qoreney|title|qorene official|R191
+qorenelh||title|great qorene official|R191
+tbqo|tebqo|title|high administrator (tbqo)|R227
+nk||title|nk (high office)|R155
+dkretri|dekretri,dkrtri|title|dkretri (honorific)|R73
+aribet||title|aribet (title)|R37
+mdek||title|priest (mdek)|R119
+medo||title|medo (title, clergy of Amanap)|R122
+mkesxe||title|senior priest (mkesxe)|R129
+petedew||title|petedew (title?)|R171
+pholetri|apholetri|title|pholetri (title)|R172
+plsn||title|temple administrator (plsn)|R175
+pqrtr|pkrtr,pqretre|title|great prince|R177
+qoresem||title|royal spouse|R192
+snmdese|snemdese|title|official of the viceroy (snmdese)|R214
+mleyose|mloyose,mlewose|title|mleyose (priestly title)|R131
+mlekeyose||title|mlekeyose (title)|R130
+ssimete||title|ssimete (temple office)|R220
+sekesekine||title|sekesekine (title)|R203
+mse||noun|child or son|R144
+mdese|medese,mdesel,medesel|noun|descendant (of a god)|R120
+penn||noun|year, or rising of a star|R169
+mtr||noun|frontier|R149
+temey|temeyyes,temeyli|noun|temey (a hostile people?)|R232
+ase||noun|girl|R43
+ss||noun|child or old person|R220
+mreke||noun|horse|R142
+nete||noun|father or divine gift|R153
+sor||noun|book|R217
+mtese|mteto|noun|dependant (mtese)|R147
+hrw|hre|noun|north|R93
+yireqe|yireqw,yereqe,ireqe,ireqw|noun|south|R274
+nob||noun|Nubian or slave|R157,U9
+sqo||noun|this person|R218
+bqo|bqol,bqok|verb|control (a territory)|R63
+xrpxe|xrpxel,xrpxelw,xrpxte|verb|command|R87
+tmot||function|indeed|R242
+wido||function|wido (unclear particle)|R256
+do||noun|do (unit of weight)|R74
+tr||adjective|great|R246
+dole|doli,dolek,dolekw|adjective|dole (good quality?)|R75
+dot||adjective|favourable|R75
+sxi||adjective|small or young|R208
+ksbne||epithet|ksbne (eternally renewed?)|R110
+ntk||adjective|strong|R160
+qoleb||function|these|R187
+elxte|yelxte|verb|give this person|R79
+womnith|womneth|title|chief priest of Amun|R259
+womnise||title|priest of Amun|R258
+wte||noun|divine gift (wte)|R262
+wse||noun|land|R261
+yed||noun|silver|R266
+yerki|erk,werk,ertd,aredeto|verb|take or enslave|R269,D42
+wyekite||title|wyekite (title)|R263
+yeso|tiso|verb|made by|R271
+yesebohe||verb|beloved of, or blessed by|R270
+wetneyineqeli|qetneyineqeli,wetneyineli,qetneyineli|epithet|powerful one|R252
+wetrri|qetrri,wetrrili|epithet|life-giver|R253
+sete||noun|father|R207
+yemoqe|emoqe,emoq|noun|belongings|D49
+wkbte|kbbte|verb|seize|D49

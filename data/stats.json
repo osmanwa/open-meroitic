@@ -1,0 +1,25 @@
+{
+ "edition": {
+  "damaged": 296,
+  "established": 2268,
+  "unknown": 1445,
+  "proposed": 321,
+  "name": 695,
+  "number": 143
+ },
+ "ocr": {
+  "unknown": 3718,
+  "damaged": 1884,
+  "established": 347,
+  "name": 420,
+  "proposed": 70
+ },
+ "reviewed": {
+  "damaged": 175,
+  "unknown": 808,
+  "established": 272,
+  "proposed": 107,
+  "name": 45,
+  "number": 38
+ }
+}
