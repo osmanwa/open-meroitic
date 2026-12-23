@@ -1,5 +1,7 @@
-"""Scholarly meanings missing from the original lexicon, each read on the cited page of Rilly 2003 vol. II.
-All class B: proposed or accepted by scholars, not discovered here."""
+"""Scholarly meanings missing from the original lexicon, each read on the cited page.
+All class B: proposed or accepted by scholars, not discovered here.
+ADD: Rilly 2003 vol. II. LATER: Rilly, "Personal Markers and Verbal Number in Meroitic", Dotawo 7 (2020).
+CONTEXT: forms that mean this only in the named text; elsewhere the same spelling is another word."""
 ADD = [  # form, variants, kind, gloss, page, note
  ("atepedemo", "", "title", "atepedemo (title, perhaps linked to Primis)", 47, ""), ("mleke", "mlke", "title", "priest of Mash (mleke)", 130, "always before 'of Mash'"),
  ("wosqer", "", "title", "servant of Isis (wosqer)", 260, "title in the cult of Isis"), ("mesen", "msen", "title", "senior priest (mesen)", 123, "cult of Amun"),
@@ -7,7 +9,32 @@ ADD = [  # form, variants, kind, gloss, page, note
  ("nmlo", "", "place", "Nmlo", 156, "place; perhaps an error for Nlote, Karanog"), ("beqe", "", "place", "Beqe (Qubban?)", 59, ""), ("mene", "", "place", "Mene", 122, "place, location unknown"), ("tketore", "", "place", "Tketore", 238, "place, cult of Apedemak"),
  ("mno", "", "god", "Amun of Napata (Mno)", 138, "short form of Amnote"), ("attx", "atetx", "noun", "offering (attx)", 52, "funerary offering, meaning unknown"), ("arbte", "", "noun", "artaba (grain measure)", 34, "Griffith"), ("kene", "", "function", "and (?)", 106, "conjunction in accounts"), ("seb", "", "function", "and (?)", 202, "conjunction in royal texts"),
  ("pl", "", "noun", "lord or lady (pl)", 174, "after place names, of deities; Griffith, disputed"), ("tdemdese", "tdemde", "title", "tdemdese (title)", 228, "")]
+R20 = "Rilly 2020 (Dotawo 7), p. "
+LATER = [  # form, variants, kind, gloss, page, note
+ ("kb", "wkbte,wkbxte,kbbte,kbxelo", "verb", "seize, plunder", 40, "REM 1003, 1044, 1333, 0094"),
+ ("tk", "tkto,tkbte,yetkbxi,etkbxi,etkbxt,tkbxelo", "verb", "seize", 40, "stem of tkk"),
+ ("bqo", "wbqobte,bqobte,bqobx", "verb", "take control of", 47, "REM 0094"),
+ ("arohe", "arohebx", "verb", "take control of, protect", 66, "'take control' in war reports, probably 'protect' in amulets"),
+ ("ertd", "erbxi,werk", "verb", "take or capture", 41, ""),
+ ("ekedbto", "ekedeto,ekedtd,kedbx,kedebx,kedebxe", "verb", "kill", 41, ""),
+ ("mdxe", "", "noun", "virgin", 24, "REM 1333"), ("anese", "", "noun", "donkey", 24, "REM 1333"),
+ ("hrl", "", "noun", "the north", 28, ""), ("alose", "", "function", "entirely", 28, ""), ("kesekene", "", "function", "also", 28, ""),
+ ("yemoqe", "emoqe", "noun", "belongings (?)", 48, "REM 1003; Rilly marks it doubtful"),
+ ("eqebesewit", "qebesewit,eqebesewi,qebesewi", "function", "their", 48, "with an unexplained ending"),
+ ("stebese", "", "noun", "their mother", 49, "REM 1044"), ("widebese", "", "noun", "their brother or brothers", 48, "REM 1044"), ("apotebese", "", "noun", "their envoy", 32, "REM 1003"),
+ ("arese", "", "function", "your (one god)", 56, ""), ("debse", "", "function", "your (several gods)", 56, ""),
+]
+CONTEXT = {"REM_0094": [("wse", "wsi,wese", "function", "his or her", 50, "Rilly: a late variant of qese; Millet 2003 also reads 'his, her, its'")]}
+def row(f, v, k, g, cite): return {"form": f, "variants": v, "kind": k, "gloss": g, "status": "proposed", "citation": cite}
 def install(LEX):
-    for f, v, k, g, p, n in ADD:
-        row = {"form": f, "variants": v, "kind": k, "gloss": g, "status": "proposed", "citation": f"Rilly 2003 II, p. {p}"}
-        for x in [f] + [y for y in v.split(",") if y]: LEX.setdefault(x, row)
+    for table, src in ((ADD, "Rilly 2003 II, p. "), (LATER, R20)):
+        for f, v, k, g, p, n in table:
+            for x in [f] + [y for y in v.split(",") if y]: LEX.setdefault(x, row(f, v, k, g, f"{src}{p}"))
+class context:
+    """with context(LEX, id): the meanings that hold only in this text"""
+    def __init__(s, LEX, i): s.L, s.new = LEX, {x: row(f, v, k, g, f"{R20}{p}") for f, v, k, g, p, n in CONTEXT.get(i, []) for x in [f] + v.split(",")}
+    def __enter__(s): s.old = {x: s.L.get(x) for x in s.new}; s.L.update(s.new)
+    def __exit__(s, *a):
+        for x, o in s.old.items():
+            if o is None: s.L.pop(x, None)
+            else: s.L[x] = o

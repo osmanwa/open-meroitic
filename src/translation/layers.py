@@ -5,7 +5,7 @@ Three states are never mixed: a DAMAGED sign, an UNCERTAIN reading, a word of UN
 The files on main (translations/*.md, data/glosses.jsonl) are only read."""
 import copy, csv
 from src.preprocessing.corpus import *
-from src.translation.additions import install
+from src.translation.additions import install, context
 from src.linguistics.verbs import parse
 import pandas as pd
 OUT = ROOT / "translations"; UNK = "unknown"
@@ -55,7 +55,9 @@ def main():
     install(LEX); rows, toks = [], []
     for k in ("established", "reconstructed", "experimental"): (OUT / k).mkdir(exist_ok=True)
     for r in inscriptions():
-        ds, cl = gloss(r); b = base[r["id"]]; bad = r["quality"] == "ocr"; rec = G.render(copy.deepcopy(cl), True)
+
+        with context(LEX, r["id"]): ds, cl = gloss(r)
+        b = base[r["id"]]; bad = r["quality"] == "ocr"; rec = G.render(copy.deepcopy(cl), True)
         if b["by_hand"] and b["best_guess"]: rec = b["best_guess"]
         legible = any(re.search("[a-z]{2}", d["form"]) for d in ds); rec = rec if legible else "Nothing can be reconstructed."
         exp, notes, alt = rec, [], []
