@@ -1,0 +1,368 @@
+{
+ "side": "dev",
+ "texts": 296,
+ "types": 2210,
+ "t": {
+  "sign": "t",
+  "pairs": [
+   [
+    "bqo",
+    "tbqo"
+   ],
+   [
+    "dxe",
+    "tdxe"
+   ],
+   [
+    "dxelowi",
+    "tdxelowi"
+   ]
+  ],
+  "stems": 2,
+  "null_mean": 1.1408,
+  "p": 0.3153684631536846,
+  "types_with_sign": 126,
+  "types_tested": 2092,
+  "verblike_rests": 20
+ },
+ "te": {
+  "sign": "te",
+  "pairs": [
+   [
+    "dxelowi",
+    "tedxelowi"
+   ]
+  ],
+  "stems": 1,
+  "null_mean": 0.9696,
+  "p": 0.6365363463653635,
+  "types_with_sign": 107,
+  "types_tested": 2092,
+  "verblike_rests": 20
+ },
+ "controls": {
+  "p": {
+   "sign": "p",
+   "pairs": [
+    [
+     "holbxte",
+     "pholbxte"
+    ],
+    [
+     "holkete",
+     "pholkete"
+    ],
+    [
+     "xrkte",
+     "pxrkte"
+    ]
+   ],
+   "stems": 3,
+   "null_mean": 2.1034,
+   "p": 0.35396460353964604,
+   "types_with_sign": 228,
+   "types_tested": 2092,
+   "verblike_rests": 20
+  },
+  "y": {
+   "sign": "y",
+   "pairs": [
+    [
+     "eked",
+     "yeked"
+    ],
+    [
+     "erikelo",
+     "yerikelo"
+    ],
+    [
+     "erikelowi",
+     "yerikelowi"
+    ]
+   ],
+   "stems": 2,
+   "null_mean": 1.4345,
+   "p": 0.42505749425057493,
+   "types_with_sign": 162,
+   "types_tested": 2092,
+   "verblike_rests": 20
+  }
+ },
+ "every_first_sign": {
+  "a": {
+   "stems": 3,
+   "null_mean": 2.3525,
+   "p": 0.4172913543228386,
+   "pairs": [
+    [
+     "tre",
+     "atre"
+    ],
+    [
+     "xrkete",
+     "axrkete"
+    ],
+    [
+     "xrkte",
+     "axrkte"
+    ]
+   ]
+  },
+  "b": {
+   "stems": 0,
+   "null_mean": 0.6235,
+   "p": 1.0,
+   "pairs": []
+  },
+  "d": {
+   "stems": 0,
+   "null_mean": 0.7105,
+   "p": 1.0,
+   "pairs": []
+  },
+  "e": {
+   "stems": 4,
+   "null_mean": 0.734,
+   "p": 0.0079960019990005,
+   "pairs": [
+    [
+     "dxelowi",
+     "edxelowi"
+    ],
+    [
+     "ked",
+     "eked"
+    ],
+    [
+     "lxte",
+     "elxte"
+    ],
+    [
+     "tkkte",
+     "etkkte"
+    ]
+   ]
+  },
+  "h": {
+   "stems": 0,
+   "null_mean": 0.2595,
+   "p": 1.0,
+   "pairs": []
+  },
+  "i": {
+   "stems": 1,
+   "null_mean": 0.424,
+   "p": 0.3543228385807096,
+   "pairs": [
+    [
+     "xrkte",
+     "ixrkte"
+    ]
+   ]
+  },
+  "k": {
+   "stems": 0,
+   "null_mean": 1.0,
+   "p": 1.0,
+   "pairs": []
+  },
+  "l": {
+   "stems": 1,
+   "null_mean": 0.206,
+   "p": 0.18840579710144928,
+   "pairs": [
+    [
+     "xrpxe",
+     "lxrpxe"
+    ]
+   ]
+  },
+  "m": {
+   "stems": 0,
+   "null_mean": 2.0995,
+   "p": 1.0,
+   "pairs": []
+  },
+  "n": {
+   "stems": 0,
+   "null_mean": 0.595,
+   "p": 1.0,
+   "pairs": []
+  },
+  "ne": {
+   "stems": 0,
+   "null_mean": 0.175,
+   "p": 1.0,
+   "pairs": []
+  },
+  "o": {
+   "stems": 0,
+   "null_mean": 0.0315,
+   "p": 1.0,
+   "pairs": []
+  },
+  "p": {
+   "stems": 3,
+   "null_mean": 2.1465,
+   "p": 0.367816091954023,
+   "pairs": [
+    [
+     "holbxte",
+     "pholbxte"
+    ],
+    [
+     "holkete",
+     "pholkete"
+    ],
+    [
+     "xrkte",
+     "pxrkte"
+    ]
+   ]
+  },
+  "q": {
+   "stems": 0,
+   "null_mean": 0.7935,
+   "p": 1.0,
+   "pairs": []
+  },
+  "r": {
+   "stems": 0,
+   "null_mean": 0.1475,
+   "p": 1.0,
+   "pairs": []
+  },
+  "s": {
+   "stems": 0,
+   "null_mean": 1.547,
+   "p": 1.0,
+   "pairs": []
+  },
+  "se": {
+   "stems": 0,
+   "null_mean": 0.316,
+   "p": 1.0,
+   "pairs": []
+  },
+  "t": {
+   "stems": 2,
+   "null_mean": 1.1645,
+   "p": 0.3188405797101449,
+   "pairs": [
+    [
+     "bqo",
+     "tbqo"
+    ],
+    [
+     "dxe",
+     "tdxe"
+    ],
+    [
+     "dxelowi",
+     "tdxelowi"
+    ]
+   ]
+  },
+  "te": {
+   "stems": 1,
+   "null_mean": 0.97,
+   "p": 0.6501749125437282,
+   "pairs": [
+    [
+     "dxelowi",
+     "tedxelowi"
+    ]
+   ]
+  },
+  "to": {
+   "stems": 0,
+   "null_mean": 0.08,
+   "p": 1.0,
+   "pairs": []
+  },
+  "w": {
+   "stems": 1,
+   "null_mean": 0.7695,
+   "p": 0.5452273863068465,
+   "pairs": [
+    [
+     "erk",
+     "werk"
+    ]
+   ]
+  },
+  "x": {
+   "stems": 0,
+   "null_mean": 0.7475,
+   "p": 1.0,
+   "pairs": []
+  },
+  "y": {
+   "stems": 2,
+   "null_mean": 1.417,
+   "p": 0.424287856071964,
+   "pairs": [
+    [
+     "eked",
+     "yeked"
+    ],
+    [
+     "erikelo",
+     "yerikelo"
+    ],
+    [
+     "erikelowi",
+     "yerikelowi"
+    ]
+   ]
+  }
+ },
+ "power_at_heldout_size": {
+  "t": {
+   "detected_share": 0.045,
+   "stems_mean": 0.635,
+   "stems_quantiles_5_50_95": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "share_zero": 0.43
+  },
+  "te": {
+   "detected_share": 0.0,
+   "stems_mean": 0.495,
+   "stems_quantiles_5_50_95": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "share_zero": 0.505
+  },
+  "p": {
+   "detected_share": 0.045,
+   "stems_mean": 1.275,
+   "stems_quantiles_5_50_95": [
+    1.0,
+    1.0,
+    2.0
+   ],
+   "share_zero": 0.0
+  },
+  "y": {
+   "detected_share": 0.005,
+   "stems_mean": 0.365,
+   "stems_quantiles_5_50_95": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "share_zero": 0.665
+  }
+ },
+ "planted_detected_share_by_pairs": {
+  "1": 0.25,
+  "2": 0.8,
+  "3": 0.97,
+  "4": 0.99
+ }
+}
