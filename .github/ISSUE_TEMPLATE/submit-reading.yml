@@ -1,0 +1,63 @@
+name: Submit a reading
+description: Propose a meaning for a Meroitic word or a reading of a passage. It is sealed and tested the same way as every other reading.
+title: "Reading: "
+labels: ["reading"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open Meroitic is working to establish 25 new Meroitic word meanings by the end of 2027. Every proposed meaning goes through the same four steps:
+
+        1. It is written down and sealed (a SHA-256 hash, committed in public) before any test.
+        2. It is tested on texts it was not built from, against a stated null.
+        3. Someone else tries to break it.
+        4. A named specialist is asked to accept or reject it.
+
+        The result is published whichever way it goes, with credit to you. **The reading cannot change after it is sealed.** If you revise it, submit it again as a new reading.
+  - type: input
+    id: word
+    attributes:
+      label: Word or passage
+      description: The Meroitic form in the spelling used here (h, x, ne, se, te, to), and the inscription and line if it is one passage, for example "tdmlo, REM 1333, line 21".
+    validations:
+      required: true
+  - type: input
+    id: meaning
+    attributes:
+      label: Proposed meaning
+      description: One meaning, in a few words. If you propose a word class only (verb, title, place), say so.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Why you read it this way. Name the inscriptions, the parallel passages and any loan source.
+    validations:
+      required: true
+  - type: textarea
+    id: built-from
+    attributes:
+      label: Texts used to reach the reading
+      description: Which inscriptions you looked at when you worked it out. They are left out of the test, so that the test is fair to you.
+    validations:
+      required: true
+  - type: textarea
+    id: prediction
+    attributes:
+      label: What the reading predicts
+      description: Something that should hold in texts you have not used if the reading is right, and what would count against it. If you cannot say, we will propose a test and ask you to agree to it before it is sealed.
+  - type: textarea
+    id: literature
+    attributes:
+      label: Is it in print?
+      description: Where you or others have published it, and which reference works you checked (Rilly 2003, Rilly and de Voogt 2012, Hallof and so on). A reading already in print is recorded as published, not as new.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand the reading is fixed once it is sealed, and the result is published whatever it is.
+          required: true
+        - label: I agree to follow the code of conduct.
+          required: true

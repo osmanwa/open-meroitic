@@ -1,0 +1,41 @@
+name: Offer data
+description: Photographs, readings, editions or word lists that could be used in a test.
+title: "Data: "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The project is short of reliable texts: 393 carry all the evidence. What would help most is listed in [docs/EXPERT_GATES.md](https://github.com/osmanwa/open-meroitic/blob/main/docs/EXPERT_GATES.md).
+
+        **Nothing is published until its terms of use are agreed with you in this issue.** Please do not attach the material itself yet. Describe it first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What you can offer
+      description: For example a raking-light photograph of REM 1333, photographs of texts that have only a machine reading here, readings of texts from Sedeinga or Qasr Ibrim, or a list of Egyptian or Demotic titles.
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: How much
+      description: Roughly how many texts, photographs or entries.
+  - type: textarea
+    id: rights
+    attributes:
+      label: Who holds the rights, and on what terms could it be used
+      description: For example public domain, CC BY, or "may be used for testing but not republished". Material that may only be used privately can still help, and we will say in the results that it is not in the repository.
+    validations:
+      required: true
+  - type: textarea
+    id: published
+    attributes:
+      label: Where it is published, if anywhere
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have the right to offer this material, or I have said who does.
+          required: true

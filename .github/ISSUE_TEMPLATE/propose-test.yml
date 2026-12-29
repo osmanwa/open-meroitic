@@ -1,0 +1,65 @@
+name: Propose a test
+description: A new test of a meaning or a method, or an attack on a result already in the repository.
+title: "Test: "
+labels: ["test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [docs/CLOSED_ROUTES.md](https://github.com/osmanwa/open-meroitic/blob/main/docs/CLOSED_ROUTES.md) first. A closed route is reopened only by new data.
+
+        A test proposed here becomes a sealed pre-registration before it is run. The fields below are what the sealed file must contain.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What this is
+      options:
+        - A new test
+        - An attack on an existing result (red team)
+        - A fairer null or control for an existing test
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Claim or result it bears on
+      description: A registry id (C01 to C14, X01 to X10), a ledger row, a board task, or "new".
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: One sentence that can turn out false.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: The test and its data
+      description: The exact statistic, and which texts it runs on, the held-out side of data/splits.json or new texts. Only the 393 reliable texts count as evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: null
+    attributes:
+      label: The null
+      description: What the result is compared with, for example a shuffle that keeps word frequencies, text lengths, genre and site.
+    validations:
+      required: true
+  - type: textarea
+    id: control
+    attributes:
+      label: Known-answer control
+      description: Which established words are hidden, and what counts as recovering them. If none applies, say why.
+    validations:
+      required: true
+  - type: input
+    id: marks
+    attributes:
+      label: Pass and fail marks
+      description: For example "pass if p < 0.05 after correction for 12 words; fail otherwise".
+    validations:
+      required: true
+  - type: textarea
+    id: falsify
+    attributes:
+      label: What you will report if it fails

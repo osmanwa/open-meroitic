@@ -1,0 +1,2 @@
+# <sha256>  <path>  <UTC time>. Add lines at the end. Never edit or remove a line. See prereg/README.md.
+4c6a5745b49ec46608836529ee46e6e9fb5fe0ce64d26fb85cb45dd9bf667e6a  prereg/2026_round3.md  2026-12-23T18:50:40Z

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute and claim a task
+    url: https://github.com/osmanwa/open-meroitic/blob/main/CONTRIBUTING.md
+    about: To claim a board task, open a blank issue titled with its number and title, for example "Task 10".
+  - name: For specialists
+    url: https://github.com/osmanwa/open-meroitic/blob/main/docs/EXPERT_GATES.md
+    about: Where the project is blocked and what material or check would unblock it.

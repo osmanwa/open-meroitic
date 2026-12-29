@@ -1,0 +1,39 @@
+# Seals, tests and corpus checks. Needs no downloaded sources: vendor/ is not in the repository.
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the append-only check reads prereg/HASHES.txt at the base commit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Sealed pre-registration hashes
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            python -I scripts/check_prereg_hashes.py --base "origin/$BASE_REF"
+          else
+            python -I scripts/check_prereg_hashes.py --base "$BEFORE"
+          fi
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Corpus checks
+        run: python scripts/check.py

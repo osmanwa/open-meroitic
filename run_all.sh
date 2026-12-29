@@ -12,4 +12,5 @@ $P -m src.validation.documents
 $P -m src.translation.layers
 $P -m src.validation.exports
 $P dashboard/build.py
+$P site/build.py                                 # the public site, into site/dist
 $P -m pytest -q tests

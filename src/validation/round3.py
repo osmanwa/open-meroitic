@@ -1,4 +1,4 @@
-"""The predictions of research/PREREGISTRATION_ROUND3.md, tested on texts typed from the Meroitic Newsletter. -> reports/round3.json
+"""The predictions of prereg/2026_round3.md, tested on texts typed from the Meroitic Newsletter. -> reports/round3.json
 Written before any typed text was opened. `--check` runs the same code on the old corpus, where the answers are known.
 The typed texts are copyrighted and stay in vendor/ (local only)."""
 import sys

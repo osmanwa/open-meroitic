@@ -31,7 +31,7 @@ for r in R:
 extra = {p.stem for p in (ROOT / "translations").glob("*.md")} - {r["id"] for r in R}
 if extra: bad.append(f"entries without an inscription: {sorted(extra)}")
 tracked = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-co", "--exclude-standard"], capture_output=True, text=True).stdout.split("\n")
-bad += [f"should not be published: {t}" for t in tracked if t.startswith("vendor/") or t.lower().endswith((".pdf", ".png", ".jpg"))]
+bad += [f"should not be published: {t}" for t in tracked if t.startswith("vendor/") or (t.lower().endswith((".pdf", ".png", ".jpg")) and not t.startswith("site/static/"))]  # the rule keeps scans and page images out; the site's own artwork is ours
 print(f"{len(R)} inscriptions, {words} words, {len(L)} lexicon entries, {len([t for t in tracked if t])} files")
 print("\n".join(bad[:60]) or "all checks pass"); print(len(bad), "problems")
 sys.exit(bool(bad))

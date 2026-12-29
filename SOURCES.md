@@ -21,7 +21,7 @@ The PDFs are not in this repository. Unpublished or self-published "decipherment
 
 ## Reuse
 
-The inscription data is CC BY 4.0: credit the two projects above and Griffith. No licence has been chosen for the rest of this repository.
+The inscription data is CC BY 4.0: credit the two projects above and Griffith. Code is MIT. Our own text, the lexicon file and the derived tables are CC BY 4.0. The full terms, and what is not in the repository, are in [LICENSING.md](LICENSING.md).
 
 ## Added for the research branch
 

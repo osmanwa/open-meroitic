@@ -26,7 +26,7 @@ All on 23 December 2026.
 **Stopped because** a further round would have meant looking for patterns in the same 393 texts with no new known answers to test them on.
 
 **Round 3** (asked to go on looking for meanings; new evidence was needed)
-16. Fixed five predictions before opening any new text (`PREREGISTRATION_ROUND3.md`), then wrote and committed the test code (`src/validation/round3.py`). On the old corpus it returns the known counts.
+16. Fixed five predictions before opening any new text (`prereg/2026_round3.md`), then wrote and committed the test code (`src/validation/round3.py`). On the old corpus it returns the known counts.
 17. Accounts: looked for a word meaning "total" by matching sums. Three sums matched where about four are expected by chance, and no word fitted twice. Rejected.
 18. Added 18 entries from Rilly 2020 that the lexicon lacked, mostly from the war reports. *wse, wsi* are read "his or her" in REM 0094 only; *wsi* there had been wrongly read as "O Isis".
 19. Compared every frame in which a known and an unknown word share the same neighbours. The strongest case was *mtr* in REM 0094 ("northwards to Philae, its *mtr*"), which points to "boundary". Zyhlarz and Millet had already said so. The method therefore finds a true meaning, but not a new one.

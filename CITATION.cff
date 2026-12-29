@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. For the meaning of a Meroitic word, cite the scholar named in the lexicon's citation column."
+title: "Open Meroitic"
+type: dataset
+abstract: >-
+  773 Meroitic inscriptions from open sources with word-by-word glosses, a lexicon with page
+  citations, a registry of tested claims, and the tests themselves. Meroitic is not deciphered.
+  The scripts and drafts were written by Claude, an AI model, and no specialist has checked them.
+authors:
+  - family-names: Osman
+    given-names: Waleed
+repository-code: "https://github.com/osmanwa/open-meroitic"
+url: "https://openmeroitic.org"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Meroitic
+  - Kush
+  - epigraphy
+  - decipherment
+  - pre-registration
+references:
+  - type: thesis
+    title: "Le méroïtique. Données grammaticales, lexicales, position linguistique. Vol. II: Lexique méroïtique"
+    authors:
+      - family-names: Rilly
+        given-names: Claude
+    year: 2003
+    url: "https://theses.hal.science/tel-04793700"
+  - type: dataset
+    title: "wraitii/meroitic"
+    authors:
+      - family-names: "de Ferrière"
+        given-names: Lancelot
+    url: "https://github.com/wraitii/meroitic"
+  - type: dataset
+    title: "MikeKovetsky/meroitic"
+    authors:
+      - family-names: Kovetsky
+        given-names: Mike
+    url: "https://github.com/MikeKovetsky/meroitic"

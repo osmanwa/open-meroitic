@@ -1,15 +1,77 @@
-# Meroitic texts
+```text
+                                      ___
+                ___                   / \                    ___
+                / \                  /   \                   / \
+     ___       /   \                /     \       ___       /   \
+     / \      /     \      ___     /       \      / \      /     \     ___
+    /   \    /       \     / \    /         \    /   \    /       \    / \
+   /     \  /         \   /   \  /           \  /     \  /         \  /   \
+  /_______\/____[#]____\ /_____\/_____[#]_____\/_______\/____[#]____\/_____\
+______________________________________________________________________________
 
-773 Meroitic inscriptions from ancient Kush, collected from open sources, with a word-by-word gloss and as much English as the evidence allows.
+                          O P E N   M E R O I T I C
+              reading the language of ancient Kush, in the open
+```
 
-**Meroitic is not deciphered.** The script can be read aloud, but only about 100 words are securely understood (Rilly 2016) and no substantial bilingual text exists. Most entries here are therefore partial, and the gaps are left visible. A Meroitic specialist should check anything here before it is cited.
+[![checks](https://github.com/osmanwa/open-meroitic/actions/workflows/checks.yml/badge.svg)](https://github.com/osmanwa/open-meroitic/actions/workflows/checks.yml)
+[![new meanings](https://img.shields.io/badge/new_meanings-0_of_25-9c3a1c)](https://osmanwa.github.io/open-meroitic/findings.html)
+[![texts](https://img.shields.io/badge/texts-773-16242f)](https://osmanwa.github.io/open-meroitic/texts.html)
+[![words understood](https://img.shields.io/badge/running_words_understood-38%25-2f6b4f)](https://osmanwa.github.io/open-meroitic/)
+[![ideas rejected](https://img.shields.io/badge/ideas_tested_and_rejected-10-6b5e4c)](https://osmanwa.github.io/open-meroitic/closed.html)
+[![code MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![data CC BY 4.0](https://img.shields.io/badge/data-CC_BY_4.0-blue)](LICENSING.md)
+[![site](https://img.shields.io/badge/site-open--meroitic-d9a441)](https://osmanwa.github.io/open-meroitic/)
 
-Start with [INDEX.md](INDEX.md), or with these:
+# Open Meroitic
+
+**Goal: establish 25 new Meroitic word meanings by the end of 2027.** The score today is 0.
+
+Meroitic was the written language of Kush, in what is now Sudan, from about 300 BCE to 400 CE. Griffith worked out the script in 1911, so the texts can be read aloud. The language is another matter: about 100 words are securely understood (Rilly 2016) and no substantial bilingual text exists. **Meroitic is not deciphered.**
+
+This repository holds 773 inscriptions from open sources, a word-by-word gloss of each, as much English as the evidence allows, and every test run on them, including the ones that failed. A Meroitic specialist should check anything here before it is cited.
+
+**[Read the texts on the site](https://osmanwa.github.io/open-meroitic/)** · [Findings](https://osmanwa.github.io/open-meroitic/findings.html) · [Closed routes](https://osmanwa.github.io/open-meroitic/closed.html) · [For specialists](https://osmanwa.github.io/open-meroitic/experts.html) · [Contribute](CONTRIBUTING.md)
+
+## What counts as a new meaning
+
+A reading counts toward the 25 only when all four hold:
+
+1. **Sealed first.** The prediction is written down and its sha256 is committed to [`prereg/HASHES.txt`](prereg/HASHES.txt) before the test is run.
+2. **Held-out texts.** It holds on texts it was not fitted to, against a stated null.
+3. **Red team.** Someone who did not make the claim tries to break it and fails.
+4. **A specialist accepts it,** by name and in public.
+
+Every claim carries an evidence class: A established scholarship, B a strong scholarly proposal or a measurement that agrees with one, C new with several independent lines of evidence, D plausible but weak, E speculative, X rejected. Nothing in this project has reached class C.
+
+## Where things stand
+
+| | |
+|---|---|
+| New meanings established | 0 of 25 |
+| Readings waiting for a specialist and a photograph | 2, both in REM 1333 ([C13, C14](https://osmanwa.github.io/open-meroitic/findings.html#C13)) |
+| Running words with an established meaning, in the 393 reliable texts | 38.4% |
+| With a published proposal as well | 46.7% |
+| Predictions sealed in advance and tested on new texts | 5, of which 1 confirmed |
+| Ideas tested and rejected | 10 ([docs/CLOSED_ROUTES.md](docs/CLOSED_ROUTES.md)) |
+
+## Start here
 
 - [REM 0289](translations/REM_0289.md): epitaph of a woman with a long list of priestly relatives
 - [REM 1003](translations/REM_1003.md): the great stela of Queen Amanirenas and Prince Akinidad
 - [REM 0018](translations/REM_0018.md): a short royal prayer, "give them life"
 - [REM 0094](translations/REM_0094.md): King Kharamadoye at Kalabsha
+- [INDEX.md](INDEX.md): all 773
+
+## How to help
+
+| You are | The most useful thing you can do |
+|---|---|
+| A Meroiticist, Egyptologist or Nubian-language linguist | Read [docs/EXPERT_GATES.md](docs/EXPERT_GATES.md), or check one entry and [report what is wrong](https://github.com/osmanwa/open-meroitic/issues/new?template=report-error.yml) |
+| A museum, archive or excavator | [Offer photographs or unpublished texts](https://github.com/osmanwa/open-meroitic/issues/new?template=offer-data.yml). More reliable texts is what would move the count most |
+| Someone with a proposed reading | [Submit it](https://github.com/osmanwa/open-meroitic/issues/new?template=submit-reading.yml). It is tested the same way as ours |
+| A programmer or statistician | Take a task from the [board](board/README.md), or try to break a finding |
+
+The rules of evidence are in [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/AGENT_BRIEF.md](docs/AGENT_BRIEF.md).
 
 ## Reading an entry
 
@@ -38,9 +100,9 @@ Share of words by how reliable the reading of the text is:
 - 265 texts have no word that can be translated or identified as a name. Their entries say so or show only gaps.
 - "Established" counts grammar words and titles too. Some titles are known only as "a kind of priest" or "a kind of official".
 
-## Research branch
+## What the research found
 
-`research/decipherment` adds a study of what the corpus can and cannot show. **It securely deciphered no new word**, and proposes two readings that still need checking ([research/ROUND3_RESULTS.md](research/ROUND3_RESULTS.md)). Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md), or open `dashboard/index.html` in a browser. Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything.
+**It securely deciphered no new word.** Two readings in the stela of Abratoye (REM 1333) are plausible and still need checking ([research/ROUND3_RESULTS.md](research/ROUND3_RESULTS.md)). Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md). Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything, the site included.
 
 ## Checks, and where this disagrees with others
 
@@ -71,3 +133,9 @@ python3 scripts/check.py          # must report 0 problems
 ```
 
 What is missing, and why, is in [NOT_INCLUDED.md](NOT_INCLUDED.md).
+
+## Credits and licence
+
+Maintained by Waleed Osman. The inscription data comes from [wraitii/meroitic](https://github.com/wraitii/meroitic) and [MikeKovetsky/meroitic](https://github.com/MikeKovetsky/meroitic), and the meanings from the work of Claude Rilly and F. Ll. Griffith ([SOURCES.md](SOURCES.md)). The project structure is modelled on [Open Indus](https://github.com/HarshInvader/open-indus) (MIT). The site shows the texts in Noto Sans Meroitic (OFL).
+
+Code is MIT. Data and text are CC BY 4.0, with per-source terms in [LICENSING.md](LICENSING.md). To cite the project, use [CITATION.cff](CITATION.cff).

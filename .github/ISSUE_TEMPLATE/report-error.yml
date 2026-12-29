@@ -1,0 +1,44 @@
+name: Report an error
+description: A misread sign, a wrong meaning or citation, a wrong findspot, a wrong number, or a broken link.
+title: "Error: "
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The scripts and drafts here were written by an AI model and no specialist has checked them, so corrections matter.
+
+        If a reading we call new is already in print, this is the right form for that too.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of error
+      options:
+        - Reading of a text (a sign or a word division)
+        - Meaning or citation in the lexicon
+        - Translation of an entry
+        - Site, object or other metadata
+        - A number in a document or on the site
+        - Something we call new is already in print
+        - Code
+        - Broken link or other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The inscription (for example REM 0289), the word, or the file and line.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what it should be
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: The edition and page, the photograph, or the publication that shows the right reading. Please do not attach scans of works still in copyright; a citation is enough.

@@ -3,6 +3,14 @@ vendor/
 .DS_Store
 __pycache__/
 .venv/
-reports/layers.json
 reports/graph.json
 .pytest_cache/
+
+# team board locks
+board/board.json.lock
+board/compute.lock/
+board/*.tmp
+site/dist/
+board/.lock
+experiments/*/raw/
+prereg/.seal.lock
