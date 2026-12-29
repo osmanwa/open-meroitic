@@ -2,18 +2,18 @@
 
 A short page for Meroiticists, Egyptologists, Nubian-language linguists and people who hold photographs or editions.
 
-**The main point.** Open data alone has not produced one new Meroitic word meaning here. Two readings are pending, both in REM 1333, and both wait on a photograph and on books we could not read. The other routes stop for lack of reliable texts. So the most useful help is specific material or a specific check, listed in the last column.
+**The main point.** Open data alone has not produced one new Meroitic word meaning here. One reading is pending and one is speculative, both in REM 1333, and both wait on a photograph and on books we could not read. The other routes stop for lack of reliable texts. So the most useful help is specific material or a specific check, listed in the last column.
 
 No specialist has checked this project. It was done by an AI model from open sources. If something below is already settled in print, telling us so is a contribution: open an [error report](https://github.com/osmanwa/open-meroitic/issues/new?template=report-error.yml).
 
-## The two pending readings
+## The two readings in REM 1333
 
 Lines 20 and 21 of the stela of Abratoye (REM 1333), as printed by Carrier (2001, *Meroitic Newsletter* 28, p. 24). Full record: `research/ROUND3_RESULTS.md` and rows C13 and C14 of `data/evidence_registry.csv`.
 
 | Reading | What a test needs | What open data gave | What would settle it |
 |---|---|---|---|
 | *tdmlo* and *ttmdebxelo*, after counts of 72 and 100 donkeys, are verbs for taking them. *tdmlo* may contain *dm* "take, receive" (class D; the link of *ttmdebxelo* to *dm* is class E) | A secure reading of the two verbs, and a verb securely known both with and without *t-* | After counted animals the known verbs in this text are ones of seizing, never *ked* "kill": 0 of 5 animal counts against 4 of 9 counts of men have *ked*, p = 0.13. *-de-* is unexplained. It was noticed after reading the text | A raking-light photograph of lines 20, 21 and 24. A check in the books listed below |
-| *henese* (line 21) is another spelling of *anese* "donkey" (class D) | A secure *h*, and a secure case of *h-* alternating with a vowel | Both words stand before a number and the same kind of verb, one line apart. The *h* stands at a damaged edge, and the editor warns that *h*, *m* and *s* look alike on this stone | The same photograph. The same check |
+| *henese* (line 21) is another spelling of *anese* "donkey" (class E since the round 4 red team) | A secure *h*, and a secure case of *h-* alternating with a vowel | Both words stand before a number and the same kind of verb, one line apart. The *h* is the first sign of line 21 and Carrier prints it without brackets; the editor warns that *h*, *m* and *s* look alike on this stone | The same photograph. The same check |
 
 **Books that may already contain these readings, and that we could not read in full:** Millet 1996, Rilly 2007 and 2010, Rilly and de Voogt 2012, and Hallof's editions. Rilly 2003 (both volumes), Rilly 2020 and Carrier 2001 were checked and do not link the forms. If you own one of the unread books, a look at its treatment of REM 1333, *dm* and *anese* would settle whether the readings are new.
 

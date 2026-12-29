@@ -363,7 +363,9 @@ def static_pages(D):
         ms = B.get("milestones", {}); tasks = B.get("tasks", []); rows = ""
         for mk, mv in ms.items():
             name = mv if isinstance(mv, str) else mv.get("title", ""); ts = [t for t in tasks if t.get("milestone") == mk]
-            rows += f"<h2>{esc(mk)}. {esc(name)}</h2>" + ('<div class="scroll"><table><thead><tr><th>#</th><th>Task</th><th>State</th><th>Result</th></tr></thead><tbody>' + "".join(
+            if mk == "R": continue
+            head, _, rest = name.partition(". ")
+            rows += f"<h2>{esc(mk)}. {esc(head)}</h2>" + (f"<p>{esc(rest)}</p>" if rest else "") + ('<div class="scroll"><table><thead><tr><th>#</th><th>Task</th><th>State</th><th>Result</th></tr></thead><tbody>' + "".join(
                 f'<tr><td>{esc(str(t.get("id", "")))}</td><td><strong>{esc(t.get("title", ""))}</strong><br>{esc(t.get("body", "") or "")}</td><td><span class="st {esc(t.get("status", "ready"))}">{esc(t.get("status", "ready"))}</span></td>'
                 f'<td>{esc(t.get("verdict", "") or "")} {esc(t.get("summary", "") or "")}</td></tr>' for t in ts) + "</tbody></table></div>" if ts else "<p>No tasks yet.</p>")
         tb = f'<p>The board is a file in the repository. To take a task, open an issue with its number, or read <a href="{REPO}/blob/main/board/README.md">how the board works</a>.</p>{rows}'
