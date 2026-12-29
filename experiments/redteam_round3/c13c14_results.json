@@ -1,0 +1,1017 @@
+{
+ "verb_stems": [
+  "are",
+  "aredeto",
+  "arohe",
+  "arohebx",
+  "bqo",
+  "bqobte",
+  "bqobx",
+  "bqok",
+  "bqol",
+  "dm",
+  "eked",
+  "ekedbto",
+  "ekedeto",
+  "ekedtd",
+  "elxte",
+  "erbxi",
+  "erk",
+  "ertd",
+  "etkbxi",
+  "etkbxt",
+  "kb",
+  "kbbte",
+  "kbx",
+  "kbxelo",
+  "ked",
+  "kedbx",
+  "kedd",
+  "kede",
+  "kedebx",
+  "kedebxe",
+  "kedeto",
+  "lbxte",
+  "lbxyte",
+  "lxte",
+  "lxyte",
+  "tiso",
+  "tk",
+  "tkbte",
+  "tkbxelo",
+  "tke",
+  "tkk",
+  "tkto",
+  "tre",
+  "wbqobte",
+  "werk",
+  "wkbte",
+  "wkbxte",
+  "xrpxe",
+  "xrpxel",
+  "xrpxelw",
+  "xrpxte",
+  "yeked",
+  "yekedi",
+  "yelxte",
+  "yerki",
+  "yesebohe",
+  "yeso",
+  "yetkbxi"
+ ],
+ "inventory_size": 477,
+ "T1_counts": [
+  {
+   "noun": "diretil",
+   "n": 1,
+   "after": [
+    "brebri",
+    "aqese"
+   ],
+   "ked": false,
+   "kind": "other"
+  },
+  {
+   "noun": "brlh",
+   "n": 52,
+   "after": [
+    "yekey",
+    ".bi"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "brlh",
+   "n": 201,
+   "after": [
+    "ked",
+    "mreke"
+   ],
+   "ked": true,
+   "kind": "men"
+  },
+  {
+   "noun": "aqese",
+   "n": 209,
+   "after": [
+    "wttesw",
+    "kbxelo"
+   ],
+   "ked": false,
+   "kind": "animal"
+  },
+  {
+   "noun": "brlh",
+   "n": 41,
+   "after": [
+    "ked",
+    "kdi...e"
+   ],
+   "ked": true,
+   "kind": "men"
+  },
+  {
+   "noun": "kdi...e",
+   "n": 35,
+   "after": [
+    "anese"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "anese",
+   "n": 25,
+   "after": [
+    "...w",
+    "arohebx"
+   ],
+   "ked": false,
+   "kind": "animal"
+  },
+  {
+   "noun": "brlh",
+   "n": 40,
+   "after": [
+    "yekel",
+    "asebe"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "k....brtk.",
+   "n": 31,
+   "after": [
+    "mr.e",
+    "ti.kkel"
+   ],
+   "ked": false,
+   "kind": "other"
+  },
+  {
+   "noun": "sekl",
+   "n": 2,
+   "after": [
+    "a",
+    "nese"
+   ],
+   "ked": false,
+   "kind": "other"
+  },
+  {
+   "noun": "nese",
+   "n": 100,
+   "after": [
+    "kelw",
+    "ttmdebxelo"
+   ],
+   "ked": false,
+   "kind": "animal"
+  },
+  {
+   "noun": "brlh",
+   "n": 42,
+   "after": [
+    "ked",
+    "henese"
+   ],
+   "ked": true,
+   "kind": "men"
+  },
+  {
+   "noun": "henese",
+   "n": 72,
+   "after": [
+    "tdmlo",
+    "nmro"
+   ],
+   "ked": false,
+   "kind": "animal"
+  },
+  {
+   "noun": "brlh",
+   "n": 27,
+   "after": [
+    "kdimdxe"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "kdimdxe",
+   "n": 1,
+   "after": [
+    "mreke",
+    "aq"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "...e",
+   "n": 70,
+   "after": [
+    "nmro",
+    "atiyekdsrk"
+   ],
+   "ked": false,
+   "kind": "other"
+  },
+  {
+   "noun": "brlh",
+   "n": 50,
+   "after": [
+    "nmro",
+    "a"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "brlh",
+   "n": 22,
+   "after": [
+    "mqolxe",
+    "toh"
+   ],
+   "ked": false,
+   "kind": "men"
+  },
+  {
+   "noun": "anese",
+   "n": 29,
+   "after": [
+    "tthdebxne"
+   ],
+   "ked": false,
+   "kind": "animal"
+  }
+ ],
+ "T1a": {
+  "table_men_animals_ked_notked": [
+   [
+    3,
+    7
+   ],
+   [
+    0,
+    5
+   ]
+  ],
+  "p_two_sided": 0.5054945054945055,
+  "p_one_sided": 0.26373626373626374
+ },
+ "T1b_without_henese": {
+  "table_men_animals_ked_notked": [
+   [
+    3,
+    7
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "p_two_sided": 0.5054945054945055,
+  "p_one_sided": 0.32967032967032966
+ },
+ "T2": {
+  "dev": {
+   "unknown_types_4_to_7": {
+    "n": 608,
+    "contains_dm": 0.003289473684210526,
+    "contains_any_2_letter_verb": 0.023026315789473683,
+    "contains_any_verb_stem": 0.049342105263157895
+   },
+   "of_which_end_in_lo": {
+    "n": 0,
+    "contains_dm": 0.0,
+    "contains_any_2_letter_verb": 0.0,
+    "contains_any_verb_stem": 0.0
+   }
+  },
+  "heldout": {
+   "unknown_types_4_to_7": {
+    "n": 146,
+    "contains_dm": 0.0136986301369863,
+    "contains_any_2_letter_verb": 0.0410958904109589,
+    "contains_any_verb_stem": 0.0821917808219178
+   },
+   "of_which_end_in_lo": {
+    "n": 0,
+    "contains_dm": 0.0,
+    "contains_any_2_letter_verb": 0.0,
+    "contains_any_verb_stem": 0.0
+   }
+  },
+  "two_letter_verbs": [
+   "dm",
+   "kb",
+   "tk"
+  ]
+ },
+ "T3": {
+  "dev": {
+   "by_consonant": {
+    "b": {
+     "ratio": 0.011764705882352941,
+     "hits": 1,
+     "types": 85,
+     "examples": [
+      "berkelo"
+     ]
+    },
+    "d": {
+     "ratio": 0.011764705882352941,
+     "hits": 1,
+     "types": 85,
+     "examples": [
+      "dkbeyeb"
+     ]
+    },
+    "k": {
+     "ratio": 0.009009009009009009,
+     "hits": 1,
+     "types": 111,
+     "examples": [
+      "ktkel"
+     ]
+    },
+    "l": {
+     "ratio": 0.021739130434782608,
+     "hits": 1,
+     "types": 46,
+     "examples": [
+      "lxrpxe"
+     ]
+    },
+    "m": {
+     "ratio": 0.01079136690647482,
+     "hits": 3,
+     "types": 278,
+     "examples": [
+      "mkedeqoli",
+      "mkedkel",
+      "mkedo"
+     ]
+    },
+    "n": {
+     "ratio": 0.06481481481481481,
+     "hits": 7,
+     "types": 108,
+     "examples": [
+      "ntkamnp",
+      "ntke",
+      "ntkelo",
+      "ntkili",
+      "ntkl",
+      "ntkmni",
+      "ntkte"
+     ]
+    },
+    "p": {
+     "ratio": 0.015267175572519083,
+     "hits": 4,
+     "types": 262,
+     "examples": [
+      "pdmk",
+      "ptke",
+      "ptrekete",
+      "pxrpxte"
+     ]
+    },
+    "q": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 100,
+     "examples": []
+    },
+    "r": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 26,
+     "examples": []
+    },
+    "s": {
+     "ratio": 0.017094017094017096,
+     "hits": 4,
+     "types": 234,
+     "examples": [
+      "sdmdekde",
+      "slxtey",
+      "stkineye",
+      "stkineyi"
+     ]
+    },
+    "t": {
+     "ratio": 0.007194244604316547,
+     "hits": 2,
+     "types": 278,
+     "examples": [
+      "tbqo",
+      "tkbte"
+     ]
+    },
+    "w": {
+     "ratio": 0.039603960396039604,
+     "hits": 4,
+     "types": 101,
+     "examples": [
+      "wbqobte",
+      "wdmseqol",
+      "werk",
+      "wkbte"
+     ]
+    },
+    "y": {
+     "ratio": 0.04,
+     "hits": 7,
+     "types": 175,
+     "examples": [
+      "yeked",
+      "yekedi",
+      "yerki",
+      "yetkbxi",
+      "yetre",
+      "yetremli",
+      "ytkidetowi"
+     ]
+    },
+    "x": {
+     "ratio": 0.012345679012345678,
+     "hits": 1,
+     "types": 81,
+     "examples": [
+      "xtkelo"
+     ]
+    },
+    "h": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 42,
+     "examples": []
+    }
+   },
+   "rank_t": 12,
+   "rank_y": 2,
+   "order": [
+    "n",
+    "y",
+    "w",
+    "l",
+    "s",
+    "p",
+    "x",
+    "b",
+    "d",
+    "m",
+    "k",
+    "t",
+    "q",
+    "r",
+    "h"
+   ],
+   "p_t_against_random_stems": 0.7692307692307693
+  },
+  "heldout": {
+   "by_consonant": {
+    "b": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 29,
+     "examples": []
+    },
+    "d": {
+     "ratio": 0.04,
+     "hits": 1,
+     "types": 25,
+     "examples": [
+      "delxtese"
+     ]
+    },
+    "k": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 34,
+     "examples": []
+    },
+    "l": {
+     "ratio": 0.05555555555555555,
+     "hits": 1,
+     "types": 18,
+     "examples": [
+      "lerke"
+     ]
+    },
+    "m": {
+     "ratio": 0.010752688172043012,
+     "hits": 1,
+     "types": 93,
+     "examples": [
+      "mkedekel"
+     ]
+    },
+    "n": {
+     "ratio": 0.12903225806451613,
+     "hits": 4,
+     "types": 31,
+     "examples": [
+      "ntke",
+      "ntkelw",
+      "ntki",
+      "ntkmni"
+     ]
+    },
+    "p": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 82,
+     "examples": []
+    },
+    "q": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 25,
+     "examples": []
+    },
+    "r": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 12,
+     "examples": []
+    },
+    "s": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 75,
+     "examples": []
+    },
+    "t": {
+     "ratio": 0.04597701149425287,
+     "hits": 4,
+     "types": 87,
+     "examples": [
+      "terkelo",
+      "terkesow",
+      "tkbxelo",
+      "ttktey"
+     ]
+    },
+    "w": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 33,
+     "examples": []
+    },
+    "y": {
+     "ratio": 0.016666666666666666,
+     "hits": 1,
+     "types": 60,
+     "examples": [
+      "yekbx"
+     ]
+    },
+    "x": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 26,
+     "examples": []
+    },
+    "h": {
+     "ratio": 0.0,
+     "hits": 0,
+     "types": 12,
+     "examples": []
+    }
+   },
+   "rank_t": 3,
+   "rank_y": 5,
+   "order": [
+    "n",
+    "l",
+    "t",
+    "d",
+    "y",
+    "m",
+    "b",
+    "k",
+    "p",
+    "q",
+    "r",
+    "s",
+    "w",
+    "x",
+    "h"
+   ],
+   "p_t_against_random_stems": 0.12287712287712288
+  }
+ },
+ "T4": {
+  "dev": {
+   "ttmdebxelo": {
+    "items_inside": [],
+    "count": 0,
+    "pool": 129,
+    "pool_median": 1.0,
+    "share_of_pool_with_at_least_as_many": 1.0
+   },
+   "tthdebxne": {
+    "items_inside": [],
+    "count": 0,
+    "pool": 190,
+    "pool_median": 1.0,
+    "share_of_pool_with_at_least_as_many": 1.0
+   },
+   "tdmlo": {
+    "items_inside": [
+     "dm",
+     "mlo"
+    ],
+    "count": 2,
+    "pool": 459,
+    "pool_median": 1.0,
+    "share_of_pool_with_at_least_as_many": 0.1786492374727669
+   }
+  },
+  "heldout": {
+   "ttmdebxelo": {
+    "items_inside": [],
+    "count": 0,
+    "pool": 38,
+    "pool_median": 1.0,
+    "share_of_pool_with_at_least_as_many": 1.0
+   },
+   "tthdebxne": {
+    "items_inside": [],
+    "count": 0,
+    "pool": 56,
+    "pool_median": 1.0,
+    "share_of_pool_with_at_least_as_many": 1.0
+   },
+   "tdmlo": {
+    "items_inside": [
+     "dm",
+     "mlo"
+    ],
+    "count": 2,
+    "pool": 112,
+    "pool_median": 0.5,
+    "share_of_pool_with_at_least_as_many": 0.19642857142857142
+   }
+  },
+  "lists": {
+   "starts_tt": {
+    "reliable": [
+     "tte",
+     "ttktey",
+     "ttne",
+     "ttnetenwekid",
+     "ttoto"
+    ],
+    "new_typed": [
+     "tteyite",
+     "tthdebxne",
+     "tti",
+     "ttmdebxelo",
+     "ttne"
+    ]
+   },
+   "contains_debx": {
+    "reliable": [
+     "axdebxwi",
+     "axidebxewi",
+     "edebx",
+     "eqetedebxe",
+     "idebx",
+     "idebxi",
+     "kedebx",
+     "kedebxe",
+     "qolebdebx",
+     "setenkedebx",
+     "yitnidebxel"
+    ],
+    "new_typed": [
+     "kedebx",
+     "pedebx",
+     "tthdebxne",
+     "ttmdebxelo"
+    ]
+   },
+   "contains_mde": {
+    "reliable": [
+     "aritemdesel",
+     "edmdelowi",
+     "eqexmde",
+     "etmdeqese",
+     "iblpmnisimdelw",
+     "mde",
+     "mdek",
+     "mdekr",
+     "mdelo",
+     "mdemdese",
+     "mdemdetebkwi",
+     "mdemdeto",
+     "mdese",
+     "mdesel",
+     "mdetebkwi",
+     "mdetowi",
+     "mdewetye",
+     "mdeweyi",
+     "mdewi",
+     "mdexwi",
+     "mdeybeli",
+     "penselitomdeno",
+     "qomdeyeqewi",
+     "qoremdese",
+     "sdemdeselo",
+     "sdmdekde",
+     "smdeselw",
+     "snemdese",
+     "snemdet",
+     "snmdese",
+     "sqoltebmde",
+     "stmdese",
+     "stmdeselo",
+     "stmdet",
+     "stmdetowi",
+     "tdemdeselo",
+     "yemdelowi",
+     "yenmdelowi",
+     "yetemdelo",
+     "yetmde",
+     "yetmdelebkwi",
+     "yetmdelo",
+     "yetmdelowi",
+     "yetmdeqebltowi",
+     "yetmdeqese",
+     "ytmdelowi"
+    ],
+    "new_typed": [
+     "mdek",
+     "mdekleb",
+     "mdekye",
+     "mdelowi",
+     "mdetowiteqo",
+     "smdese",
+     "stmdesepesetolisemheyeqowi",
+     "stmdeti",
+     "ttmdebxelo",
+     "yemdelebkwi",
+     "yetmdel",
+     "yetmdeleb",
+     "yetmdelebkwi",
+     "yetmdelebwi",
+     "yetmdelo",
+     "yetmdelow",
+     "yetmdelowi",
+     "yetmdeme",
+     "yetmdeoh",
+     "yetmdepommk",
+     "yetmdeqebetowipseto"
+    ]
+   },
+   "contains_tmde": {
+    "reliable": [
+     "etmdeqese",
+     "stmdese",
+     "stmdeselo",
+     "stmdet",
+     "stmdetowi",
+     "yetmde",
+     "yetmdelebkwi",
+     "yetmdelo",
+     "yetmdelowi",
+     "yetmdeqebltowi",
+     "yetmdeqese",
+     "ytmdelowi"
+    ],
+    "new_typed": [
+     "stmdesepesetolisemheyeqowi",
+     "stmdeti",
+     "ttmdebxelo",
+     "yetmdel",
+     "yetmdeleb",
+     "yetmdelebkwi",
+     "yetmdelebwi",
+     "yetmdelo",
+     "yetmdelow",
+     "yetmdelowi",
+     "yetmdeme",
+     "yetmdeoh",
+     "yetmdepommk",
+     "yetmdeqebetowipseto"
+    ]
+   },
+   "starts_tdm_or_contains_tdm": {
+    "reliable": [],
+    "new_typed": [
+     "henesetdmlo"
+    ]
+   },
+   "starts_dm": {
+    "reliable": [
+     "dmbeli",
+     "dmkteqo",
+     "dmse",
+     "dmte",
+     "dmto"
+    ],
+    "new_typed": [
+     "dmkl",
+     "dmkteqesel"
+    ]
+   },
+   "ends_dmlo_or_mlo": {
+    "reliable": [
+     "hlikmlo",
+     "lemlo",
+     "mlo",
+     "nsepinineteqomlo",
+     "pxemlo",
+     "semlo",
+     "smlo",
+     "tomlo",
+     "xmlo",
+     "xrismlo"
+    ],
+    "new_typed": [
+     "henesetdmlo",
+     "horpmlo",
+     "mlo",
+     "semlo",
+     "simlo",
+     "yixrmlo"
+    ]
+   }
+  }
+ },
+ "T5a_established_variant_pairs_a_vs_h": [],
+ "T5b": {
+  "dev": {
+   "a_vs_zero_pairs": 22,
+   "median_consonant_vs_zero_pairs": 6.0,
+   "control_passed": true,
+   "h": {
+    "a_vs_h": [],
+    "a_vs_he": []
+   },
+   "x": {
+    "a_vs_x": [
+     [
+      "amlol",
+      "xmlol"
+     ]
+    ],
+    "a_vs_xe": []
+   },
+   "counts_a_vs_c": {
+    "b": 1,
+    "d": 0,
+    "k": 3,
+    "l": 0,
+    "m": 0,
+    "n": 0,
+    "p": 3,
+    "q": 0,
+    "r": 1,
+    "s": 0,
+    "t": 0,
+    "w": 0,
+    "y": 0,
+    "x": 1,
+    "h": 0
+   },
+   "counts_a_vs_ce": {
+    "b": 0,
+    "d": 0,
+    "k": 0,
+    "l": 0,
+    "m": 1,
+    "n": 1,
+    "p": 0,
+    "q": 0,
+    "r": 0,
+    "s": 0,
+    "t": 2,
+    "w": 0,
+    "y": 2,
+    "x": 0,
+    "h": 0
+   }
+  },
+  "heldout": {
+   "a_vs_zero_pairs": 4,
+   "median_consonant_vs_zero_pairs": 1.0,
+   "control_passed": true,
+   "h": {
+    "a_vs_h": [],
+    "a_vs_he": []
+   },
+   "x": {
+    "a_vs_x": [],
+    "a_vs_xe": []
+   },
+   "counts_a_vs_c": {
+    "b": 0,
+    "d": 0,
+    "k": 0,
+    "l": 0,
+    "m": 0,
+    "n": 0,
+    "p": 0,
+    "q": 0,
+    "r": 0,
+    "s": 0,
+    "t": 0,
+    "w": 0,
+    "y": 0,
+    "x": 0,
+    "h": 0
+   },
+   "counts_a_vs_ce": {
+    "b": 0,
+    "d": 0,
+    "k": 0,
+    "l": 0,
+    "m": 0,
+    "n": 0,
+    "p": 1,
+    "q": 0,
+    "r": 0,
+    "s": 0,
+    "t": 0,
+    "w": 0,
+    "y": 0,
+    "x": 0,
+    "h": 0
+   }
+  }
+ },
+ "T6": {
+  "henese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "menese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "senese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "nese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "enese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "anese": {
+   "reliable_texts": [],
+   "new_typed_texts": [
+    "REM 1088",
+    "REM 1333"
+   ]
+  },
+  "kedhe": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "kede": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "xenese": {
+   "reliable_texts": [],
+   "new_typed_texts": []
+  },
+  "types_ending_nese": {
+   "reliable": [
+    "ssornese",
+    "tnese"
+   ],
+   "new_typed": [
+    "anese",
+    "meqesekeanese"
+   ]
+  },
+  "raw_context_1333": [
+   "/ x brlh41ked kdi...e35 anese25 ...w arohebx mrle b",
+   "xwsr...hoked hs sekl2a / nese100kelw ttmdebxelo nmr",
+   "retxw srk brlh42 ked / henese72tdmlo nmro metse mlt"
+  ]
+ },
+ "T7": {
+  "dev_documents": 34,
+  "numerals_after_a_word": 59,
+  "numerals_text_initial": 0,
+  "dev_documents_with_digits": 25,
+  "rem1333_counts": 19,
+  "rem1333_noun_before_number": 19
+ },
+ "tests_run": 8
+}

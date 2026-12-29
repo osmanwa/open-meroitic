@@ -1,0 +1,54 @@
+word,status,kind,published_meaning,field,texts,text_ids,numbers_after,word_before,after_the_numbers
+li,unknown,,,,3,F_O_12 F_O_14 F_O_19,10 1 5 8; 3; 2,qo x3,x x1; xre x1; mksey x1
+qo,established,function,this,grammar word,3,B_O_1 F_O_11 F_O_21,74 8; 1 3; 1,sle x1; a.t.k x1; btewi x1,a.r. x1; END x1; mnqer x1
+te,unknown,,,,2,F_O_27 F_O_8,141; 40 9,a. x1; srxi x1,se x1; END x1
+.e,damaged,,,,1,F_O_40,1,START x1,asr x1
+a.arenose,damaged,,,,1,F_O_4,4,asitbre x1,.selimno x1
+abet,unknown,,,,1,F_O_5,3,timloqese x1,END x1
+abhlh,unknown,,,,1,F_O_21,2,NUM x1,mte x1
+abinte,unknown,,,,1,F_O_10,1,kene x1,bd x1
+abrtnli,unknown,,,,1,F_O_19,4,NUM x1,qo x1
+adeqe,unknown,,,,1,F_O_6,2 6,kene x1,END x1
+antliselw,unknown,,,,1,F_O_14,1,arbte x1,sime x1
+arike,unknown,,,,1,F_O_12,2,NUM x1,END x1
+asr,established,noun,"meat, animal",food and offering,1,F_O_40,2; 2,NUM x2,ns x1; tseno x1
+blxe,unknown,,,,1,F_O_5,125,smenetone x1,qoleb x1
+boqe,unknown,,,,1,F_O_19,10 1,dotke x1,tmneteke x1
+de,unknown,,,,1,F_O_19,5,mksxi x1,abrtnli x1
+dle,unknown,,,,1,F_O_39,110,START x1,resi x1
+dliketel,unknown,,,,1,F_O_7,4,arbte x1,END x1
+do,proposed,noun,do (unit of weight),goods and measures,1,F_O_23,15 6,dwi x1,END x1
+e,unknown,,,,1,B_O_6,10,helni x1,y x1
+erqote,unknown,,,,1,F_O_21,1,NUM x1,abhlh x1
+etose,unknown,,,,1,F_O_24,1,NUM x1,de x1
+hlw,unknown,,,,1,F_O_9,7,kene x1,xre x1
+ilkde,unknown,,,,1,F_O_19,3,NUM x1,blilemo x1
+kene,proposed,function,and (?),grammar word,1,F_O_11,31,li x1,a.t.k x1
+klmese,unknown,,,,1,F_O_40,2,mte x1,END x1
+lw,unknown,,,,1,F_O_24,15,NUM x1,etose x1
+me,unknown,,,,1,F_O_19,4,blilemo x1,mroneli x1
+mh,unknown,,,,1,F_O_24,7,ar.i x1,lw x1
+mksey,unknown,,,,1,F_O_19,3,NUM x1,wi x1
+mleqe,unknown,,,,1,F_O_22,2,yo x1,erqo x1
+moskde,unknown,,,,1,F_O_19,3,qo x1,ap x1
+mr,unknown,,,,1,B_O_1,1 2,sltli x1,sle x1
+mrke,unknown,,,,1,F_O_28,1,ehl x1,li x1
+mro,unknown,,,,1,B_O_3,4 4,NUM x1,wi x1
+mroneli,unknown,,,,1,F_O_19,1 5,NUM x1,mksxi x1
+ns,established,noun,offering,food and offering,1,F_O_40,2,NUM x1,asr x1
+ose,unknown,,,,1,F_O_28,1,START x1,ehl x1
+qoli,established,function,this,grammar word,1,B_O_3,7,NUM x1,yereke x1
+sbk,unknown,,,,1,F_O_24,1 3,NUM x1,ar.i x1
+se,unknown,,,,1,F_O_27,2,NUM x1,END x1
+ser,unknown,,,,1,F_O_24,1 3,d x1,sbk x1
+teke,unknown,,,,1,F_O_37,3,detedometoli x1,deteyi x1
+teperet,unknown,,,,1,B_O_1,16 6 1 5,qetete x1,END x1
+tineso,unknown,,,,1,F_O_33,4,START x1,END x1
+tkinelw,unknown,,,,1,F_O_3,9 2,trodeseli x1,END x1
+tmneteke,unknown,,,,1,F_O_19,1 3,NUM x1,ilkde x1
+tnese,unknown,,,,1,F_O_21,2,tebedekid x1,erqote x1
+ty,unknown,,,,1,B_O_3,3,tolise x1,mro x1
+w,unknown,,,,1,B_O_3,7,mene x1,qoli x1
+wi,unknown,,,kin,1,F_O_19,15 5,NUM x1,END x1
+x,unknown,,,,1,F_O_12,4,NUM x1,arike x1
+yete,unknown,,,,1,F_O_10,11 6,bd x1,bek x1

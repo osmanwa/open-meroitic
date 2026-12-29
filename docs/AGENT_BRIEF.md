@@ -119,3 +119,7 @@ The team runs on the owner's laptop and must not slow it down.
 - Keep each job under about 2 GB of RAM and under about 1 GB of output.
 - If a run needs more than this, do not run it. Shrink it, or write what it needs in your `RESULTS.md` and a board note. No cloud compute.
 - Make long jobs resumable: append to a `.jsonl` and skip finished rows on restart.
+
+## Held-out split, version 2 (29 December 2026)
+
+The round 4 red team found that the first split leaks through names: 17 of the 38 held-out texts that name a parent share a name family with a dev text. `data/splits_v2.json` keeps the same dev and held-out sides and adds `heldout_names_clean`, the 68 held-out texts with no name-family link, no long shared passage and no shared object with dev. Any test that involves names, persons, titles after names or epitaph slots must be sealed against that list. Other tests may use all 97. Details: `experiments/redteam_round3/RESULTS.md`.

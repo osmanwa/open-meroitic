@@ -64,7 +64,7 @@ No finding reached class C (new, with several independent lines of evidence). C1
 
 - **Class:** B. **Status:** accepted
 - **Is it new?** Expected from other languages.
-- **Evidence:** Morfessor finds 65% of known stem boundaries (precision 62%); a random cut finds 18%.
+- **Evidence:** Morfessor finds 67% of known stem boundaries (precision 63%); a random cut finds 18%.
 - **Against it:** It learns spellings. It says nothing about what an ending means.
 - **Rests on:** word list
 - **Reproduce:** `src/linguistics/morphology.py`
@@ -110,19 +110,10 @@ No finding reached class C (new, with several independent lines of evidence). C1
 ### C13. In REM 1333 *tdmlo* and *ttmdebxelo*, which follow counts of 72 and 100 donkeys, are verbs for taking them. *tdmlo* may contain the known verb *dm* 'take, receive'.
 
 - **Class:** D. **Status:** open; needs a new photograph of lines 20, 21 and 24
-- **Is it new?** Not found in Rilly 2003 (both volumes), Rilly 2020, Carrier 2001 or the Newsletter. Millet 1996, Rilly 2007 and 2010, and Rilly and de Voogt 2012 were not read in full, so it may be in print.
+- **Is it new?** The general idea is in print: Carrier (2001, p. 33) guessed that men were killed and livestock captured, and Rilly (2020) says the *-l-o* forms after counted animals in this text are participles of verbs like 'take'. The readings of these two words were not found in Rilly 2003 (both volumes), Rilly 2016, 2020 or 2022, Carrier 2001 or the Newsletter. Millet 1996, Rilly 2007 and 2010, and Rilly and de Voogt 2012 were not read in full, so they may be in print.
 - **Evidence:** After counted animals the known verbs in this text are ones of seizing (*kbxelo*, *arohebx*), never *ked* 'kill'. *-bxe-l-o* is built like *kbxe-l-o* 'seized'. *dm* takes counted animals in REM 0064: 'receive this: 3 bulls and also 24 cows' (Rilly 2003 I).
-- **Against it:** The link of *ttmdebxelo* to *dm* is only class E: *-de-* is unexplained, and *t* for *d* is not attested in this verb. No verb is securely known both with and without *t-*. The counts are small: 0 of 5 animal counts against 4 of 9 for men have *ked*, p = 0.13. It was noticed after reading the text.
+- **Against it:** The link of *ttmdebxelo* to *dm* is only class E: *-de-* is unexplained, and *t* for *d* is not attested in this verb. The link of *tdmlo* to *dm* is also class E after the round 4 red team: the corpus shows no prefix *t-* above chance (p = 0.77, a test with little power), and td-*mlo*, with the established word *mlo* 'good', is a rival division. Verbs with and without *t-* are in print (*dxe* and *t(e)-dxe*, *erike* and *t-erike*), which does not show that this is one. The counts are small: 0 of 5 animal counts against 4 of 9 for men have *ked*, p = 0.13. It was noticed after reading the text.
 - **Rests on:** REM 1333 in Carrier 2001, Meroitic Newsletter 28; published meanings in Rilly 2003 and 2020
-- **Reproduce:** `src/validation/round3.py`
-
-### C14. *henese* (REM 1333, line 21) is another spelling of *anese* 'donkey'.
-
-- **Class:** D. **Status:** open; needs a new photograph
-- **Is it new?** Carrier 2001 lists both forms without linking them. Not found elsewhere; the same books remain unread.
-- **Evidence:** Both stand before a number and the same kind of verb, one line apart.
-- **Against it:** No secure case of *h-* alternating with a vowel was found. The *h* stands at a damaged edge, and the editor warns that *h, m, s* look alike on this stone.
-- **Rests on:** REM 1333 in Carrier 2001; published meaning of anese in Rilly 2020
 - **Reproduce:** `src/validation/round3.py`
 
 ## Observation only (class E)
@@ -135,3 +126,12 @@ No finding reached class C (new, with several independent lines of evidence). C1
 - **Against it:** The text opens *yesebohe qore*, a royal name with its title, so *yesebohe-to-wi* most simply means 'of Yesebokhe', the king himself. The three repeats are one composition copied three times. *ytkide* occurs nowhere else.
 - **Rests on:** REM 0407
 - **Reproduce:** `src/inference/slots.py`
+
+### C14. *henese* (REM 1333, line 21) is another spelling of *anese* 'donkey'.
+
+- **Class:** E. **Status:** open; needs a new photograph
+- **Is it new?** Carrier 2001 lists both forms without linking them. Not found elsewhere; the same books remain unread.
+- **Evidence:** Both stand before a number and before a verb read as 'take' under C13, one line apart. *anese* comes a third time in line 24.
+- **Against it:** No secure case of *h-* alternating with a vowel was found. The *h* is the first sign of line 21; Carrier prints it without brackets, and warns that *h, m, s* look alike on this stone. The round 4 red team lowered this from class D: every counted noun in the text stands before its number, so that says nothing, and the verb rests on C13.
+- **Rests on:** REM 1333 in Carrier 2001; published meaning of anese in Rilly 2020
+- **Reproduce:** `src/validation/round3.py`

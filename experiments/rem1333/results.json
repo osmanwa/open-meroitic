@@ -1,0 +1,237 @@
+{
+ "task10": {
+  "found_in_print_with_meaning": {
+   "tdmlo": false,
+   "ttmdebxelo": false,
+   "henese": false
+  },
+  "prior_art": [
+   "Carrier 2001 MN28 p.33: livestock perhaps captured, men killed",
+   "Rilly 2020 Dotawo 7 s.4.5-4.6: second-clause verbs in REM 1333 are 'take' vel sim.; -l-o forms are participle + article + copula; Table 2 leaves lines 20 and 24 without a 'seize' verb",
+   "Rilly 2020 s.4.6: t(e)- before participles dxe and erike, read as a noun 'person'"
+  ],
+  "not_read": [
+   "Millet 1996",
+   "Rilly 2007",
+   "Rilly 2010",
+   "Rilly and de Voogt 2012",
+   "Rilly and Francigny 2011",
+   "Hintze 1979",
+   "Hofmann 1981",
+   "Hallof editions and dictionary",
+   "Carrier 2001 plates X-XIII"
+  ],
+  "web_queries": 7
+ },
+ "task12": {
+  "prereg": "prereg/2026-12-29_rem1333.md",
+  "seal_commit": "27851df",
+  "dev": {
+   "texts": 296,
+   "types": 2210,
+   "t": {
+    "pairs": [
+     [
+      "bqo",
+      "tbqo"
+     ],
+     [
+      "dxe",
+      "tdxe"
+     ],
+     [
+      "dxelowi",
+      "tdxelowi"
+     ]
+    ],
+    "stems": 2,
+    "null_mean": 1.1408,
+    "p": 0.3153684631536846
+   },
+   "te": {
+    "pairs": [
+     [
+      "dxelowi",
+      "tedxelowi"
+     ]
+    ],
+    "stems": 1,
+    "null_mean": 0.9696,
+    "p": 0.6365363463653635
+   },
+   "controls": {
+    "e": {
+     "pairs": [
+      [
+       "dxelowi",
+       "edxelowi"
+      ],
+      [
+       "ked",
+       "eked"
+      ],
+      [
+       "lxte",
+       "elxte"
+      ],
+      [
+       "tkkte",
+       "etkkte"
+      ]
+     ],
+     "stems": 4,
+     "null_mean": 0.734,
+     "p": 0.0079960019990005
+    },
+    "y": {
+     "pairs": [
+      [
+       "eked",
+       "yeked"
+      ],
+      [
+       "erikelo",
+       "yerikelo"
+      ],
+      [
+       "erikelowi",
+       "yerikelowi"
+      ]
+     ],
+     "stems": 2,
+     "null_mean": 1.417,
+     "p": 0.424287856071964
+    },
+    "p": {
+     "pairs": [
+      [
+       "holbxte",
+       "pholbxte"
+      ],
+      [
+       "holkete",
+       "pholkete"
+      ],
+      [
+       "xrkte",
+       "pxrkte"
+      ]
+     ],
+     "stems": 3,
+     "null_mean": 2.1465,
+     "p": 0.367816091954023
+    }
+   },
+   "power_at_heldout_size": {
+    "t": {
+     "detected_share": 0.045,
+     "stems_mean": 0.635,
+     "stems_quantiles_5_50_95": [
+      0.0,
+      1.0,
+      2.0
+     ],
+     "share_zero": 0.43
+    },
+    "te": {
+     "detected_share": 0.0,
+     "stems_mean": 0.495,
+     "stems_quantiles_5_50_95": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "share_zero": 0.505
+    },
+    "p": {
+     "detected_share": 0.045,
+     "stems_mean": 1.275,
+     "stems_quantiles_5_50_95": [
+      1.0,
+      1.0,
+      2.0
+     ],
+     "share_zero": 0.0
+    },
+    "y": {
+     "detected_share": 0.005,
+     "stems_mean": 0.365,
+     "stems_quantiles_5_50_95": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "share_zero": 0.665
+    }
+   },
+   "planted": {
+    "1": 0.25,
+    "2": 0.8,
+    "3": 0.97,
+    "4": 0.99
+   }
+  },
+  "heldout": {
+   "texts": 97,
+   "types": 680,
+   "t": {
+    "pairs": [
+     [
+      "dxelowi",
+      "tdxelowi"
+     ]
+    ],
+    "stems": 1,
+    "null_mean": 0.278,
+    "p": 0.2546745325467453,
+    "p_holm": 0.2823717628237176
+   },
+   "te": {
+    "pairs": [
+     [
+      "dxelowi",
+      "tedxelowi"
+     ]
+    ],
+    "stems": 1,
+    "null_mean": 0.1463,
+    "p": 0.1411858814118588,
+    "p_holm": 0.2823717628237176
+   },
+   "controls": {
+    "e": {
+     "pairs": [
+      [
+       "lxte",
+       "elxte"
+      ]
+     ],
+     "stems": 1,
+     "null_mean": 0.0749,
+     "p": 0.0731926807319268
+    },
+    "y": {
+     "pairs": [],
+     "stems": 0,
+     "null_mean": 0.3568,
+     "p": 1.0
+    },
+    "p": {
+     "pairs": [
+      [
+       "holkete",
+       "pholkete"
+      ]
+     ],
+     "stems": 1,
+     "null_mean": 0.594,
+     "p": 0.5327467253274673
+    }
+   },
+   "new_stems_t": []
+  },
+  "verdict": "inconclusive",
+  "tests_sealed": 2
+ },
+ "new_meanings_established": 0
+}

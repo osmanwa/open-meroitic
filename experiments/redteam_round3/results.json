@@ -1,0 +1,428 @@
+{
+ "agent": "redteam1",
+ "date": "2026-12-29",
+ "prereg": [
+  "prereg/2026-12-29_redteam_round3_1.md",
+  "prereg/2026-12-29_redteam_round3_2.md",
+  "prereg/2026-12-29_redteam_round3_3.md"
+ ],
+ "task15": {
+  "verdict": "stands",
+  "original_rerun": {
+   "n_mothers": 19,
+   "n_fathers": 17,
+   "auc": 0.7616099071207431,
+   "p_all": 0.0039998000099995,
+   "p_within_site": 0.007699615019249037,
+   "S1_family_rule": {
+    "n_mothers": 17,
+    "n_fathers": 17,
+    "auc": 0.7612456747404844,
+    "p": 0.0039998000099995
+   },
+   "S2_no_shared_run_of_5": {
+    "n_mothers": 13,
+    "n_fathers": 14,
+    "auc": 0.8736263736263736,
+    "p": 0.00039998000099995
+   },
+   "names_up_to_12_letters": {
+    "n_mothers": 16,
+    "n_fathers": 11,
+    "auc": 0.9261363636363636,
+    "p": 9.99950002499875e-05
+   },
+   "names_over_12_letters": {
+    "n_mothers": 3,
+    "n_fathers": 6,
+    "auc": 0.2777777777777778,
+    "p": 0.8635568221588921
+   },
+   "same_text": {
+    "texts": 8,
+    "mother_higher": 7,
+    "p_sign": 0.03515625
+   }
+  },
+  "original_repaired": {
+   "n_mothers": 22,
+   "n_fathers": 19,
+   "auc": 0.7057416267942583,
+   "p_all": 0.01184940752962352,
+   "p_within_site": 0.029698515074246288,
+   "S1_family_rule": {
+    "n_mothers": 20,
+    "n_fathers": 19,
+    "auc": 0.7,
+    "p": 0.017399130043497826
+   }
+  },
+  "my_extraction": {
+   "A1_R1": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.8035714285714286,
+    "p": 0.0038498075096245186,
+    "testable": true
+   },
+   "A1_R2": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.75,
+    "p": 0.016899155042247888,
+    "testable": true
+   },
+   "A2_S1": {
+    "n_mothers": 10,
+    "n_fathers": 13,
+    "auc": 0.8,
+    "p": 0.007499625018749062,
+    "testable": true
+   },
+   "A3_S2": {
+    "n_mothers": 9,
+    "n_fathers": 11,
+    "auc": 0.7575757575757576,
+    "p": 0.02854857257137143,
+    "testable": false
+   },
+   "A4_S3": {
+    "n_mothers": 5,
+    "n_fathers": 7,
+    "auc": 0.6285714285714286,
+    "p": 0.25853707314634267,
+    "testable": false
+   },
+   "A5_site": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.8035714285714286,
+    "p": 0.007899605019749012,
+    "testable": true
+   },
+   "A6_reader": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.8035714285714286,
+    "p": 0.002449877506124694,
+    "testable": true
+   },
+   "A7_same_text": {
+    "texts_with_both": 5,
+    "mother_higher": 5,
+    "mean_difference": 0.23745660960301276,
+    "p": 0.03125
+   },
+   "A8_short_names": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.8035714285714286,
+    "p": 0.0036998150092495377,
+    "testable": true
+   },
+   "A9_repaired_S1": {
+    "n_mothers": 12,
+    "n_fathers": 14,
+    "auc": 0.6904761904761905,
+    "p": 0.053697315134243286,
+    "testable": true
+   },
+   "A9_repaired_site": {
+    "n_mothers": 14,
+    "n_fathers": 15,
+    "auc": 0.7142857142857143,
+    "p": 0.06664666766661667,
+    "testable": true
+   }
+  },
+  "controls": {
+   "extraction_share_of_original": 0.7517985611510791,
+   "extraction_mark": 0.8,
+   "extraction_passed": false,
+   "cv_auc_old": 0.7701512605042017
+  },
+  "descriptive": {
+   "auc_length_alone_longer_is_mother": 0.49702380952380953,
+   "auc_ends_in_ye_alone": 0.5952380952380952,
+   "mean_length_mothers": 6.166666666666667,
+   "mean_length_fathers": 6.214285714285714,
+   "auc_without_ye_end_features": 0.8035714285714286,
+   "auc_names_not_ending_ye": 0.7916666666666666
+  },
+  "spot_check": {
+   "planned": 8,
+   "done_from_sample": 2,
+   "extra_names_checked": 2,
+   "agree": 4
+  }
+ },
+ "task16": {
+  "verdict": {
+   "C13": "keep at D, reworded; 'tdmlo contains dm' lowered to E",
+   "C14": "lower to E"
+  },
+  "T1a": {
+   "table_men_animals_ked_notked": [
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "p_two_sided": 0.5054945054945055,
+   "p_one_sided": 0.26373626373626374
+  },
+  "T1b": {
+   "table_men_animals_ked_notked": [
+    [
+     3,
+     7
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "p_two_sided": 0.5054945054945055,
+   "p_one_sided": 0.32967032967032966
+  },
+  "T2": {
+   "dev": {
+    "unknown_types_4_to_7": {
+     "n": 608,
+     "contains_dm": 0.003289473684210526,
+     "contains_any_2_letter_verb": 0.023026315789473683,
+     "contains_any_verb_stem": 0.049342105263157895
+    },
+    "of_which_end_in_lo": {
+     "n": 0,
+     "contains_dm": 0.0,
+     "contains_any_2_letter_verb": 0.0,
+     "contains_any_verb_stem": 0.0
+    }
+   },
+   "heldout": {
+    "unknown_types_4_to_7": {
+     "n": 146,
+     "contains_dm": 0.0136986301369863,
+     "contains_any_2_letter_verb": 0.0410958904109589,
+     "contains_any_verb_stem": 0.0821917808219178
+    },
+    "of_which_end_in_lo": {
+     "n": 0,
+     "contains_dm": 0.0,
+     "contains_any_2_letter_verb": 0.0,
+     "contains_any_verb_stem": 0.0
+    }
+   },
+   "two_letter_verbs": [
+    "dm",
+    "kb",
+    "tk"
+   ]
+  },
+  "T3": {
+   "dev": {
+    "rank_t": 12,
+    "rank_y": 2,
+    "p_t_against_random_stems": 0.7692307692307693
+   },
+   "heldout": {
+    "rank_t": 3,
+    "rank_y": 5,
+    "p_t_against_random_stems": 0.12287712287712288
+   }
+  },
+  "T4": {
+   "dev": {
+    "ttmdebxelo": {
+     "items_inside": [],
+     "count": 0,
+     "pool": 129,
+     "pool_median": 1.0,
+     "share_of_pool_with_at_least_as_many": 1.0
+    },
+    "tthdebxne": {
+     "items_inside": [],
+     "count": 0,
+     "pool": 190,
+     "pool_median": 1.0,
+     "share_of_pool_with_at_least_as_many": 1.0
+    },
+    "tdmlo": {
+     "items_inside": [
+      "dm",
+      "mlo"
+     ],
+     "count": 2,
+     "pool": 459,
+     "pool_median": 1.0,
+     "share_of_pool_with_at_least_as_many": 0.1786492374727669
+    }
+   },
+   "heldout": {
+    "ttmdebxelo": {
+     "items_inside": [],
+     "count": 0,
+     "pool": 38,
+     "pool_median": 1.0,
+     "share_of_pool_with_at_least_as_many": 1.0
+    },
+    "tthdebxne": {
+     "items_inside": [],
+     "count": 0,
+     "pool": 56,
+     "pool_median": 1.0,
+     "share_of_pool_with_at_least_as_many": 1.0
+    },
+    "tdmlo": {
+     "items_inside": [
+      "dm",
+      "mlo"
+     ],
+     "count": 2,
+     "pool": 112,
+     "pool_median": 0.5,
+     "share_of_pool_with_at_least_as_many": 0.19642857142857142
+    }
+   }
+  },
+  "T5": {
+   "dev": {
+    "a_vs_zero_pairs": 22,
+    "median_consonant_vs_zero_pairs": 6.0,
+    "control_passed": true,
+    "h": {
+     "a_vs_h": [],
+     "a_vs_he": []
+    }
+   },
+   "heldout": {
+    "a_vs_zero_pairs": 4,
+    "median_consonant_vs_zero_pairs": 1.0,
+    "control_passed": true,
+    "h": {
+     "a_vs_h": [],
+     "a_vs_he": []
+    }
+   }
+  },
+  "T7": {
+   "dev_documents": 34,
+   "numerals_after_a_word": 59,
+   "numerals_text_initial": 0,
+   "dev_documents_with_digits": 25,
+   "rem1333_counts": 19,
+   "rem1333_noun_before_number": 19
+  },
+  "novelty_problem": "Carrier 2001 p. 33 states that ked goes only with brlh and that livestock was perhaps captured"
+ },
+ "task17": {
+  "verdict": "leak through names; clean held-out list proposed",
+  "M1_repo": {
+   "heldout_texts_linked": 17,
+   "heldout_texts_with_a_name": 38,
+   "share": 0.4473684210526316
+  },
+  "M1_mine": {
+   "heldout_texts_linked": 16,
+   "heldout_texts_with_a_name": 35,
+   "share": 0.45714285714285713
+  },
+  "M2_any_role": {
+   "heldout_texts_linked": 28,
+   "heldout_texts_with_a_name": 53,
+   "share": 0.5283018867924528
+  },
+  "M2_exact": 16,
+  "M3": {
+   "heldout_texts": 4,
+   "pairs": {
+    "REM_0289": [
+     "REM_0219"
+    ],
+    "REM_0231": [
+     "REM_0329",
+     "REM_0229"
+    ],
+    "REM_0244": [
+     "REM_0248"
+    ],
+    "REM_0316": [
+     "REM_0259",
+     "REM_0250"
+    ]
+   }
+  },
+  "null": {
+   "M1_repo": {
+    "mean": 17.32,
+    "min": 10,
+    "max": 26,
+    "share_at_least_frozen": 0.605
+   },
+   "M2_any_role": {
+    "mean": 28.075,
+    "min": 19,
+    "max": 39,
+    "share_at_least_frozen": 0.56
+   }
+  },
+  "M4_over_0.6_of_longer": [
+   [
+    "REM_0051",
+    "REM_0052",
+    0.85
+   ]
+  ],
+  "M4_over_0.75_of_shorter": 14,
+  "M5": {
+   "funerary": {
+    "texts": 60,
+    "tokens": 972,
+    "token_share_seen_in_dev": 0.6306584362139918,
+    "texts_over_80pct": 9
+   },
+   "document": {
+    "texts": 12,
+    "tokens": 127,
+    "token_share_seen_in_dev": 0.5118110236220472,
+    "texts_over_80pct": 0
+   },
+   "royal or temple": {
+    "texts": 17,
+    "tokens": 219,
+    "token_share_seen_in_dev": 0.4337899543378995,
+    "texts_over_80pct": 1
+   },
+   "graffito": {
+    "texts": 6,
+    "tokens": 34,
+    "token_share_seen_in_dev": 0.4411764705882353,
+    "texts_over_80pct": 1
+   }
+  },
+  "M7": {
+   "splits": 20,
+   "usable": 20,
+   "mean_n_test": 63.45,
+   "mean_share_linked": 0.2175274786121629,
+   "mean_auc_all": 0.7861646778291399,
+   "mean_auc_linked": 0.9541634661634661,
+   "mean_auc_unlinked": 0.7380088109169354,
+   "mean_difference": 0.21615465524653085,
+   "linked_higher_in": 20,
+   "p_sign_two_sided": 1.9073486328125e-06
+  },
+  "planted_control": {
+   "planted": 10,
+   "found": 10
+  },
+  "proposal": "experiments/redteam_round3/splits_v2_proposal.json",
+  "clean_heldout": 68,
+  "left_out": 29
+ }
+}

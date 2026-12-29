@@ -8,7 +8,7 @@
   "M5": "Open literature sweep 2016 to 2026. Meanings in open-access work that are not yet in data/lexicon.tsv.",
   "M6": "Red team. Every positive result gets an independent attempt to break it."
  },
- "next_id": 18,
+ "next_id": 31,
  "tasks": [
   {
    "id": 1,
@@ -20,12 +20,12 @@
    "parent": null,
    "deps": [],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "loans",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:55Z",
+   "finished": "2026-12-29T12:40:47Z"
   },
   {
    "id": 2,
@@ -37,12 +37,12 @@
    "parent": null,
    "deps": [],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "loans",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:55Z",
+   "finished": "2026-12-29T12:40:47Z"
   },
   {
    "id": 3,
@@ -57,12 +57,12 @@
     2
    ],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "loans",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:40:47Z",
+   "finished": "2026-12-29T12:40:47Z"
   },
   {
    "id": 4,
@@ -74,12 +74,12 @@
    "parent": null,
    "deps": [],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "readings",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:55Z",
+   "finished": "2026-12-29T12:29:01Z"
   },
   {
    "id": 5,
@@ -93,12 +93,12 @@
     4
    ],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "readings",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:29:01Z",
+   "finished": "2026-12-29T12:29:01Z"
   },
   {
    "id": 6,
@@ -129,12 +129,12 @@
    "parent": null,
    "deps": [],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "slots",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:54Z",
+   "finished": "2026-12-29T12:49:38Z"
   },
   {
    "id": 8,
@@ -148,12 +148,12 @@
     7
    ],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "slots",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:49:38Z",
+   "finished": "2026-12-29T12:49:38Z"
   },
   {
    "id": 9,
@@ -165,12 +165,12 @@
    "parent": null,
    "deps": [],
    "prio": 6,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "slots",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:54Z",
+   "finished": "2026-12-29T12:49:38Z"
   },
   {
    "id": 10,
@@ -182,12 +182,12 @@
    "parent": null,
    "deps": [],
    "prio": 3,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "rem1333",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:53Z",
+   "finished": "2026-12-29T12:37:59Z"
   },
   {
    "id": 11,
@@ -199,12 +199,12 @@
    "parent": null,
    "deps": [],
    "prio": 3,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "rem1333",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:53Z",
+   "finished": "2026-12-29T12:37:59Z"
   },
   {
    "id": 12,
@@ -216,12 +216,12 @@
    "parent": null,
    "deps": [],
    "prio": 5,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "rem1333",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:53Z",
+   "finished": "2026-12-29T12:37:59Z"
   },
   {
    "id": 13,
@@ -233,12 +233,12 @@
    "parent": null,
    "deps": [],
    "prio": 3,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "literature",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:53Z",
+   "finished": "2026-12-29T12:25:03Z"
   },
   {
    "id": 14,
@@ -250,12 +250,12 @@
    "parent": null,
    "deps": [],
    "prio": 4,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "literature",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:53Z",
+   "finished": "2026-12-29T12:25:03Z"
   },
   {
    "id": 15,
@@ -267,12 +267,12 @@
    "parent": null,
    "deps": [],
    "prio": 4,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "redteam1",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:52Z",
+   "finished": "2026-12-29T12:48:00Z"
   },
   {
    "id": 16,
@@ -284,12 +284,12 @@
    "parent": null,
    "deps": [],
    "prio": 4,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "redteam1",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
-   "claimed": null,
-   "finished": null
+   "claimed": "2026-12-29T12:08:52Z",
+   "finished": "2026-12-29T12:48:00Z"
   },
   {
    "id": 17,
@@ -301,14 +301,456 @@
    "parent": null,
    "deps": [],
    "prio": 4,
-   "status": "open",
-   "owner": null,
+   "status": "done",
+   "owner": "redteam1",
    "created_by": "lead",
    "created": "2026-12-29T11:57:41Z",
+   "claimed": "2026-12-29T12:08:52Z",
+   "finished": "2026-12-29T12:48:01Z"
+  },
+  {
+   "id": 18,
+   "milestone": "M5",
+   "title": "Open the four blocked sources by hand and finish the journal pass",
+   "body": "Blocked for scripts: Emam thesis on Meroitic funerary amulets (unora.unior.it, Cloudflare), Rilly 2019 CRAI 163 on Persee (PDF behind captcha), Rilly 2016 Wadi Howar (Brill, 403), Der Antike Sudan at journals.ub.uni-heidelberg.de (bot check). Not yet passed through: Sudan & Nubia contents 2016 to 2025 (incl. Rilly and Bashir 2023, Kedurma), Der Antike Sudan issues 27 to 35, Dotawo other than 4 and 7. Add rows to experiments/literature/proposed_additions.csv in the same columns.",
+   "needs": "A person with a browser, or an open mirror. No bypass.",
+   "done_when": "Each item is marked read (with pages) or not obtainable, and new meanings are added as rows.",
+   "parent": null,
+   "deps": [],
+   "prio": 4,
+   "status": "open",
+   "owner": null,
+   "created_by": "literature",
+   "created": "2026-12-29T12:25:03Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 19,
+   "milestone": "M5",
+   "title": "Read Millet 2005 (JSSEA 32, Gebel Adda) for meanings and for texts",
+   "body": "Free PDF on the SSEA site: https://news.thessea.org/images/SSEA_assets/journals/JSSEA_32.pdf (19.8 MB, already in experiments/literature/raw/). data/not_open.jsonl lists 34 Gebel Adda records as closed. The article is in copyright: read it, record Millet's meanings with pages, and let the lead decide whether transliterations of the inscriptions themselves can be typed as new texts.",
+   "needs": "experiments/literature/raw/jssea32.pdf or the URL",
+   "done_when": "Meanings are rows in proposed_additions.csv; a note says how many Gebel Adda texts the article prints in full.",
+   "parent": null,
+   "deps": [],
+   "prio": 3,
+   "status": "open",
+   "owner": null,
+   "created_by": "literature",
+   "created": "2026-12-29T12:25:03Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 20,
+   "milestone": "M2",
+   "title": "Owner: download the three REM volumes from Persee by hand",
+   "body": "Persee answers 403 to scripts. In a browser, save rem_0000-0000_2000_num_1_1_845.pdf, num_2_1_847.pdf and num_3_1_849.pdf from persee.fr into vendor/. Terms allow personal scientific use; keep the files and any crops out of git.",
+   "needs": "",
+   "done_when": "The three PDFs are in vendor/ and a note says so. This gives a drawing for every machine-only text.",
+   "parent": null,
+   "deps": [],
+   "prio": 4,
+   "status": "open",
+   "owner": null,
+   "created_by": "readings",
+   "created": "2026-12-29T12:29:01Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 21,
+   "milestone": "M2",
+   "title": "Second blind re-reading: two readers, agreed signs only",
+   "body": "Task 5 failed with one reader and one pass (experiments/readings/RESULTS.md). New sealed test on a new sample: two independent readers, a sign table built from Karanog texts outside both samples, signs where they differ marked uncertain, sign error scored on agreed signs and coverage reported. The 60 paired ids (Sh, Meroe, _F2) can serve as known answers after the pairing is confirmed.",
+   "needs": "Two readers who cannot see each other. Griffith's Karanog from archive.org, or the REM PDFs.",
+   "done_when": "RESULTS.md gives error on agreed signs, the share of signs agreed, both with intervals, and a verdict on task 6.",
+   "parent": null,
+   "deps": [],
+   "prio": 5,
+   "status": "open",
+   "owner": null,
+   "created_by": "readings",
+   "created": "2026-12-29T12:29:01Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 22,
+   "milestone": "M4",
+   "title": "REM 1333: read Carrier's plates X to XII and the unread books for lines 20, 21, 24",
+   "body": "Look at the first sign of line 21 (henese) and the m or h of ttmdebxelo (l. 20) and tthdebxne (l. 24) on Carrier 2001 plates X (1961 photograph), XI (June 2000) and XII (facsimile). Then check the index of Millet 1996, Rilly 2007, Rilly 2010, Rilly and de Voogt 2012 for REM 1333 lines 20 to 24.",
+   "needs": "The plate pages of Meroitic Newsletter 28 (check the local scan and the open Newsletter site). A library copy of the four books; no open copy was found.",
+   "done_when": "experiments/rem1333/RESULTS.md says what each plate shows at those three places and whether any of the four books treats the lines.",
+   "parent": null,
+   "deps": [],
+   "prio": 4,
+   "status": "open",
+   "owner": null,
+   "created_by": "rem1333",
+   "created": "2026-12-29T12:38:07Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 23,
+   "milestone": "M4",
+   "title": "Registry: reword the counter-evidence of C13 and source the 'damaged edge' of C14",
+   "body": "C13 says no verb is known with and without t-. Rilly 2020 s. 4.6 has t(e)- before the participles dxe and erike (read as a noun 'person'), and Carrier 2001 p. 33 and Rilly 2020 s. 4.5 already give the idea that livestock was taken. C14 says the h stands at a damaged edge; Carrier prints it line-initial without brackets. Suggested wording is in experiments/rem1333/RESULTS.md. For the lead: src/validation/claims.py is outside an agent's folder.",
+   "needs": "",
+   "done_when": "The registry rows C13 and C14 cite Carrier p. 33 and Rilly 2020 s. 4.5 to 4.6 under novelty, and the two sentences are corrected or sourced.",
+   "parent": null,
+   "deps": [],
+   "prio": 4,
+   "status": "done",
+   "owner": "lead",
+   "created_by": "rem1333",
+   "created": "2026-12-29T12:38:07Z",
+   "claimed": "2026-12-29T12:51:46Z",
+   "finished": "2026-12-29T12:51:47Z"
+  },
+  {
+   "id": 24,
+   "milestone": "M1",
+   "title": "Loans with a second constraint: semantic field from the slot, then sound",
+   "body": "Sound alone cannot name a donor (task 3: true donor in the first ten for 2 of 18 known loans). Reopen only with an independent constraint that cuts the donor list to about ten before sounds are compared: the sealed semantic field of the word from M3 (task 8), applied to the Coptic lexicon, which has meanings. Control: the 9 known title and noun loans, each hidden, with the field assigned by someone who does not see the donor. Reuse experiments/loans/matcher.py unchanged.",
+   "needs": "Task 8 done; experiments/loans/known_loans.csv; experiments/loans/raw (rebuild with build_lists.py after downloading the files named in RESULTS.md)",
+   "done_when": "A sealed plan and a control result: share of known loans whose true donor is in the first ten of the field-filtered list, against the same list with fields shuffled. Unknown words only if at least half are recovered.",
+   "parent": null,
+   "deps": [
+    8
+   ],
+   "prio": 6,
+   "status": "open",
+   "owner": null,
+   "created_by": "loans",
+   "created": "2026-12-29T12:40:47Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 25,
+   "milestone": "M1",
+   "title": "Find an open edition of the Demotic and Greek graffiti that name Meroitic officials",
+   "body": "Rilly 2003 cites Philae 410, 416, 417, 421 and Dakka 12, 29, 30 as Demotic texts that name the same people and titles as Meroitic inscriptions (REM 0089, 0292 and others). A title matched person by person is far stronger than a title matched by sound. Find whether Griffith 1937 (Catalogue of the Demotic Graffiti of the Dodecaschoenus) or a later edition is public domain or open, and whether the TLA Demotic corpus holds these graffiti.",
+   "needs": "Public sources only; download rules",
+   "done_when": "A table of person, Meroitic text, Meroitic title, Demotic or Greek text, title there, with the licence of each source; or a note that no open edition exists.",
+   "parent": null,
+   "deps": [],
+   "prio": 6,
+   "status": "open",
+   "owner": null,
+   "created_by": "loans",
+   "created": "2026-12-29T12:40:47Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 26,
+   "milestone": "M6",
+   "title": "Lead: bring registry C13 and C14 into line with the two reviews",
+   "body": "C13 novelty note says the idea is not in Carrier 2001; Carrier p. 33 has it. Reword C13 to the part that survives, set 'tdmlo contains dm' to E, drop the ked table as evidence (p 0.13 is one-sided). C14: the two cited lines are empty; either lower to E or rewrite the evidence (rare ending -nese, 2 of 3,017 types; list position) and say 'the word anese, miswritten or misread'. Only the lead may edit src/validation/claims.py and data/.",
+   "needs": "experiments/redteam_round3/RESULTS.md, task 16 section; vendor/mnl_typed/review_dm.md",
+   "done_when": "The registry rows match the reviews and tests/test_registry.py passes.",
+   "parent": null,
+   "deps": [],
+   "prio": 3,
+   "status": "done",
+   "owner": "lead",
+   "created_by": "redteam1",
+   "created": "2026-12-29T12:48:13Z",
+   "claimed": "2026-12-29T12:51:46Z",
+   "finished": "2026-12-29T12:51:47Z"
+  },
+  {
+   "id": 27,
+   "milestone": "M6",
+   "title": "Lead: decide on the clean held-out list for name and slot tests",
+   "body": "29 of 97 held-out texts are tied to a dev text (name family, near-copy or same object). Proposal: experiments/redteam_round3/splits_v2_proposal.json, key heldout_names_clean (68 texts). data/splits.json stays as it is. M3 slot tests sealed against all 97 texts should say so or be rerun on the clean list.",
+   "needs": "experiments/redteam_round3/split_leaks_results.json",
+   "done_when": "docs/AGENT_BRIEF.md says which held-out list a name, person or slot test must use.",
+   "parent": null,
+   "deps": [],
+   "prio": 3,
+   "status": "done",
+   "owner": "lead",
+   "created_by": "redteam1",
+   "created": "2026-12-29T12:48:13Z",
+   "claimed": "2026-12-29T12:51:46Z",
+   "finished": "2026-12-29T12:51:47Z"
+  },
+  {
+   "id": 28,
+   "milestone": "M2",
+   "title": "Check the typed parent names of round 3 against the page images",
+   "body": "P3 rests on 36 typed names. Only 4 were compared with the print (all agree). 9 of the 36 are several words run together by the parser. Two blind readers should re-read the 36 names and their filiation words; MN6 prints the editors' own clause codes (13B mother, 13C father).",
+   "needs": "vendor/meronews; experiments/redteam_round3/p3_posthoc.json (names with sites)",
+   "done_when": "A table of the 36 names with agree or differ for each, and P3 rerun on the corrected list.",
+   "parent": null,
+   "deps": [],
+   "prio": 5,
+   "status": "open",
+   "owner": null,
+   "created_by": "redteam1",
+   "created": "2026-12-29T12:48:13Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 29,
+   "milestone": "M3",
+   "title": "Title slots on new texts: seal 'title' for words new to AFTER:BORN and AFTER:RELATIVE",
+   "body": "The slot test failed on held-out for unseen words (experiments/slots/RESULTS.md), but two slots were stable. The held-out side is spent for this design. On new texts only (M2 re-readings that pass, or newly typed editions), seal the prediction that an established word new to these two slots is a title, with a rule that strips plural and case endings before the lexicon lookup.",
+   "needs": "At least 20 established words new to the two slots in texts outside the 393; experiments/slots/slotlib.py.",
+   "done_when": "A sealed file and one run; RESULTS.md gives hits, shuffled-label null and p.",
+   "parent": null,
+   "deps": [],
+   "prio": 6,
+   "status": "open",
+   "owner": null,
+   "created_by": "slots",
+   "created": "2026-12-29T12:49:38Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 30,
+   "milestone": "M5",
+   "title": "Collect published meanings of account words (measures, goods, people)",
+   "body": "Task 9 was untestable: 3 known nouns stand before a number in dev documents and 10 are needed (5 in each of two classes). Look in open sources for glossed account vocabulary of the Faras, Buhen and Qasr Ibrim ostraca. Check whether arbte is described as followed by a word in -l/-lw and then the number.",
+   "needs": "Open literature; scripts/lookup_rilly.py; experiments/slots/accounts.csv for the 53 words.",
+   "done_when": "A table of account words with a published meaning, class (measure, goods, person) and citation; states whether 10 is reached.",
+   "parent": null,
+   "deps": [],
+   "prio": 5,
+   "status": "open",
+   "owner": null,
+   "created_by": "slots",
+   "created": "2026-12-29T12:49:38Z",
    "claimed": null,
    "finished": null
   }
  ],
- "notes": [],
- "landed": []
+ "notes": [
+  {
+   "time": "2026-12-29T12:10:22Z",
+   "agent": "readings",
+   "text": "Persee: the three REM volume PDFs (docAsPDF/rem_0000-0000_2000_num_{1_1_845,2_1_847,3_1_849}.pdf) return 403 to a script, and robots.txt disallows all generic agents. The document page itself loads. Do not retry by script; a person can download them in a browser. Terms (persee.fr/cgu, art. 5): personal use for private, scientific or teaching purposes, non-commercial, no redistribution."
+  },
+  {
+   "time": "2026-12-29T12:25:03Z",
+   "agent": "literature",
+   "text": "Open copies that work: Wayback Machine for eScholarship (direct curl gets 403) and for the Heidelberg PDF of Der Antike Sudan; sudarchrs.org.uk article PDFs; jolr.ru; HAL API. Blocked: unora.unior.it (Cloudflare), Persee PDF (captcha), brill.com, journals.ub.uni-heidelberg.de (bot check), pages.sandpoints.org (TLS error from curl)."
+  },
+  {
+   "time": "2026-12-29T12:25:03Z",
+   "agent": "literature",
+   "text": "For M1 (loans): wrtxn is a published Egyptian loan (wr.t dxn, 'sacred musician'; Rilly 2018, 2022) held as class U, and kisri 'Caesar' is in Rilly 2003 p. 108 but not in the lexicon. Both can serve as hidden known answers. For M2: Rilly 2019 (CRAI) p. 1 says the three REM volumes are downloadable from Persee, collection aibl."
+  },
+  {
+   "time": "2026-12-29T12:25:03Z",
+   "agent": "literature",
+   "text": "For M4 and the lexicon: aribet, kroro, ptroti, nete, pke and mseqorose have newer glosses or statuses in Rilly 2017 to 2022 than the lexicon holds; aleqese (class U) is 'verily' (tentative) in Rilly 2017. See experiments/literature/proposed_additions.csv. vendor/hal/graffiti.pdf and bsfe2022.pdf were on disk but uncited; both are now read."
+  },
+  {
+   "time": "2026-12-29T12:29:01Z",
+   "agent": "readings",
+   "text": "Task 5 failed its sealed mark, so task 6 stays closed. The reader is about twice as good as the machine (12% against 26% sign error) but half the words are still wrong; errors are look-alike signs (e/l/t, h/m/s, b/d, n/d) in names. Griffith's Karanog (archive.org karangmeroitic00grifuoft) downloads fine by script and has the hand copies on PDF pages 145 to 197 (PDF page = leaf + 1)."
+  },
+  {
+   "time": "2026-12-29T12:29:01Z",
+   "agent": "readings",
+   "text": "Corpus trap: 60 of the 366 machine-only ids look like second copies of texts that have an edition under another id: REM_0368..0386 = Sh_1..19, REM_04NN = Meroe_N (24), REM_05NN_F2 = REM_05NN (17). Pairing is by number, only 9 pairs confirmed by the audit's near-duplicate list. Not used as known answers by the audit of 242."
+  },
+  {
+   "time": "2026-12-29T12:37:59Z",
+   "agent": "rem1333",
+   "text": "REM 1333: Rilly 2020 (Dotawo 7) s. 4.6 analyses t-dxe-l and t-erike-l as t(e)- + participle, and Table 2 lists the 'seize' verbs of REM 1333 without tdmlo or ttmdebxelo. Carrier 2001 p. 33 already guesses livestock was captured. Registry C13 counter-evidence 'no verb with and without t-' is wrong as worded; C14 'damaged edge' has no source I could find (h is line-initial and printed without brackets). gizamedia.rc.fas.harvard.edu does not resolve; no open copy of Millet 1996 found."
+  },
+  {
+   "time": "2026-12-29T12:40:47Z",
+   "agent": "loans",
+   "text": "M1 loans: fewer than 10 settled loans are ordinary words (7 titles and nouns; the other settled ones are gods, Philae and two personal names), and no Greek loan is settled. Any loan method has a weak control for words and none for Greek. Table: experiments/loans/known_loans.csv."
+  },
+  {
+   "time": "2026-12-29T12:40:47Z",
+   "agent": "loans",
+   "text": "Open lists that work without login: Hugging Face thesaurus-linguae-aegyptiae/tla-demotic-v18-premium and tla-late_egyptian-v19-premium (train.jsonl, CC BY-SA 4.0, lemma ids and word classes but no lemma meanings); github KELLIA/dictionary xml/Comprehensive_Coptic_Lexicon-v1.2-2020.xml (CC BY-SA 4.0, meanings in en/de/fr); github biblicalhumanities/Dodson-Greek-Lexicon (CC0). Trap: sound-only matching gives convincing false friends, e.g. pelmos 'general' best matches Coptic polemos 'war', the true donor is rank 71. Do not accept a look-alike without a second constraint."
+  },
+  {
+   "time": "2026-12-29T12:48:01Z",
+   "agent": "redteam1",
+   "text": "Split trap: any test on names, persons, titles after names or epitaph slots should use heldout_names_clean (68 texts) in experiments/redteam_round3/splits_v2_proposal.json, not all 97 held-out texts. 29 held-out texts are tied to dev by a name family, a near-copy or the same object. Count one vote per family of people."
+  },
+  {
+   "time": "2026-12-29T12:48:01Z",
+   "agent": "redteam1",
+   "text": "Trap: do not name a helper module common.py in your folder; scripts/gloss.py imports scripts/common.py and yours shadows it. board/run.sh is not first-come: a waiting job can be passed several times."
+  },
+  {
+   "time": "2026-12-29T12:48:01Z",
+   "agent": "redteam1",
+   "text": "REM 1333: Carrier 2001 p. 33 already says ked goes only with brlh and livestock was perhaps captured; registry C13 novelty note says otherwise. nmro follows a count 4 times and may be the predicate. anese is only in REM 1333 and 1088 (both Abratoye); Carrier cites Millet 1996 for heads of cattle."
+  },
+  {
+   "time": "2026-12-29T12:49:38Z",
+   "agent": "slots",
+   "text": "Slots (tasks 7-9) landed, all in experiments/slots/. Semantic field from a slot does NOT carry to unseen words on held-out (10 of 60 vs 8.8 expected, p=0.39), so task 24 (loans with field from the slot) has no validated field constraint to lean on. The held-out side is now spent for slot prediction; a new slot test needs new texts. Trap: a file named common.py in your folder shadows scripts/common.py and breaks the import of src.base. Trap: arbte is never directly before a number on dev; a word in -l/-li/-lw stands between (data/semantic_hypotheses.csv says 'always before a number')."
+  }
+ ],
+ "landed": [
+  {
+   "time": "2026-12-29T12:25:03Z",
+   "task": 13,
+   "agent": "literature",
+   "verdict": "data",
+   "path": "experiments/literature/RESULTS.md",
+   "summary": "47 rows (45 forms) of published meanings missing from or changed against the lexicon, in experiments/literature/proposed_additions.csv: 21 settled, 24 proposed, 2 rejected by their source; 8 open papers read, nearly all Rilly 2017 to 2022. Published meanings only, none counts toward the 25; four sources were blocked and are listed."
+  },
+  {
+   "time": "2026-12-29T12:25:03Z",
+   "task": 14,
+   "agent": "literature",
+   "verdict": "data",
+   "path": "experiments/literature/RESULTS.md",
+   "summary": "One line per work in RESULTS.md: Rilly 2017 and Rilly 2022 read (open); Millet 1973, Millet 2003, Meeks 1973 and Hintze 1974 were already harvested in round 3 from the Newsletter; Rowan thesis and Starostin 2017 are open but not read in full; no open copy found for Trigger 1964, Millet 1968, Hintze 1989, Trigger and Heyler 1970, Hallof. Millet 2005 (JSSEA 32, Gebel Adda) is a free PDF on the SSEA site."
+  },
+  {
+   "time": "2026-12-29T12:29:01Z",
+   "task": 4,
+   "agent": "readings",
+   "verdict": "data",
+   "path": "experiments/readings/RESULTS.md",
+   "summary": "REM facsimiles are on Persee but the PDFs answer 403 to a script; terms allow personal scientific use, so a person must download them. Verified open drawings: Griffith's Karanog hand copies (archive.org, public domain) for 131 of the 245 texts with two readings; 0 of the 366 machine-only texts. 60 machine-only ids seem to have an edition under another id (Sh, Meroe, _F2)."
+  },
+  {
+   "time": "2026-12-29T12:29:01Z",
+   "task": 5,
+   "agent": "readings",
+   "verdict": "negative",
+   "path": "experiments/readings/RESULTS.md",
+   "summary": "Sealed blind re-reading of 10 Karanog texts by one reader FAILED its mark: 12.2% local sign error (mark 12%), 12.1% whole text (mark 15%, met), 52.6% word match (mark 60%). Machine on the same texts: 26.4%, 34.1%, 27.5%. Do not extend; task 6 not started."
+  },
+  {
+   "time": "2026-12-29T12:37:59Z",
+   "task": 10,
+   "agent": "rem1333",
+   "verdict": "mixed",
+   "path": "experiments/rem1333/RESULTS.md",
+   "summary": "None of the 3 forms was found with a meaning in the works read (Carrier 2001, MN 1-28 and 30, Rilly 2003, 2016, 2020, 2022; 7 web queries). But the idea behind C13 is in print: Carrier 2001 p. 33 (livestock perhaps captured) and Rilly 2020 s. 4.5-4.6 (second-clause verbs of REM 1333 are 'take', -l-o forms are participles); Millet 1996, Rilly 2007, 2010, Rilly and de Voogt 2012 and Hallof remain unread."
+  },
+  {
+   "time": "2026-12-29T12:37:59Z",
+   "task": 11,
+   "agent": "rem1333",
+   "verdict": "data",
+   "path": "experiments/rem1333/SPECIALIST_PAGE.md",
+   "summary": "One page written: the 3 lines as Carrier prints them, the 2 readings, evidence for and against, what refutes each, 3 questions. It adds line 24 (anese 29 : tthdebxne) and points to Carrier's plates X and XI before a new photograph. File is SPECIALIST_PAGE.md, not SPECIALIST_NOTE.md."
+  },
+  {
+   "time": "2026-12-29T12:37:59Z",
+   "task": 12,
+   "agent": "rem1333",
+   "verdict": "mixed",
+   "path": "experiments/rem1333/RESULTS.md",
+   "summary": "Sealed test (prereg/2026-12-29_rem1333.md) is inconclusive: held-out 1 stem (dxe/tdxe) against 0.28 expected, p = 0.25, Holm 0.28; dev 2 stems against 1.14, p = 0.32; power 4.5%, and only 1 of 3 known prefixes is recovered. Descriptively the answer is yes and in print: Rilly 2020 s. 4.6 has t(e)- before the participles dxe and erike, read as a noun 'person', so the C13 counter-evidence sentence must be reworded."
+  },
+  {
+   "time": "2026-12-29T12:40:47Z",
+   "task": 1,
+   "agent": "loans",
+   "verdict": "data",
+   "path": "experiments/loans/RESULTS.md",
+   "summary": "experiments/loans/known_loans.csv lists 51 loans from Rilly 2003 and 2016: 15 settled, 8 probable, 28 disputed. Only 7 settled loans are titles or nouns (ant, apote, pelmos, perite, tewiseti, ssor, nbr) and no Greek loan is settled, so the control has little power for ordinary words and none for Greek."
+  },
+  {
+   "time": "2026-12-29T12:40:47Z",
+   "task": 2,
+   "agent": "loans",
+   "verdict": "data",
+   "path": "experiments/loans/RESULTS.md",
+   "summary": "Four open lists found and downloaded to experiments/loans/raw: TLA Demotic v18 (5,683 lemmas, 664 BCE to 475 CE, CC BY-SA 4.0), Comprehensive Coptic Lexicon v1.2 (11,283 entries, CC BY-SA 4.0), Dodson Greek (5,408 entries, CC0), TLA Late Egyptian v19 (3,030 lemmas, CC BY-SA 4.0). No open list of Greek administrative titles of Roman Egypt was found."
+  },
+  {
+   "time": "2026-12-29T12:40:47Z",
+   "task": 3,
+   "agent": "loans",
+   "verdict": "negative",
+   "path": "experiments/loans/RESULTS.md",
+   "summary": "Sealed control (prereg/2026-12-29_loans.md): with each known loan hidden, the true donor ranks far above chance (geometric mean rank 63 of 3,609 Demotic entries against 1,493 under the shuffle, p = 0.0001; Coptic 67 of 7,971 against 3,042, p = 0.0001) but is in the first ten for only 2 of 18 (Demotic) and 0 of 12 (Coptic); the pass mark was half. The matcher was not run on unknown words and no reading is proposed."
+  },
+  {
+   "time": "2026-12-29T12:48:00Z",
+   "task": 15,
+   "agent": "redteam1",
+   "verdict": "negative",
+   "path": "experiments/redteam_round3/RESULTS.md",
+   "summary": "P3 stands: the attack failed. Original code reruns at AUC 0.762 (p 0.004); stricter name-family rule 0.761 (p 0.004, 17+17 names); labels permuted inside each site p 0.008; repaired set p 0.012 and 0.030 inside sites. My own one-word extraction missed its control (75% against 80%) and is a weaker second line (AUC 0.80, p 0.004; repaired set 0.054 and 0.067)."
+  },
+  {
+   "time": "2026-12-29T12:48:00Z",
+   "task": 16,
+   "agent": "redteam1",
+   "verdict": "mixed",
+   "path": "experiments/redteam_round3/RESULTS.md",
+   "summary": "C13 keep at D, reworded; 'tdmlo contains dm' to E; C14 lower to E. No prefix t- in dev (rank 12 of 15 consonants, p 0.77, control y- rank 2); 0 pairs a-/h(e)- with control passing; ked table p 0.13 to 0.33 one-sided; all 59 of 59 numerals follow their noun; rival td-mlo. Registry novelty note is wrong: Carrier 2001 p. 33 has the slot argument."
+  },
+  {
+   "time": "2026-12-29T12:48:01Z",
+   "task": 17,
+   "agent": "redteam1",
+   "verdict": "data",
+   "path": "experiments/redteam_round3/RESULTS.md",
+   "summary": "17 of 38 held-out texts with a parent share a parent name family with dev (45%; fresh splits average 17.3); 4 share both parents; REM 0289 contains REM 0219. Inside dev the name model scores 0.95 on linked names against 0.74 unlinked (20 of 20 splits). Proposal with 68 clean held-out texts: experiments/redteam_round3/splits_v2_proposal.json."
+  },
+  {
+   "time": "2026-12-29T12:49:38Z",
+   "task": 7,
+   "agent": "slots",
+   "verdict": "data",
+   "path": "experiments/slots/RESULTS.md",
+   "summary": "Dev gives 95 fixed slots out of 292 candidate frames (experiments/slots/slots.csv); 36 hold at least five different established words and are testable. The offering formula and the royal labels have no testable slot: at most 2 and 3 established words fill each position."
+  },
+  {
+   "time": "2026-12-29T12:49:38Z",
+   "task": 8,
+   "agent": "slots",
+   "verdict": "negative",
+   "path": "experiments/slots/RESULTS.md",
+   "summary": "Control passes on dev (class 134 of 305 right against 26.4% shuffled, p=0.001; field 75 of 305, p=0.0016) but the sealed primary held-out test fails: for words new to a slot, class 22 of 60 against 17.1 expected (p=0.087, Holm 0.17), field 10 of 60 against 8.8 (p=0.39). Two title slots (AFTER:BORN, AFTER:RELATIVE) are stable across texts; no unknown word meets the sealed rule, so 0 class D candidates."
+  },
+  {
+   "time": "2026-12-29T12:49:38Z",
+   "task": 9,
+   "agent": "slots",
+   "verdict": "untestable",
+   "path": "experiments/slots/RESULTS.md",
+   "summary": "In 34 dev documents 53 different words stand directly before a number; 6 have a published meaning and only 3 are nouns (asr, ns, do), each in one document. A control needs at least 10 known account words; arbte never stands directly before a number on dev (0 of 4)."
+  },
+  {
+   "time": "2026-12-29T12:51:47Z",
+   "task": 23,
+   "agent": "lead",
+   "verdict": "data",
+   "path": "src/validation/claims.py",
+   "summary": "C13 counter-evidence reworded; C14 'damaged edge' replaced by what Carrier prints."
+  },
+  {
+   "time": "2026-12-29T12:51:47Z",
+   "task": 26,
+   "agent": "lead",
+   "verdict": "data",
+   "path": "data/evidence_registry.csv",
+   "summary": "C13 kept at D with narrower wording and Carrier 2001 and Rilly 2020 credited; C14 lowered to E."
+  },
+  {
+   "time": "2026-12-29T12:51:47Z",
+   "task": 27,
+   "agent": "lead",
+   "verdict": "data",
+   "path": "data/splits_v2.json",
+   "summary": "Adopted the clean held-out list of 68 texts for name and slot tests."
+  }
+ ]
 }

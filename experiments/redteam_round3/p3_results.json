@@ -1,0 +1,795 @@
+{
+ "old": {
+  "names": 244,
+  "mothers": 125,
+  "fathers": 119,
+  "both_labels": 0
+ },
+ "control_extraction": {
+  "original_names": 278,
+  "found_by_my_rule": 209,
+  "share": 0.7517985611510791,
+  "mine_not_in_original": 35
+ },
+ "control_cv_auc_old": 0.7701512605042017,
+ "old_deceased_names": 231,
+ "set_sizes": {
+  "registered": 151,
+  "repaired": 158
+ },
+ "new_names_registered": [
+  [
+   "aboroy",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1063"
+  ],
+  [
+   "ameroye",
+   "father",
+   "Nag Gamus",
+   "reader1",
+   "REM 1057"
+  ],
+  [
+   "ameteye",
+   "mother",
+   "Qustul",
+   "reader1",
+   "REM 1069"
+  ],
+  [
+   "anqimkse",
+   "mother",
+   "Kerma",
+   "reader2",
+   "REM 1154"
+  ],
+  [
+   "arbrye",
+   "mother",
+   "not stated in MN6",
+   "reader1",
+   "REM 1070"
+  ],
+  [
+   "axetkkid",
+   "father",
+   "Nag Gamus",
+   "reader1",
+   "REM 1074"
+  ],
+  [
+   "boqeke",
+   "mother",
+   "Nag Gamus",
+   "reader1",
+   "REM 1057"
+  ],
+  [
+   "endpo",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1092"
+  ],
+  [
+   "etsible",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1032"
+  ],
+  [
+   "hri",
+   "mother",
+   "Karanog",
+   "reader3",
+   "REM 1333"
+  ],
+  [
+   "ihesito",
+   "mother",
+   "not stated in MN6",
+   "reader1",
+   "REM 1032"
+  ],
+  [
+   "kdiliye",
+   "mother",
+   "see MN4",
+   "reader1",
+   "REM 1064B"
+  ],
+  [
+   "kir",
+   "mother",
+   "Nag Gamus region",
+   "reader1",
+   "REM 1084"
+  ],
+  [
+   "mesenl",
+   "father",
+   "Nag Gamus region",
+   "reader1",
+   "REM 1080"
+  ],
+  [
+   "mni",
+   "father",
+   "Nag Gamus region",
+   "reader1",
+   "REM 1079"
+  ],
+  [
+   "pesebse",
+   "mother",
+   "Nag Gamus",
+   "reader1",
+   "REM 1074"
+  ],
+  [
+   "piyese",
+   "mother",
+   "Nag Gamus region",
+   "reader1",
+   "REM 1073"
+  ],
+  [
+   "pmreye",
+   "father",
+   "see MN4",
+   "reader1",
+   "REM 1064B"
+  ],
+  [
+   "presible",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1060"
+  ],
+  [
+   "sdpke",
+   "mother",
+   "Sedeinga",
+   "reader3",
+   "REM 1342"
+  ],
+  [
+   "slhi",
+   "father",
+   "Arminna",
+   "reader1",
+   "REM 1066A"
+  ],
+  [
+   "tekeli",
+   "father",
+   "Debeira West",
+   "reader2",
+   "REM 1160"
+  ],
+  [
+   "tete",
+   "father",
+   "Arminna",
+   "reader1",
+   "REM 1093"
+  ],
+  [
+   "tmetemome",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1033"
+  ],
+  [
+   "yeyitidye",
+   "mother",
+   "not stated in MN6",
+   "reader1",
+   "REM 1063"
+  ],
+  [
+   "yibretey",
+   "father",
+   "not stated in MN6",
+   "reader1",
+   "REM 1022"
+  ]
+ ],
+ "new_both_labels": 0,
+ "overlap_with_original_lists": {
+  "my_mothers": 12,
+  "my_fathers": 14,
+  "orig_mothers": 19,
+  "orig_fathers": 17,
+  "same_mothers": 9,
+  "same_fathers": 9,
+  "orig_only": [
+   "dbonelhmeteyeteriasemiyetedli",
+   "dxeye",
+   "kdikir",
+   "ktoyetd",
+   "ktoyli",
+   "meteseyne",
+   "miyeteli",
+   "mresemeteyewiadomiye",
+   "myeqopresible",
+   "pqdl",
+   "psdlhyetekeli",
+   "sedxnyitokeqoodslipeboliedxliendpo",
+   "tebwewwitni",
+   "wetrrintemhbli",
+   "woswetneyinoqelisowye",
+   "xmtetekdiyetete",
+   "xrwtelipileqemdtni",
+   "yele"
+  ],
+  "mine_only": [
+   "endpo",
+   "hri",
+   "kir",
+   "presible",
+   "sdpke",
+   "slhi",
+   "tekeli",
+   "tete"
+  ]
+ },
+ "A1_R1": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.8035714285714286,
+  "p": 0.0038498075096245186,
+  "testable": true
+ },
+ "A1_R2": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.75,
+  "p": 0.016899155042247888,
+  "testable": true
+ },
+ "A1_original_lists_my_model": {
+  "auc": 0.7337461300309598,
+  "p": 0.007949602519874007
+ },
+ "A2_S1": {
+  "n_mothers": 10,
+  "n_fathers": 13,
+  "auc": 0.8,
+  "p": 0.007499625018749062,
+  "testable": true,
+  "names": [
+   [
+    "aboroy",
+    0
+   ],
+   [
+    "ameroye",
+    0
+   ],
+   [
+    "anqimkse",
+    1
+   ],
+   [
+    "axetkkid",
+    0
+   ],
+   [
+    "boqeke",
+    1
+   ],
+   [
+    "endpo",
+    0
+   ],
+   [
+    "etsible",
+    0
+   ],
+   [
+    "hri",
+    1
+   ],
+   [
+    "ihesito",
+    1
+   ],
+   [
+    "kdiliye",
+    1
+   ],
+   [
+    "kir",
+    1
+   ],
+   [
+    "mesenl",
+    0
+   ],
+   [
+    "mni",
+    0
+   ],
+   [
+    "pesebse",
+    1
+   ],
+   [
+    "piyese",
+    1
+   ],
+   [
+    "pmreye",
+    0
+   ],
+   [
+    "presible",
+    0
+   ],
+   [
+    "sdpke",
+    1
+   ],
+   [
+    "tekeli",
+    0
+   ],
+   [
+    "tete",
+    0
+   ],
+   [
+    "tmetemome",
+    0
+   ],
+   [
+    "yeyitidye",
+    1
+   ],
+   [
+    "yibretey",
+    0
+   ]
+  ]
+ },
+ "A3_S2": {
+  "n_mothers": 9,
+  "n_fathers": 11,
+  "auc": 0.7575757575757576,
+  "p": 0.02854857257137143,
+  "testable": false,
+  "names": [
+   [
+    "aboroy",
+    0
+   ],
+   [
+    "ameroye",
+    0
+   ],
+   [
+    "anqimkse",
+    1
+   ],
+   [
+    "axetkkid",
+    0
+   ],
+   [
+    "boqeke",
+    1
+   ],
+   [
+    "endpo",
+    0
+   ],
+   [
+    "etsible",
+    0
+   ],
+   [
+    "hri",
+    1
+   ],
+   [
+    "ihesito",
+    1
+   ],
+   [
+    "kir",
+    1
+   ],
+   [
+    "mesenl",
+    0
+   ],
+   [
+    "mni",
+    0
+   ],
+   [
+    "pesebse",
+    1
+   ],
+   [
+    "piyese",
+    1
+   ],
+   [
+    "pmreye",
+    0
+   ],
+   [
+    "presible",
+    0
+   ],
+   [
+    "sdpke",
+    1
+   ],
+   [
+    "tete",
+    0
+   ],
+   [
+    "yeyitidye",
+    1
+   ],
+   [
+    "yibretey",
+    0
+   ]
+  ]
+ },
+ "A4_S3": {
+  "n_mothers": 5,
+  "n_fathers": 7,
+  "auc": 0.6285714285714286,
+  "p": 0.25853707314634267,
+  "testable": false,
+  "names": [
+   [
+    "aboroy",
+    0
+   ],
+   [
+    "boqeke",
+    1
+   ],
+   [
+    "endpo",
+    0
+   ],
+   [
+    "etsible",
+    0
+   ],
+   [
+    "hri",
+    1
+   ],
+   [
+    "kir",
+    1
+   ],
+   [
+    "mesenl",
+    0
+   ],
+   [
+    "mni",
+    0
+   ],
+   [
+    "piyese",
+    1
+   ],
+   [
+    "presible",
+    0
+   ],
+   [
+    "sdpke",
+    1
+   ],
+   [
+    "tete",
+    0
+   ]
+  ]
+ },
+ "A5_site": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.8035714285714286,
+  "p": 0.007899605019749012,
+  "testable": true
+ },
+ "A6_reader": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.8035714285714286,
+  "p": 0.002449877506124694,
+  "testable": true
+ },
+ "site_table": {
+  "Arminna": [
+   0,
+   2
+  ],
+  "Debeira West": [
+   0,
+   1
+  ],
+  "Karanog": [
+   1,
+   0
+  ],
+  "Kerma": [
+   1,
+   0
+  ],
+  "Nag Gamus": [
+   2,
+   2
+  ],
+  "Nag Gamus region": [
+   2,
+   2
+  ],
+  "Qustul": [
+   1,
+   0
+  ],
+  "Sedeinga": [
+   1,
+   0
+  ],
+  "not stated in MN6": [
+   3,
+   6
+  ],
+  "see MN4": [
+   1,
+   1
+  ]
+ },
+ "reader_table": {
+  "reader1": [
+   9,
+   13
+  ],
+  "reader2": [
+   1,
+   1
+  ],
+  "reader3": [
+   2,
+   0
+  ]
+ },
+ "A7_same_text": {
+  "texts_with_both": 5,
+  "mother_higher": 5,
+  "mean_difference": 0.23745660960301276,
+  "p": 0.03125
+ },
+ "A8_short_names": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.8035714285714286,
+  "p": 0.0036998150092495377,
+  "testable": true
+ },
+ "A9_repaired_S1": {
+  "n_mothers": 12,
+  "n_fathers": 14,
+  "auc": 0.6904761904761905,
+  "p": 0.053697315134243286,
+  "testable": true
+ },
+ "A9_repaired_site": {
+  "n_mothers": 14,
+  "n_fathers": 15,
+  "auc": 0.7142857142857143,
+  "p": 0.06664666766661667,
+  "testable": true
+ },
+ "repaired_reg_rule": {
+  "n_mothers": 14,
+  "n_fathers": 15,
+  "auc": 0.7142857142857143,
+  "p": 0.025798710064496775,
+  "testable": true
+ },
+ "descriptive": {
+  "auc_length_alone_longer_is_mother": 0.49702380952380953,
+  "auc_ends_in_ye_alone": 0.5952380952380952,
+  "mean_length_mothers": 6.166666666666667,
+  "mean_length_fathers": 6.214285714285714,
+  "auc_without_ye_end_features": 0.8035714285714286,
+  "auc_names_not_ending_ye": 0.7916666666666666
+ },
+ "scores": [
+  [
+   "kdiliye",
+   1,
+   0.962
+  ],
+  [
+   "arbrye",
+   1,
+   0.883
+  ],
+  [
+   "piyese",
+   1,
+   0.851
+  ],
+  [
+   "yeyitidye",
+   1,
+   0.851
+  ],
+  [
+   "pesebse",
+   1,
+   0.822
+  ],
+  [
+   "boqeke",
+   1,
+   0.711
+  ],
+  [
+   "aboroy",
+   0,
+   0.656
+  ],
+  [
+   "anqimkse",
+   1,
+   0.617
+  ],
+  [
+   "ameroye",
+   0,
+   0.593
+  ],
+  [
+   "endpo",
+   0,
+   0.593
+  ],
+  [
+   "sdpke",
+   1,
+   0.583
+  ],
+  [
+   "pmreye",
+   0,
+   0.552
+  ],
+  [
+   "ihesito",
+   1,
+   0.551
+  ],
+  [
+   "etsible",
+   0,
+   0.532
+  ],
+  [
+   "tekeli",
+   0,
+   0.479
+  ],
+  [
+   "ameteye",
+   1,
+   0.469
+  ],
+  [
+   "mesenl",
+   0,
+   0.441
+  ],
+  [
+   "hri",
+   1,
+   0.415
+  ],
+  [
+   "axetkkid",
+   0,
+   0.377
+  ],
+  [
+   "tete",
+   0,
+   0.37
+  ],
+  [
+   "presible",
+   0,
+   0.35
+  ],
+  [
+   "mni",
+   0,
+   0.311
+  ],
+  [
+   "slhi",
+   0,
+   0.243
+  ],
+  [
+   "kir",
+   1,
+   0.178
+  ],
+  [
+   "yibretey",
+   0,
+   0.154
+  ],
+  [
+   "tmetemome",
+   0,
+   0.114
+  ]
+ ],
+ "spot_check_sample": [
+  [
+   "tekeli",
+   "REM 1160",
+   "MN22 p.23 (pdf page 11)"
+  ],
+  [
+   "pmreye",
+   "REM 1064B",
+   "MN6 p.33 (pdf page 37)"
+  ],
+  [
+   "piyese",
+   "REM 1073",
+   "MN6 p.39 (pdf page 43)"
+  ],
+  [
+   "yibretey",
+   "REM 1022",
+   "MN6 p.12 (pdf page 15)"
+  ],
+  [
+   "ameteye",
+   "REM 1069",
+   "MN6 p.38 (pdf page 42)"
+  ],
+  [
+   "yeyitidye",
+   "REM 1063",
+   "MN6 p.31-32 (pdf page 35-36)"
+  ],
+  [
+   "anqimkse",
+   "REM 1154",
+   "MN21 p.7 (pdf page 6); second reading p.17 (pdf page 16)"
+  ],
+  [
+   "sdpke",
+   "REM 1342",
+   "MN28 pp.59-60 (pdf pages 67-68)"
+  ]
+ ],
+ "tests_run": 11
+}

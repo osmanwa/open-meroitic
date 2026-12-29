@@ -8986,7 +8986,7 @@
     <node id="claim:C14">
       <data key="d0">claim</data>
       <data key="d1">*henese* (REM 1333, line 21) is another spelling of *anese* 'donkey'.</data>
-      <data key="d5">D</data>
+      <data key="d5">E</data>
     </node>
     <node id="claim:X01">
       <data key="d0">claim</data>
@@ -33833,12 +33833,12 @@
     </edge>
     <edge source="claim:C14" target="DATA:REM 1333 in Carrier 2001" id="0">
       <data key="d8">depends on</data>
-      <data key="d9">D</data>
+      <data key="d9">E</data>
       <data key="d10">src/validation/round3.py</data>
     </edge>
     <edge source="claim:C14" target="DATA:published meaning of anese in Rilly 2020" id="0">
       <data key="d8">depends on</data>
-      <data key="d9">D</data>
+      <data key="d9">E</data>
       <data key="d10">src/validation/round3.py</data>
     </edge>
     <edge source="claim:X01" target="DATA:ASJP word lists" id="0">

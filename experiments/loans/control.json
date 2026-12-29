@@ -1,0 +1,1441 @@
+{
+ "seed": 20261223,
+ "shuffles": 10000,
+ "lists": {
+  "demotic": {
+   "list": "demotic",
+   "entries": 3609,
+   "distinct_forms": 2529,
+   "loans": [
+    {
+     "meroitic": "ant",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "d4068",
+     "donor_form": "ḥm-nṯr",
+     "meroitic_symbols": "nt",
+     "donor_symbols": "HmnTr",
+     "score": 0.45,
+     "better": 421,
+     "tied": 29,
+     "rank_pessimistic": 450,
+     "rank_mid": 436.0,
+     "n_train": 17,
+     "top5": [
+      [
+       "d1",
+       "15.nt",
+       0.0
+      ],
+      [
+       "dm245",
+       "ꜣnṱ",
+       0.0
+      ],
+      [
+       "d3298",
+       "nt(.ṱ)",
+       0.0
+      ],
+      [
+       "dm7618",
+       "ꜣnty",
+       0.0
+      ],
+      [
+       "dm1395",
+       "ꜥnṱ",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "apote",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "d1325",
+     "donor_form": "wp(y)ṱ",
+     "meroitic_symbols": "pt",
+     "donor_symbols": "wpt",
+     "score": 0.0833,
+     "better": 6,
+     "tied": 12,
+     "rank_pessimistic": 18,
+     "rank_mid": 12.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d472",
+       "ꞽpd",
+       0.0
+      ],
+      [
+       "d2178",
+       "pd",
+       0.0
+      ],
+      [
+       "d2179",
+       "pd",
+       0.0
+      ],
+      [
+       "d473",
+       "ꞽpt",
+       0.0
+      ],
+      [
+       "d1954",
+       "Pyt",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "pelmos",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "d2517",
+     "donor_form": "mr-mšꜥ",
+     "meroitic_symbols": "plms",
+     "donor_symbols": "mrmSO",
+     "score": 0.4375,
+     "better": 97,
+     "tied": 19,
+     "rank_pessimistic": 116,
+     "rank_mid": 107.0,
+     "n_train": 16,
+     "top5": [
+      [
+       "dm7191",
+       "pr-ms",
+       0.125
+      ],
+      [
+       "dm3525",
+       "Ptlwmys",
+       0.208
+      ],
+      [
+       "d3490",
+       "rms",
+       0.25
+      ],
+      [
+       "dm7137",
+       "Pa-h̭y-msn",
+       0.3
+      ],
+      [
+       "dm244",
+       "ꞽry-mšꜥ",
+       0.312
+      ]
+     ]
+    },
+    {
+     "meroitic": "perite",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "d3599",
+     "donor_form": "rd",
+     "meroitic_symbols": "prt",
+     "donor_symbols": "rd",
+     "score": 0.4167,
+     "better": 396,
+     "tied": 197,
+     "rank_pessimistic": 593,
+     "rank_mid": 495.0,
+     "n_train": 17,
+     "top5": [
+      [
+       "dm6959",
+       "prty",
+       0.0
+      ],
+      [
+       "d2562",
+       "mrṱ(.t)",
+       0.083
+      ],
+      [
+       "d2534",
+       "mrṱ",
+       0.083
+      ],
+      [
+       "d2561",
+       "mrṱ",
+       0.083
+      ],
+      [
+       "d2563",
+       "mrṱ(.t)",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "tewiseti",
+     "kind": "noun",
+     "status": "settled",
+     "donor_id": "d1539",
+     "donor_form": "wšd(e.t)",
+     "meroitic_symbols": "twst",
+     "donor_symbols": "wSd",
+     "score": 0.3125,
+     "better": 24,
+     "tied": 8,
+     "rank_pessimistic": 32,
+     "rank_mid": 28.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d7156",
+       "twt(w)",
+       0.125
+      ],
+      [
+       "d7155",
+       "twtw",
+       0.188
+      ],
+      [
+       "d1570",
+       "wtwt",
+       0.188
+      ],
+      [
+       "d7167",
+       "Twtw",
+       0.188
+      ],
+      [
+       "d7168",
+       "twtw.t",
+       0.188
+      ]
+     ]
+    },
+    {
+     "meroitic": "ssor",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "d5554",
+     "donor_form": "sẖ",
+     "meroitic_symbols": "ssr",
+     "donor_symbols": "sh",
+     "score": 0.5,
+     "better": 215,
+     "tied": 454,
+     "rank_pessimistic": 669,
+     "rank_mid": 442.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d5617",
+       "sšr",
+       0.0
+      ],
+      [
+       "dm7201",
+       "sꜣ-Wsꞽr",
+       0.062
+      ],
+      [
+       "d5864",
+       "šꜥš",
+       0.167
+      ],
+      [
+       "dm7920",
+       "šꜥš",
+       0.167
+      ],
+      [
+       "dm4353",
+       "šs",
+       0.167
+      ]
+     ]
+    },
+    {
+     "meroitic": "nbr",
+     "kind": "noun",
+     "status": "settled",
+     "donor_id": "d3106",
+     "donor_form": "nb",
+     "meroitic_symbols": "nbr",
+     "donor_symbols": "nb",
+     "score": 0.3333,
+     "better": 40,
+     "tied": 47,
+     "rank_pessimistic": 87,
+     "rank_mid": 64.0,
+     "n_train": 17,
+     "top5": [
+      [
+       "dm3275",
+       "nfr",
+       0.167
+      ],
+      [
+       "d3156",
+       "nfr",
+       0.167
+      ],
+      [
+       "d3162",
+       "nfr.w",
+       0.167
+      ],
+      [
+       "dm3276",
+       "nfr",
+       0.167
+      ],
+      [
+       "dm8062",
+       "nfr",
+       0.167
+      ]
+     ]
+    },
+    {
+     "meroitic": "peseto",
+     "kind": "title",
+     "status": "probable",
+     "donor_id": "dm530",
+     "donor_form": "sꜣ-nsw",
+     "meroitic_symbols": "pst",
+     "donor_symbols": "sAnsw",
+     "score": 0.5,
+     "better": 943,
+     "tied": 734,
+     "rank_pessimistic": 1677,
+     "rank_mid": 1310.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "dm2181",
+       "psṱ",
+       0.0
+      ],
+      [
+       "d1328",
+       "wp-st",
+       0.062
+      ],
+      [
+       "d2693",
+       "msd(y)",
+       0.083
+      ],
+      [
+       "d2710",
+       "mšd(e)(y)",
+       0.083
+      ],
+      [
+       "dm1373",
+       "Ꜣmsṱ",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "plsn",
+     "kind": "title",
+     "status": "probable",
+     "donor_id": "d2527",
+     "donor_form": "mr-šn",
+     "meroitic_symbols": "plsn",
+     "donor_symbols": "mrSn",
+     "score": 0.4375,
+     "better": 88,
+     "tied": 39,
+     "rank_pessimistic": 127,
+     "rank_mid": 108.0,
+     "n_train": 16,
+     "top5": [
+      [
+       "d2061",
+       "Pr-swn",
+       0.15
+      ],
+      [
+       "d3577",
+       "Rsn(.t)",
+       0.25
+      ],
+      [
+       "dm5468",
+       "Pr-smn-mꜣꜥ.t",
+       0.25
+      ],
+      [
+       "d3628",
+       "lyn",
+       0.25
+      ],
+      [
+       "dm7350",
+       "pr-šs-nsw",
+       0.286
+      ]
+     ]
+    },
+    {
+     "meroitic": "amni",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "d505",
+     "donor_form": "Ꞽmn",
+     "meroitic_symbols": "mn",
+     "donor_symbols": "Imn",
+     "score": 0.0,
+     "better": 0,
+     "tied": 20,
+     "rank_pessimistic": 20,
+     "rank_mid": 10.5,
+     "n_train": 16,
+     "top5": [
+      [
+       "d2422",
+       "mn",
+       0.0
+      ],
+      [
+       "d505",
+       "Ꞽmn",
+       0.0
+      ],
+      [
+       "d2420",
+       "mn",
+       0.0
+      ],
+      [
+       "dm3102",
+       "Ꜣmn",
+       0.0
+      ],
+      [
+       "d2421",
+       "Mn",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "ar",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "d4151",
+     "donor_form": "Ḥr",
+     "meroitic_symbols": "r",
+     "donor_symbols": "Hr",
+     "score": 0.25,
+     "better": 49,
+     "tied": 86,
+     "rank_pessimistic": 135,
+     "rank_mid": 92.5,
+     "n_train": 16,
+     "top5": [
+      [
+       "d3408",
+       "rꜣ",
+       0.0
+      ],
+      [
+       "d3423",
+       "ry.t",
+       0.0
+      ],
+      [
+       "d592",
+       "ꞽr",
+       0.0
+      ],
+      [
+       "d632",
+       "ꞽry",
+       0.0
+      ],
+      [
+       "d3436",
+       "rꜥ",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "asori",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "d1502",
+     "donor_form": "Wsꞽr",
+     "meroitic_symbols": "sr",
+     "donor_symbols": "wsIr",
+     "score": 0.0833,
+     "better": 12,
+     "tied": 12,
+     "rank_pessimistic": 24,
+     "rank_mid": 18.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d6091",
+       "šr",
+       0.0
+      ],
+      [
+       "d6093",
+       "šr(e).t",
+       0.0
+      ],
+      [
+       "d5378",
+       "sr(e)",
+       0.0
+      ],
+      [
+       "d5859",
+       "šꜥr",
+       0.0
+      ],
+      [
+       "d5381",
+       "sr(e)",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "wos",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "d209",
+     "donor_form": "Ꜣs.t",
+     "meroitic_symbols": "ws",
+     "donor_symbols": "As",
+     "score": 0.5,
+     "better": 387,
+     "tied": 437,
+     "rank_pessimistic": 824,
+     "rank_mid": 606.0,
+     "n_train": 17,
+     "top5": [
+      [
+       "d1524",
+       "wš",
+       0.0
+      ],
+      [
+       "d1526",
+       "wš(e)",
+       0.0
+      ],
+      [
+       "d1212",
+       "Wꜣs.t",
+       0.0
+      ],
+      [
+       "dm4346",
+       "ꜥwš",
+       0.0
+      ],
+      [
+       "d1506",
+       "ws",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "atri",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "d3916",
+     "donor_form": "Ḥ.t-ḥr",
+     "meroitic_symbols": "tr",
+     "donor_symbols": "HtHr",
+     "score": 0.25,
+     "better": 54,
+     "tied": 122,
+     "rank_pessimistic": 176,
+     "rank_mid": 115.5,
+     "n_train": 16,
+     "top5": [
+      [
+       "d7351",
+       "tr(e)(.t)",
+       0.0
+      ],
+      [
+       "d7357",
+       "Try",
+       0.0
+      ],
+      [
+       "d9115",
+       "tr",
+       0.0
+      ],
+      [
+       "d7148",
+       "twrꜣ(.t)",
+       0.083
+      ],
+      [
+       "d628",
+       "ꞽr.t-Rꜥ",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "pilqe",
+     "kind": "place",
+     "status": "settled",
+     "donor_id": "dm1182",
+     "donor_form": "Pylq",
+     "meroitic_symbols": "plq",
+     "donor_symbols": "pylq",
+     "score": 0.0,
+     "better": 0,
+     "tied": 1,
+     "rank_pessimistic": 1,
+     "rank_mid": 1.0,
+     "n_train": 17,
+     "top5": [
+      [
+       "dm1182",
+       "Pylq",
+       0.0
+      ],
+      [
+       "d1997",
+       "Pr-ꞽw-lq",
+       0.15
+      ],
+      [
+       "d1045",
+       "ꜥrqy",
+       0.167
+      ],
+      [
+       "d1043",
+       "ꜥrq",
+       0.167
+      ],
+      [
+       "d3698",
+       "lq",
+       0.167
+      ]
+     ]
+    },
+    {
+     "meroitic": "mt",
+     "kind": "god",
+     "status": "probable",
+     "donor_id": "d2379",
+     "donor_form": "Mw.t",
+     "meroitic_symbols": "mt",
+     "donor_symbols": "mw",
+     "score": 0.25,
+     "better": 76,
+     "tied": 66,
+     "rank_pessimistic": 142,
+     "rank_mid": 109.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d2753",
+       "md(.t)",
+       0.0
+      ],
+      [
+       "d2354",
+       "myt",
+       0.0
+      ],
+      [
+       "d2765",
+       "md",
+       0.0
+      ],
+      [
+       "d2767",
+       "Mdy",
+       0.0
+      ],
+      [
+       "d2371",
+       "mꜥte(.t)",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "xs",
+     "kind": "god",
+     "status": "probable",
+     "donor_id": "d4532",
+     "donor_form": "Ḫnsw",
+     "meroitic_symbols": "xs",
+     "donor_symbols": "xnsw",
+     "score": 0.3125,
+     "better": 49,
+     "tied": 8,
+     "rank_pessimistic": 57,
+     "rank_mid": 53.5,
+     "n_train": 17,
+     "top5": [
+      [
+       "d4404",
+       "ḫꜣs.t",
+       0.0
+      ],
+      [
+       "d4602",
+       "ḫs",
+       0.0
+      ],
+      [
+       "dm218",
+       "ḫsy",
+       0.0
+      ],
+      [
+       "dm3103",
+       "ḫrs",
+       0.083
+      ],
+      [
+       "d4576",
+       "ḫrš",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "amnp",
+     "kind": "god",
+     "status": "probable",
+     "donor_id": "d508",
+     "donor_form": "Ꞽmn-ꞽpy",
+     "meroitic_symbols": "mnp",
+     "donor_symbols": "ImnIpy",
+     "score": 0.0,
+     "better": 0,
+     "tied": 1,
+     "rank_pessimistic": 1,
+     "rank_mid": 1.0,
+     "n_train": 16,
+     "top5": [
+      [
+       "d508",
+       "Ꞽmn-ꞽpy",
+       0.0
+      ],
+      [
+       "d2422",
+       "mn",
+       0.167
+      ],
+      [
+       "d505",
+       "Ꞽmn",
+       0.167
+      ],
+      [
+       "d2420",
+       "mn",
+       0.167
+      ],
+      [
+       "dm3102",
+       "Ꜣmn",
+       0.167
+      ]
+     ]
+    }
+   ],
+   "n": {
+    "all": 18,
+    "words": 9
+   },
+   "T": {
+    "all": 1.7991949799163907,
+    "words": 2.168687152076804
+   },
+   "top10": {
+    "all": 2,
+    "words": 0
+   },
+   "median_rank_pessimistic": {
+    "all": 121.5,
+    "words": 127.0
+   },
+   "median_true_score": 0.3125,
+   "p": {
+    "all": 9.999000099990002e-05,
+    "words": 9.999000099990002e-05
+   },
+   "null_T_mean": {
+    "all": 3.174111119382302,
+    "words": 3.1684602227587026
+   },
+   "null_top10_mean": {
+    "all": 0.0242,
+    "words": 0.0095
+   },
+   "p_top10": {
+    "all": 0.00019998000199980003,
+    "words": 1.0
+   },
+   "all_rules_known": {
+    "T": {
+     "all": 1.1547363193753828,
+     "words": 1.2348562674505046
+    },
+    "top10": {
+     "all": 6,
+     "words": 3
+    },
+    "median_rank_pessimistic": {
+     "all": 22.0,
+     "words": 18.0
+    }
+   },
+   "disputed": [
+    {
+     "meroitic": "xrpxe",
+     "donor_id": "d4568",
+     "donor_form": "ḫrp",
+     "score": 0.25,
+     "rank_pessimistic": 6,
+     "entries": 3609
+    },
+    {
+     "meroitic": "yed",
+     "donor_id": "d4309",
+     "donor_form": "ḥḏ",
+     "score": 0.5,
+     "rank_pessimistic": 651,
+     "entries": 3609
+    },
+    {
+     "meroitic": "wte",
+     "donor_id": "d1607",
+     "donor_form": "wḏꜣ(.t)",
+     "score": 0.25,
+     "rank_pessimistic": 130,
+     "entries": 3609
+    },
+    {
+     "meroitic": "amero",
+     "donor_id": "d970",
+     "donor_form": "ꜥmr",
+     "score": 0.0,
+     "rank_pessimistic": 14,
+     "entries": 3609
+    }
+   ],
+   "pass_signal": true,
+   "pass_top10": false,
+   "pass": false
+  },
+  "coptic": {
+   "list": "coptic",
+   "entries": 7971,
+   "distinct_forms": 6404,
+   "loans": [
+    {
+     "meroitic": "ant",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "C6716",
+     "donor_form": "ϩⲟⲛⲧ",
+     "meroitic_symbols": "ant",
+     "donor_symbols": "Hont",
+     "score": 0.125,
+     "better": 6,
+     "tied": 5,
+     "rank_pessimistic": 11,
+     "rank_mid": 9.0,
+     "n_train": 11,
+     "top5": [
+      [
+       "C8306",
+       "ⲁⲛⲧⲓ",
+       0.062
+      ],
+      [
+       "C8307",
+       "ⲁⲛⲧⲓ",
+       0.062
+      ],
+      [
+       "C681",
+       "ⲉⲛⲧ-",
+       0.083
+      ],
+      [
+       "C5078",
+       "ⲟⲩⲛⲧ",
+       0.083
+      ],
+      [
+       "C5502",
+       "ⲱⲛⲧ",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "pelmos",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "C1669",
+     "donor_form": "ⲗⲉⲙⲏⲏϣⲉ",
+     "meroitic_symbols": "pelmos",
+     "donor_symbols": "lemeeSe",
+     "score": 0.2857,
+     "better": 65,
+     "tied": 6,
+     "rank_pessimistic": 71,
+     "rank_mid": 68.5,
+     "n_train": 10,
+     "top5": [
+      [
+       "C10232",
+       "ⲡⲟⲗⲉⲙⲟⲥ",
+       0.071
+      ],
+      [
+       "C10230",
+       "ⲡⲟⲗⲉⲙⲓⲟⲥ",
+       0.094
+      ],
+      [
+       "C10124",
+       "ⲡⲉⲗⲙⲁ",
+       0.125
+      ],
+      [
+       "C2884",
+       "ⲡⲉⲣⲙⲟⲩ",
+       0.167
+      ],
+      [
+       "C11086",
+       "ϩⲉⲗⲙⲓⲥ",
+       0.167
+      ]
+     ]
+    },
+    {
+     "meroitic": "perite",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "C3177",
+     "donor_form": "ⲣⲏⲧ",
+     "meroitic_symbols": "perite",
+     "donor_symbols": "ret",
+     "score": 0.1667,
+     "better": 25,
+     "tied": 34,
+     "rank_pessimistic": 59,
+     "rank_mid": 42.5,
+     "n_train": 11,
+     "top5": [
+      [
+       "C708",
+       "ⲉⲣⲱⲧⲉ",
+       0.083
+      ],
+      [
+       "C709",
+       "ⲉⲣⲱⲧⲉ",
+       0.083
+      ],
+      [
+       "C10118",
+       "ⲡⲉⲓⲑⲉ",
+       0.083
+      ],
+      [
+       "C10119",
+       "ⲡⲉⲓⲑⲉ",
+       0.083
+      ],
+      [
+       "C10371",
+       "ⲡⲣⲱⲧⲏ",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "tewiseti",
+     "kind": "noun",
+     "status": "settled",
+     "donor_id": "C5285",
+     "donor_form": "ⲟⲩⲱϣⲧ",
+     "meroitic_symbols": "tewiseti",
+     "donor_symbols": "UoSt",
+     "score": 0.25,
+     "better": 13,
+     "tied": 40,
+     "rank_pessimistic": 53,
+     "rank_mid": 33.5,
+     "n_train": 11,
+     "top5": [
+      [
+       "C4690",
+       "ⲧⲉⲩⲧⲉ",
+       0.156
+      ],
+      [
+       "C818",
+       "ⲑⲟⲩⲑⲟⲩ",
+       0.188
+      ],
+      [
+       "C4595",
+       "ϯϯ",
+       0.188
+      ],
+      [
+       "C4596",
+       "ϯϯ",
+       0.188
+      ],
+      [
+       "C4691",
+       "ⲧⲟⲩⲱⲧ",
+       0.188
+      ]
+     ]
+    },
+    {
+     "meroitic": "ssor",
+     "kind": "title",
+     "status": "settled",
+     "donor_id": "C3981",
+     "donor_form": "ⲥⲁϩ",
+     "meroitic_symbols": "ssor",
+     "donor_symbols": "saH",
+     "score": 0.5,
+     "better": 1143,
+     "tied": 948,
+     "rank_pessimistic": 2091,
+     "rank_mid": 1617.5,
+     "n_train": 11,
+     "top5": [
+      [
+       "C3753",
+       "ⲥⲟⲩⲥⲟⲩ",
+       0.188
+      ],
+      [
+       "C3754",
+       "ⲥⲟⲩⲥⲟⲩ",
+       0.188
+      ],
+      [
+       "C6079",
+       "ϣⲥⲟⲟⲩ",
+       0.188
+      ],
+      [
+       "C6161",
+       "ϣⲟⲩϣⲟⲩ",
+       0.188
+      ],
+      [
+       "C6162",
+       "ϣⲟⲩϣⲟⲩ",
+       0.188
+      ]
+     ]
+    },
+    {
+     "meroitic": "nbr",
+     "kind": "noun",
+     "status": "settled",
+     "donor_id": "C2427",
+     "donor_form": "ⲛⲟⲩⲃ",
+     "meroitic_symbols": "nbr",
+     "donor_symbols": "nUb",
+     "score": 0.4167,
+     "better": 170,
+     "tied": 34,
+     "rank_pessimistic": 204,
+     "rank_mid": 187.5,
+     "n_train": 11,
+     "top5": [
+      [
+       "C2440",
+       "ⲛⲟⲃⲣⲟⲩ",
+       0.1
+      ],
+      [
+       "C2632",
+       "*ⲛⲟⲩϥⲣ",
+       0.188
+      ],
+      [
+       "C2508",
+       "ⲛⲁⲡⲣⲉ",
+       0.2
+      ],
+      [
+       "C2633",
+       "ⲛⲟϥⲣⲉ",
+       0.2
+      ],
+      [
+       "C2660",
+       "ⲛⲉϩⲃⲏⲗ",
+       0.208
+      ]
+     ]
+    },
+    {
+     "meroitic": "plsn",
+     "kind": "title",
+     "status": "probable",
+     "donor_id": "C1725",
+     "donor_form": "ⲗⲁϣⲁⲛⲉ",
+     "meroitic_symbols": "plsn",
+     "donor_symbols": "laSane",
+     "score": 0.25,
+     "better": 12,
+     "tied": 14,
+     "rank_pessimistic": 26,
+     "rank_mid": 19.5,
+     "n_train": 10,
+     "top5": [
+      [
+       "C10145",
+       "ⲡⲉⲣⲓⲥⲟⲛ",
+       0.179
+      ],
+      [
+       "C10173",
+       "ⲡⲓⲣⲁⲍⲓⲛ",
+       0.179
+      ],
+      [
+       "C10204",
+       "ⲡⲗⲏⲛ",
+       0.188
+      ],
+      [
+       "C9988",
+       "ⲡⲁⲗⲓⲛ",
+       0.2
+      ],
+      [
+       "C9989",
+       "ⲡⲁⲗⲓⲛ",
+       0.2
+      ]
+     ]
+    },
+    {
+     "meroitic": "amni",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "C100",
+     "donor_form": "ⲁⲙⲟⲩⲛ",
+     "meroitic_symbols": "amni",
+     "donor_symbols": "amUn",
+     "score": 0.125,
+     "better": 4,
+     "tied": 7,
+     "rank_pessimistic": 11,
+     "rank_mid": 8.0,
+     "n_train": 11,
+     "top5": [
+      [
+       "C91",
+       "ⲁⲙⲟⲛⲓ",
+       0.05
+      ],
+      [
+       "C90",
+       "ⲁⲙⲛⲁ",
+       0.062
+      ],
+      [
+       "C11210",
+       "ϩⲩⲙⲛⲓ",
+       0.1
+      ],
+      [
+       "C6638",
+       "ϩⲁⲙⲁⲛⲉⲓ",
+       0.107
+      ],
+      [
+       "C89",
+       "ⲁⲙⲓⲛ",
+       0.125
+      ]
+     ]
+    },
+    {
+     "meroitic": "ar",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "C6761",
+     "donor_form": "ϩⲱⲣ",
+     "meroitic_symbols": "ar",
+     "donor_symbols": "Hor",
+     "score": 0.25,
+     "better": 35,
+     "tied": 72,
+     "rank_pessimistic": 107,
+     "rank_mid": 71.5,
+     "n_train": 10,
+     "top5": [
+      [
+       "C182",
+       "ⲁⲣⲁ",
+       0.083
+      ],
+      [
+       "C183",
+       "ⲁⲣⲁ",
+       0.083
+      ],
+      [
+       "C184",
+       "ⲁⲣⲁ",
+       0.083
+      ],
+      [
+       "C185",
+       "ⲁⲣⲉ",
+       0.083
+      ],
+      [
+       "C186",
+       "ⲁⲣⲉ",
+       0.083
+      ]
+     ]
+    },
+    {
+     "meroitic": "asori",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "C5161",
+     "donor_form": "ⲟⲩⲥⲓⲣⲉ",
+     "meroitic_symbols": "asori",
+     "donor_symbols": "Usire",
+     "score": 0.15,
+     "better": 11,
+     "tied": 35,
+     "rank_pessimistic": 46,
+     "rank_mid": 29.0,
+     "n_train": 11,
+     "top5": [
+      [
+       "C263",
+       "ⲁϣⲓⲣⲓ",
+       0.05
+      ],
+      [
+       "C224",
+       "ⲁⲥⲟⲩⲗⲓ",
+       0.1
+      ],
+      [
+       "C226",
+       "ⲁⲥⲏⲣ",
+       0.1
+      ],
+      [
+       "C227",
+       "ⲁⲥⲟⲩⲓ",
+       0.1
+      ],
+      [
+       "C262",
+       "ⲁϣⲓⲣⲁ",
+       0.1
+      ]
+     ]
+    },
+    {
+     "meroitic": "wos",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "C799",
+     "donor_form": "ⲏⲥⲉ",
+     "meroitic_symbols": "wos",
+     "donor_symbols": "ese",
+     "score": 0.5,
+     "better": 1323,
+     "tied": 1013,
+     "rank_pessimistic": 2336,
+     "rank_mid": 1830.0,
+     "n_train": 11,
+     "top5": [
+      [
+       "C5158",
+       "ⲟⲩⲟⲥ",
+       0.0
+      ],
+      [
+       "C5159",
+       "ⲟⲩⲱⲥ",
+       0.0
+      ],
+      [
+       "C5257",
+       "ⲟⲩⲱϣ",
+       0.0
+      ],
+      [
+       "C5258",
+       "ⲟⲩⲱϣ",
+       0.0
+      ],
+      [
+       "C5263",
+       "ⲟⲩⲱϣ",
+       0.0
+      ]
+     ]
+    },
+    {
+     "meroitic": "atri",
+     "kind": "god",
+     "status": "settled",
+     "donor_id": "C6955",
+     "donor_form": "ϩⲁⲑⲱⲣ",
+     "meroitic_symbols": "atri",
+     "donor_symbols": "Hator",
+     "score": 0.2,
+     "better": 45,
+     "tied": 9,
+     "rank_pessimistic": 54,
+     "rank_mid": 50.0,
+     "n_train": 10,
+     "top5": [
+      [
+       "C743",
+       "ⲉⲧⲣⲉ-",
+       0.125
+      ],
+      [
+       "C744",
+       "ⲉⲧⲣⲉ",
+       0.125
+      ],
+      [
+       "C4432",
+       "ⲧⲣⲉ-",
+       0.125
+      ],
+      [
+       "C4433",
+       "ⲧⲣⲉ-",
+       0.125
+      ],
+      [
+       "C4434",
+       "ⲧⲣⲉ",
+       0.125
+      ]
+     ]
+    }
+   ],
+   "n": {
+    "all": 12,
+    "words": 7
+   },
+   "T": {
+    "all": 1.8247051759620276,
+    "words": 1.8164638558265571
+   },
+   "top10": {
+    "all": 0,
+    "words": 0
+   },
+   "median_rank_pessimistic": {
+    "all": 56.5,
+    "words": 59.0
+   },
+   "median_true_score": 0.25,
+   "p": {
+    "all": 9.999000099990002e-05,
+    "words": 9.999000099990002e-05
+   },
+   "null_T_mean": {
+    "all": 3.48315798079972,
+    "words": 3.4364699907292358
+   },
+   "null_top10_mean": {
+    "all": 0.0212,
+    "words": 0.007
+   },
+   "p_top10": {
+    "all": 1.0,
+    "words": 1.0
+   },
+   "all_rules_known": {
+    "T": {
+     "all": 1.3380939640588683,
+     "words": 1.2093513825929982
+    },
+    "top10": {
+     "all": 1,
+     "words": 1
+    },
+    "median_rank_pessimistic": {
+     "all": 24.0,
+     "words": 21.0
+    }
+   },
+   "disputed": [
+    {
+     "meroitic": "qelile",
+     "donor_id": "C1154",
+     "donor_form": "ⲕⲗⲁⲗ",
+     "score": 0.2083,
+     "rank_pessimistic": 19,
+     "entries": 7971
+    },
+    {
+     "meroitic": "yed",
+     "donor_id": "C6864",
+     "donor_form": "ϩⲁⲧ",
+     "score": 0.4167,
+     "rank_pessimistic": 282,
+     "entries": 7971
+    },
+    {
+     "meroitic": "yer",
+     "donor_id": "C944",
+     "donor_form": "ⲉⲓⲟⲟⲣ",
+     "score": 0.2,
+     "rank_pessimistic": 27,
+     "entries": 7971
+    }
+   ],
+   "pass_signal": true,
+   "pass_top10": false,
+   "pass": false
+  }
+ },
+ "control_passed": []
+}

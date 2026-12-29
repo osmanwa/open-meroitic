@@ -36,4 +36,4 @@ So *psi-h-te* is *psi-h-(k)-te*. Schenkel made this argument in 1973 and Hintze 
 
 ## Word endings found without help
 
-Morfessor, given only the word list, finds 65% of known stem boundaries. The endings it proposes are nearly all in Rilly already. It suggests no new one that stands up.
+Morfessor, given only the word list, finds 67% of known stem boundaries. The endings it proposes are nearly all in Rilly already. It suggests no new one that stands up.

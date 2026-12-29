@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-29",
+ "prereg": [
+  "prereg/2026-12-29_slots.md",
+  "prereg/2026-12-29_slots_2.md"
+ ],
+ "task7": {
+  "dev_texts": 296,
+  "candidate_frames": 292,
+  "listed_slots": 95,
+  "testable_slots": 36,
+  "fixed_neighbours": 34
+ },
+ "task8": {
+  "control": {
+   "kind": {
+    "pairs": 305,
+    "hits": 134,
+    "accuracy": 0.43934426229508194,
+    "null_mean_accuracy": 0.264327868852459,
+    "p": 0.0009998000399920016,
+    "baseline_label": "title",
+    "baseline_accuracy": 0.3344262295081967
+   },
+   "field": {
+    "pairs": 305,
+    "hits": 75,
+    "accuracy": 0.2459016393442623,
+    "null_mean_accuracy": 0.11818950819672132,
+    "p": 0.0015996800639872025,
+    "baseline_label": "state or court office",
+    "baseline_accuracy": 0.17704918032786884
+   }
+  },
+  "control_slots_passing_holm": {
+   "kind": [
+    "AFTER:BEGOTTEN",
+    "AFTER:BORN",
+    "AFTER:RELATIVE",
+    "BEFORE:amnp"
+   ],
+   "field": [
+    "BEFORE:amnp"
+   ]
+  },
+  "heldout_strict": {
+   "kind": {
+    "strict_hits": 22,
+    "strict_pairs": 60,
+    "strict_accuracy": 0.36666666666666664,
+    "strict_null_mean": 17.0744,
+    "strict_p": 0.08678264347130574,
+    "strict_p_holm": 0.17356528694261147
+   },
+   "field": {
+    "strict_hits": 10,
+    "strict_pairs": 60,
+    "strict_accuracy": 0.16666666666666666,
+    "strict_null_mean": 8.8152,
+    "strict_p": 0.39212157568486306,
+    "strict_p_holm": 0.39212157568486306
+   }
+  },
+  "heldout_slots_with_3_or_more_established_words": 24,
+  "heldout_slots_passing_holm": {
+   "kind": [
+    "AFTER:BORN",
+    "AFTER:RELATIVE"
+   ],
+   "field": []
+  },
+  "slots_passing_control_and_heldout_kind": [
+   "AFTER:BORN",
+   "AFTER:RELATIVE"
+  ],
+  "method_passes_kind": false,
+  "method_passes_field": false,
+  "candidates": [],
+  "tests_run": {
+   "control_pooled": 2,
+   "control_per_slot": 72,
+   "heldout_strict": 2,
+   "heldout_per_slot": 48
+  }
+ },
+ "task9": {
+  "dev_documents": 34,
+  "documents_with_a_number": 25,
+  "entries_word_before_number": 59,
+  "different_words_before_a_number": 53,
+  "unknown": 45,
+  "damaged_or_number": 2,
+  "published_nouns": [
+   [
+    "asr",
+    "meat, animal",
+    "food and offering"
+   ],
+   [
+    "do",
+    "do (unit of weight)",
+    "goods and measures"
+   ],
+   [
+    "ns",
+    "offering",
+    "food and offering"
+   ]
+  ],
+  "arbte_directly_before_a_number": 0,
+  "with_published_meaning": 6,
+  "arbte_documents": 4,
+  "verdict": "untestable",
+  "known_words_needed": "at least 5 per class in at least two classes (10); 3 published nouns found, each in one document"
+ }
+}

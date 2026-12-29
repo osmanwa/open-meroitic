@@ -1,0 +1,439 @@
+{
+ "n_texts": 10,
+ "reader": {
+  "error_all_signs": [
+   0.1206581352833638,
+   0.08940689334454203,
+   0.16020442276643207
+  ],
+  "error_local": [
+   0.12220149253731344,
+   0.0895514796313448,
+   0.16627664735923545
+  ],
+  "words_hit": 92,
+  "words": 175,
+  "word_match": 0.5257142857142857,
+  "texts": [
+   {
+    "id": "REM_0208",
+    "signs": 166,
+    "read_signs": 163,
+    "cer_full": 0.12048192771084337,
+    "cer_local": 0.12269938650306748,
+    "words": 29,
+    "words_hit": 17
+   },
+   {
+    "id": "REM_0212",
+    "signs": 104,
+    "read_signs": 100,
+    "cer_full": 0.10576923076923077,
+    "cer_local": 0.11,
+    "words": 18,
+    "words_hit": 7
+   },
+   {
+    "id": "REM_0219",
+    "signs": 136,
+    "read_signs": 134,
+    "cer_full": 0.08823529411764706,
+    "cer_local": 0.08955223880597014,
+    "words": 23,
+    "words_hit": 13
+   },
+   {
+    "id": "REM_0227",
+    "signs": 147,
+    "read_signs": 130,
+    "cer_full": 0.20408163265306123,
+    "cer_local": 0.23076923076923078,
+    "words": 20,
+    "words_hit": 10
+   },
+   {
+    "id": "REM_0228",
+    "signs": 111,
+    "read_signs": 114,
+    "cer_full": 0.10810810810810811,
+    "cer_local": 0.10526315789473684,
+    "words": 16,
+    "words_hit": 7
+   },
+   {
+    "id": "REM_0232",
+    "signs": 68,
+    "read_signs": 68,
+    "cer_full": 0.10294117647058823,
+    "cer_local": 0.10294117647058823,
+    "words": 10,
+    "words_hit": 6
+   },
+   {
+    "id": "REM_0244",
+    "signs": 73,
+    "read_signs": 74,
+    "cer_full": 0.0410958904109589,
+    "cer_local": 0.04054054054054054,
+    "words": 12,
+    "words_hit": 7
+   },
+   {
+    "id": "REM_0273",
+    "signs": 152,
+    "read_signs": 154,
+    "cer_full": 0.06578947368421052,
+    "cer_local": 0.06493506493506493,
+    "words": 22,
+    "words_hit": 16
+   },
+   {
+    "id": "REM_0280",
+    "signs": 32,
+    "read_signs": 29,
+    "cer_full": 0.40625,
+    "cer_local": 0.41379310344827586,
+    "words": 6,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0292",
+    "signs": 105,
+    "read_signs": 106,
+    "cer_full": 0.13333333333333333,
+    "cer_local": 0.1320754716981132,
+    "words": 19,
+    "words_hit": 9
+   }
+  ]
+ },
+ "machine": {
+  "error_all_signs": [
+   0.34095063985374774,
+   0.2266889294687225,
+   0.4880388592571076
+  ],
+  "error_local": [
+   0.26436781609195403,
+   0.20252787823990356,
+   0.34291461331985484
+  ],
+  "words_hit": 30,
+  "words": 109,
+  "word_match": 0.27522935779816515,
+  "texts": [
+   {
+    "id": "REM_0208",
+    "signs": 166,
+    "read_signs": 146,
+    "cer_full": 0.22289156626506024,
+    "cer_local": 0.2534246575342466,
+    "words": 19,
+    "words_hit": 4
+   },
+   {
+    "id": "REM_0212",
+    "signs": 104,
+    "read_signs": 23,
+    "cer_full": 0.7980769230769231,
+    "cer_local": 0.391304347826087,
+    "words": 4,
+    "words_hit": 1
+   },
+   {
+    "id": "REM_0219",
+    "signs": 136,
+    "read_signs": 60,
+    "cer_full": 0.5882352941176471,
+    "cer_local": 0.4666666666666667,
+    "words": 8,
+    "words_hit": 3
+   },
+   {
+    "id": "REM_0227",
+    "signs": 147,
+    "read_signs": 124,
+    "cer_full": 0.272108843537415,
+    "cer_local": 0.3064516129032258,
+    "words": 18,
+    "words_hit": 3
+   },
+   {
+    "id": "REM_0228",
+    "signs": 111,
+    "read_signs": 84,
+    "cer_full": 0.34234234234234234,
+    "cer_local": 0.3333333333333333,
+    "words": 9,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0232",
+    "signs": 68,
+    "read_signs": 76,
+    "cer_full": 0.3088235294117647,
+    "cer_local": 0.27631578947368424,
+    "words": 10,
+    "words_hit": 4
+   },
+   {
+    "id": "REM_0244",
+    "signs": 73,
+    "read_signs": 67,
+    "cer_full": 0.1780821917808219,
+    "cer_local": 0.19402985074626866,
+    "words": 10,
+    "words_hit": 4
+   },
+   {
+    "id": "REM_0273",
+    "signs": 152,
+    "read_signs": 141,
+    "cer_full": 0.18421052631578946,
+    "cer_local": 0.16312056737588654,
+    "words": 19,
+    "words_hit": 6
+   },
+   {
+    "id": "REM_0280",
+    "signs": 32,
+    "read_signs": 43,
+    "cer_full": 0.6875,
+    "cer_local": 0.5116279069767442,
+    "words": 2,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0292",
+    "signs": 105,
+    "read_signs": 106,
+    "cer_full": 0.10476190476190476,
+    "cer_local": 0.10377358490566038,
+    "words": 10,
+    "words_hit": 5
+   }
+  ]
+ },
+ "reader_vs_wrong_text": {
+  "error_all_signs": [
+   0.8153564899451554,
+   0.666358794167433,
+   1.1200942350332592
+  ],
+  "error_local": [
+   0.6222014925373134,
+   0.5763026705753495,
+   0.6945322753040819
+  ],
+  "words_hit": 30,
+  "words": 175,
+  "word_match": 0.17142857142857143,
+  "texts": [
+   {
+    "id": "REM_0208",
+    "signs": 104,
+    "read_signs": 163,
+    "cer_full": 0.9326923076923077,
+    "cer_local": 0.5950920245398773,
+    "words": 29,
+    "words_hit": 8
+   },
+   {
+    "id": "REM_0212",
+    "signs": 136,
+    "read_signs": 100,
+    "cer_full": 0.5882352941176471,
+    "cer_local": 0.58,
+    "words": 18,
+    "words_hit": 2
+   },
+   {
+    "id": "REM_0219",
+    "signs": 147,
+    "read_signs": 134,
+    "cer_full": 0.6530612244897959,
+    "cer_local": 0.5895522388059702,
+    "words": 23,
+    "words_hit": 2
+   },
+   {
+    "id": "REM_0227",
+    "signs": 111,
+    "read_signs": 130,
+    "cer_full": 0.7567567567567568,
+    "cer_local": 0.5923076923076923,
+    "words": 20,
+    "words_hit": 4
+   },
+   {
+    "id": "REM_0228",
+    "signs": 68,
+    "read_signs": 114,
+    "cer_full": 0.9852941176470589,
+    "cer_local": 0.5877192982456141,
+    "words": 16,
+    "words_hit": 4
+   },
+   {
+    "id": "REM_0232",
+    "signs": 73,
+    "read_signs": 68,
+    "cer_full": 0.547945205479452,
+    "cer_local": 0.5441176470588235,
+    "words": 10,
+    "words_hit": 3
+   },
+   {
+    "id": "REM_0244",
+    "signs": 152,
+    "read_signs": 74,
+    "cer_full": 0.6973684210526315,
+    "cer_local": 0.5540540540540541,
+    "words": 12,
+    "words_hit": 3
+   },
+   {
+    "id": "REM_0273",
+    "signs": 32,
+    "read_signs": 154,
+    "cer_full": 4.0625,
+    "cer_local": 0.8441558441558441,
+    "words": 22,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0280",
+    "signs": 105,
+    "read_signs": 29,
+    "cer_full": 0.819047619047619,
+    "cer_local": 0.6896551724137931,
+    "words": 6,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0292",
+    "signs": 166,
+    "read_signs": 106,
+    "cer_full": 0.6385542168674698,
+    "cer_local": 0.5754716981132075,
+    "words": 19,
+    "words_hit": 4
+   }
+  ]
+ },
+ "machine_vs_wrong_text": {
+  "error_all_signs": [
+   0.8555758683729433,
+   0.7273417313828185,
+   1.1155507559395248
+  ],
+  "error_local": [
+   0.6563218390804598,
+   0.5948244462205984,
+   0.723223576383595
+  ],
+  "words_hit": 8,
+  "words": 109,
+  "word_match": 0.07339449541284404,
+  "texts": [
+   {
+    "id": "REM_0208",
+    "signs": 104,
+    "read_signs": 146,
+    "cer_full": 0.9230769230769231,
+    "cer_local": 0.6575342465753424,
+    "words": 19,
+    "words_hit": 1
+   },
+   {
+    "id": "REM_0212",
+    "signs": 136,
+    "read_signs": 23,
+    "cer_full": 0.8823529411764706,
+    "cer_local": 0.6086956521739131,
+    "words": 4,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0219",
+    "signs": 147,
+    "read_signs": 60,
+    "cer_full": 0.7278911564625851,
+    "cer_local": 0.5166666666666667,
+    "words": 8,
+    "words_hit": 1
+   },
+   {
+    "id": "REM_0227",
+    "signs": 111,
+    "read_signs": 124,
+    "cer_full": 0.8108108108108109,
+    "cer_local": 0.6532258064516129,
+    "words": 18,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0228",
+    "signs": 68,
+    "read_signs": 84,
+    "cer_full": 0.8235294117647058,
+    "cer_local": 0.6309523809523809,
+    "words": 9,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0232",
+    "signs": 73,
+    "read_signs": 76,
+    "cer_full": 0.6027397260273972,
+    "cer_local": 0.5789473684210527,
+    "words": 10,
+    "words_hit": 2
+   },
+   {
+    "id": "REM_0244",
+    "signs": 152,
+    "read_signs": 67,
+    "cer_full": 0.7236842105263158,
+    "cer_local": 0.5522388059701493,
+    "words": 10,
+    "words_hit": 2
+   },
+   {
+    "id": "REM_0273",
+    "signs": 32,
+    "read_signs": 141,
+    "cer_full": 3.71875,
+    "cer_local": 0.8439716312056738,
+    "words": 19,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0280",
+    "signs": 105,
+    "read_signs": 43,
+    "cer_full": 0.8,
+    "cer_local": 0.7441860465116279,
+    "words": 2,
+    "words_hit": 0
+   },
+   {
+    "id": "REM_0292",
+    "signs": 166,
+    "read_signs": 106,
+    "cer_full": 0.6626506024096386,
+    "cer_local": 0.6037735849056604,
+    "words": 10,
+    "words_hit": 2
+   }
+  ]
+ },
+ "marks": {
+  "local_le_0.12": false,
+  "full_le_0.15": true,
+  "word_ge_0.60": false,
+  "below_machine_local": true,
+  "below_machine_full": true
+ },
+ "pass": false
+}

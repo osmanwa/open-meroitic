@@ -1,0 +1,222 @@
+{
+ "verdict": "negative: the control passes the signal mark and fails the top-10 mark on both lists; nothing was run on unknown words",
+ "prereg": "prereg/2026-12-29_loans.md",
+ "seal_commit": "7c34864",
+ "known_loans": {
+  "rows": 51,
+  "settled": 15,
+  "probable": 8,
+  "disputed": 28,
+  "settled_titles_and_nouns": 7,
+  "probable_titles_and_nouns": 2,
+  "settled_greek": 0
+ },
+ "lists": {
+  "demotic_tla_v18": {
+   "sentences": 13383,
+   "lemmas": 5683,
+   "title_lemmas": 310,
+   "first_year": -664,
+   "last_year": 475,
+   "licence": "CC BY-SA 4.0",
+   "used_entries": 3609
+  },
+  "coptic_lexicon_v1.2": {
+   "entries": 11283,
+   "licence": "CC BY-SA 4.0",
+   "used_entries": 7971
+  },
+  "greek_dodson": {
+   "entries": 5408,
+   "licence": "CC0 / public domain",
+   "used_entries": 0
+  },
+  "late_egyptian_tla_v19": {
+   "sentences": 3606,
+   "lemmas": 3030,
+   "first_year": -1539,
+   "last_year": -664,
+   "licence": "CC BY-SA 4.0",
+   "used_entries": 0
+  }
+ },
+ "control": {
+  "demotic": {
+   "entries": 3609,
+   "loans": 18,
+   "T_mean_log10_rank": 1.799,
+   "geometric_mean_rank": 63.0,
+   "null_T": 3.174,
+   "null_geometric_mean_rank": 1493,
+   "p": 0.0001,
+   "shuffles": 10000,
+   "top10": 2,
+   "top10_needed": 9,
+   "null_top10_mean": 0.0242,
+   "median_rank_pessimistic": 121.5,
+   "words_only": {
+    "n": 9,
+    "T": 2.169,
+    "p": 0.0001,
+    "top10": 0,
+    "median_rank_pessimistic": 127.0
+   },
+   "all_rules_known_upper_bound": {
+    "top10": 6,
+    "median_rank_pessimistic": 22.0
+   },
+   "pass_signal": true,
+   "pass_top10": false,
+   "pass": false,
+   "ranks": {
+    "ant": 450,
+    "apote": 18,
+    "pelmos": 116,
+    "perite": 593,
+    "tewiseti": 32,
+    "ssor": 669,
+    "nbr": 87,
+    "peseto": 1677,
+    "plsn": 127,
+    "amni": 20,
+    "ar": 135,
+    "asori": 24,
+    "wos": 824,
+    "atri": 176,
+    "pilqe": 1,
+    "mt": 142,
+    "xs": 57,
+    "amnp": 1
+   },
+   "disputed": {
+    "xrpxe": {
+     "donor": "ḫrp",
+     "rank": 6
+    },
+    "yed": {
+     "donor": "ḥḏ",
+     "rank": 651
+    },
+    "wte": {
+     "donor": "wḏꜣ(.t)",
+     "rank": 130
+    },
+    "amero": {
+     "donor": "ꜥmr",
+     "rank": 14
+    }
+   }
+  },
+  "coptic": {
+   "entries": 7971,
+   "loans": 12,
+   "T_mean_log10_rank": 1.825,
+   "geometric_mean_rank": 66.8,
+   "null_T": 3.483,
+   "null_geometric_mean_rank": 3042,
+   "p": 0.0001,
+   "shuffles": 10000,
+   "top10": 0,
+   "top10_needed": 6,
+   "null_top10_mean": 0.0212,
+   "median_rank_pessimistic": 56.5,
+   "words_only": {
+    "n": 7,
+    "T": 1.816,
+    "p": 0.0001,
+    "top10": 0,
+    "median_rank_pessimistic": 59.0
+   },
+   "all_rules_known_upper_bound": {
+    "top10": 1,
+    "median_rank_pessimistic": 24.0
+   },
+   "pass_signal": true,
+   "pass_top10": false,
+   "pass": false,
+   "ranks": {
+    "ant": 11,
+    "pelmos": 71,
+    "perite": 59,
+    "tewiseti": 53,
+    "ssor": 2091,
+    "nbr": 204,
+    "plsn": 26,
+    "amni": 11,
+    "ar": 107,
+    "asori": 46,
+    "wos": 2336,
+    "atri": 54
+   },
+   "disputed": {
+    "qelile": {
+     "donor": "ⲕⲗⲁⲗ",
+     "rank": 19
+    },
+    "yed": {
+     "donor": "ϩⲁⲧ",
+     "rank": 282
+    },
+    "yer": {
+     "donor": "ⲉⲓⲟⲟⲣ",
+     "rank": 27
+    }
+   }
+  }
+ },
+ "posthoc_titles_only_demotic": {
+  "title_entries": 308,
+  "loans": [
+   {
+    "meroitic": "ant",
+    "pool": 308,
+    "rank_pessimistic": 48,
+    "better": 39
+   },
+   {
+    "meroitic": "apote",
+    "pool": 309,
+    "rank_pessimistic": 1,
+    "better": 0
+   },
+   {
+    "meroitic": "pelmos",
+    "pool": 308,
+    "rank_pessimistic": 16,
+    "better": 11
+   },
+   {
+    "meroitic": "perite",
+    "pool": 309,
+    "rank_pessimistic": 86,
+    "better": 66
+   },
+   {
+    "meroitic": "ssor",
+    "pool": 309,
+    "rank_pessimistic": 86,
+    "better": 39
+   },
+   {
+    "meroitic": "peseto",
+    "pool": 308,
+    "rank_pessimistic": 178,
+    "better": 114
+   },
+   {
+    "meroitic": "plsn",
+    "pool": 308,
+    "rank_pessimistic": 17,
+    "better": 12
+   }
+  ],
+  "top10": 1,
+  "n": 7,
+  "median_rank_pessimistic": 48.0
+ },
+ "tests": {
+  "preregistered_decisions": 2,
+  "run_on_unknown_words": 0,
+  "posthoc": 1
+ }
+}

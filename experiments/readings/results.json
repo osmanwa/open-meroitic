@@ -1,0 +1,99 @@
+{
+ "task4": {
+  "verdict": "data",
+  "rem_volumes": "Persee, 403 to scripted download; personal scientific use allowed by the terms",
+  "texts_with_two_readings": 245,
+  "of_these_with_a_verified_open_drawing": 131,
+  "machine_only": 366,
+  "machine_only_with_a_verified_open_drawing": 0,
+  "inventory": {
+   "machine_only": 366,
+   "machine_only_by_range": {
+    "REM 0001-0141": 25,
+    "REM 0345-0386": 31,
+    "REM 0401-0451": 31,
+    "REM 0505-0542 second copy": 17,
+    "REM 0551-0707": 91,
+    "REM 0801-0850": 26,
+    "REM 1007-1278": 145
+   },
+   "with_two_readings": 245,
+   "two_readings_by_edition": {
+    "Meroitic Inscriptions I-II 1911-12": 68,
+    "Karanog 1911": 131,
+    "Meroe 1911": 5,
+    "Faras 1922": 41
+   },
+   "machine_only_with_an_edition_under_another_id": {
+    "Sh": 19,
+    "Meroe": 24,
+    "F2": 17
+   }
+  }
+ },
+ "task5": {
+  "verdict": "negative",
+  "pass": false,
+  "marks": {
+   "local_le_0.12": false,
+   "full_le_0.15": true,
+   "word_ge_0.60": false,
+   "below_machine_local": true,
+   "below_machine_full": true
+  },
+  "n_texts": 10,
+  "reader": {
+   "error_local": [
+    0.12220149253731344,
+    0.0895514796313448,
+    0.16627664735923545
+   ],
+   "error_all_signs": [
+    0.1206581352833638,
+    0.08940689334454203,
+    0.16020442276643207
+   ],
+   "words_hit": 92,
+   "words": 175,
+   "word_match": 0.5257142857142857
+  },
+  "machine_same_texts": {
+   "error_local": [
+    0.26436781609195403,
+    0.20252787823990356,
+    0.34291461331985484
+   ],
+   "error_all_signs": [
+    0.34095063985374774,
+    0.2266889294687225,
+    0.4880388592571076
+   ],
+   "words_hit": 30,
+   "words": 109,
+   "word_match": 0.27522935779816515
+  },
+  "reader_vs_wrong_text": {
+   "error_local": [
+    0.6222014925373134,
+    0.5763026705753495,
+    0.6945322753040819
+   ],
+   "error_all_signs": [
+    0.8153564899451554,
+    0.666358794167433,
+    1.1200942350332592
+   ],
+   "word_match": 0.17142857142857143
+  },
+  "error_kinds": {
+   "sub": 86,
+   "missed": 34,
+   "extra": 12
+  },
+  "substitutions_inside_a_look_alike_group": 37,
+  "sealed": [
+   "prereg/2026-12-29_readings.md",
+   "prereg/2026-12-29_readings_2.md"
+  ]
+ }
+}

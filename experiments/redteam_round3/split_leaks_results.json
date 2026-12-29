@@ -1,0 +1,726 @@
+{
+ "links_one_side": true,
+ "planted_control": {
+  "planted": 10,
+  "found": 10
+ },
+ "M1_mine": {
+  "heldout_texts_linked": 16,
+  "heldout_texts_with_a_name": 35,
+  "share": 0.45714285714285713,
+  "of_all_heldout": 0.16494845360824742,
+  "pairs": {
+   "REM_0217": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0236",
+    "REM_0249",
+    "REM_0281",
+    "REM_0286"
+   ],
+   "REM_0228": [
+    "REM_0252",
+    "Sh_17"
+   ],
+   "REM_0231": [
+    "REM_0229",
+    "REM_0329"
+   ],
+   "REM_0238": [
+    "REM_0237"
+   ],
+   "REM_0244": [
+    "REM_0248",
+    "Sh_13"
+   ],
+   "REM_0255": [
+    "REM_0229",
+    "REM_0329",
+    "Sh_19"
+   ],
+   "REM_0278": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0289": [
+    "REM_0219"
+   ],
+   "REM_0301": [
+    "REM_0515"
+   ],
+   "REM_0310": [
+    "REM_0206",
+    "REM_0236",
+    "REM_0281",
+    "REM_0286",
+    "REM_0309",
+    "REM_0506"
+   ],
+   "REM_0316": [
+    "REM_0250",
+    "REM_0259"
+   ],
+   "REM_0511": [
+    "REM_0206",
+    "REM_0236",
+    "REM_0281",
+    "REM_0286",
+    "REM_0309",
+    "REM_0506"
+   ],
+   "REM_0528": [
+    "REM_0530"
+   ],
+   "REM_0533": [
+    "REM_0523"
+   ],
+   "Sh_10": [
+    "REM_0218",
+    "REM_0232"
+   ],
+   "Sh_6": [
+    "REM_0260",
+    "Sh_12",
+    "Sh_9"
+   ]
+  }
+ },
+ "M1_repo": {
+  "heldout_texts_linked": 17,
+  "heldout_texts_with_a_name": 38,
+  "share": 0.4473684210526316,
+  "of_all_heldout": 0.17525773195876287,
+  "pairs": {
+   "REM_0051": [
+    "REM_0052"
+   ],
+   "REM_0204": [
+    "REM_0218",
+    "REM_0232"
+   ],
+   "REM_0208": [
+    "REM_0303"
+   ],
+   "REM_0217": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0231": [
+    "REM_0229",
+    "REM_0329"
+   ],
+   "REM_0238": [
+    "REM_0237",
+    "REM_0294"
+   ],
+   "REM_0244": [
+    "REM_0248",
+    "Sh_13"
+   ],
+   "REM_0255": [
+    "REM_0229",
+    "REM_0329",
+    "Sh_19"
+   ],
+   "REM_0278": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0289": [
+    "REM_0219"
+   ],
+   "REM_0301": [
+    "REM_0515"
+   ],
+   "REM_0316": [
+    "REM_0249",
+    "REM_0250",
+    "REM_0259"
+   ],
+   "REM_0508": [
+    "REM_0507"
+   ],
+   "REM_0511": [
+    "REM_0236",
+    "REM_0309"
+   ],
+   "REM_0528": [
+    "REM_0530"
+   ],
+   "REM_0533": [
+    "REM_0523"
+   ],
+   "Sh_10": [
+    "REM_0218",
+    "REM_0232"
+   ]
+  }
+ },
+ "M2_any_role": {
+  "heldout_texts_linked": 28,
+  "heldout_texts_with_a_name": 53,
+  "share": 0.5283018867924528,
+  "of_all_heldout": 0.28865979381443296,
+  "pairs": {
+   "REM_0051": [
+    "REM_0052"
+   ],
+   "REM_0100": [
+    "REM_0103"
+   ],
+   "REM_0101": [
+    "REM_0103"
+   ],
+   "REM_0204": [
+    "REM_0080",
+    "REM_0201",
+    "REM_0218",
+    "REM_0232",
+    "REM_0254",
+    "REM_0259"
+   ],
+   "REM_0208": [
+    "REM_0303"
+   ],
+   "REM_0217": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0232",
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0220": [
+    "REM_0221"
+   ],
+   "REM_0231": [
+    "REM_0229",
+    "REM_0329"
+   ],
+   "REM_0235": [
+    "REM_0510"
+   ],
+   "REM_0238": [
+    "REM_0214",
+    "REM_0237",
+    "REM_0294",
+    "REM_0305"
+   ],
+   "REM_0244": [
+    "REM_0248",
+    "Sh_13"
+   ],
+   "REM_0255": [
+    "REM_0229",
+    "REM_0329",
+    "Sh_19"
+   ],
+   "REM_0256": [
+    "REM_0271",
+    "REM_0272",
+    "REM_0275",
+    "REM_0536"
+   ],
+   "REM_0257": [
+    "REM_0271",
+    "REM_0272",
+    "REM_0275",
+    "REM_0536"
+   ],
+   "REM_0274": [
+    "REM_0273"
+   ],
+   "REM_0278": [
+    "REM_0206",
+    "REM_0223",
+    "REM_0232",
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0282": [
+    "REM_0206",
+    "REM_0233",
+    "REM_0281",
+    "REM_0286",
+    "REM_0527"
+   ],
+   "REM_0289": [
+    "REM_0219"
+   ],
+   "REM_0301": [
+    "REM_0504",
+    "REM_0515"
+   ],
+   "REM_0316": [
+    "REM_0249",
+    "REM_0250",
+    "REM_0259"
+   ],
+   "REM_0320": [
+    "REM_0522"
+   ],
+   "REM_0508": [
+    "REM_0507"
+   ],
+   "REM_0511": [
+    "REM_0236",
+    "REM_0237",
+    "REM_0260",
+    "REM_0309",
+    "REM_0314",
+    "REM_0523"
+   ],
+   "REM_0514": [
+    "REM_0298"
+   ],
+   "REM_0528": [
+    "REM_0132",
+    "REM_0268",
+    "REM_0530"
+   ],
+   "REM_0533": [
+    "REM_0223",
+    "REM_0523",
+    "Sh_17",
+    "Sh_7"
+   ],
+   "Sh_10": [
+    "REM_0218",
+    "REM_0232",
+    "REM_0236",
+    "REM_0237",
+    "REM_0259",
+    "REM_0260"
+   ],
+   "Sh_15": [
+    "REM_0523"
+   ]
+  }
+ },
+ "M2_exact_same_name": {
+  "heldout_texts_linked": 16,
+  "pairs": {
+   "REM_0051": [
+    "REM_0052"
+   ],
+   "REM_0100": [
+    "REM_0103"
+   ],
+   "REM_0101": [
+    "REM_0103"
+   ],
+   "REM_0204": [
+    "REM_0218",
+    "REM_0259",
+    "REM_0288"
+   ],
+   "REM_0208": [
+    "REM_0303"
+   ],
+   "REM_0217": [
+    "REM_0206"
+   ],
+   "REM_0220": [
+    "REM_0221"
+   ],
+   "REM_0238": [
+    "REM_0237",
+    "REM_0294"
+   ],
+   "REM_0244": [
+    "REM_0248"
+   ],
+   "REM_0278": [
+    "REM_0279",
+    "REM_0324"
+   ],
+   "REM_0282": [
+    "REM_0281",
+    "REM_0286",
+    "REM_0527"
+   ],
+   "REM_0289": [
+    "REM_0219"
+   ],
+   "REM_0511": [
+    "REM_0309"
+   ],
+   "REM_0528": [
+    "REM_0132",
+    "REM_0268",
+    "REM_0530"
+   ],
+   "REM_0533": [
+    "REM_0523"
+   ],
+   "Sh_10": [
+    "REM_0218",
+    "REM_0259"
+   ]
+  }
+ },
+ "M3_same_mother_and_father": {
+  "heldout_texts": 4,
+  "pairs": {
+   "REM_0289": [
+    "REM_0219"
+   ],
+   "REM_0231": [
+    "REM_0329",
+    "REM_0229"
+   ],
+   "REM_0244": [
+    "REM_0248"
+   ],
+   "REM_0316": [
+    "REM_0259",
+    "REM_0250"
+   ]
+  }
+ },
+ "M3_detail": {
+  "REM_0289": {
+   "heldout_parents": [
+    [
+     "plemoneye",
+     "mother"
+    ],
+    [
+     "trosetme",
+     "father"
+    ]
+   ],
+   "dev": {
+    "REM_0219": [
+     [
+      "plemoneye",
+      "mother"
+     ],
+     [
+      "trosetme",
+      "father"
+     ]
+    ]
+   }
+  },
+  "REM_0231": {
+   "heldout_parents": [
+    [
+     "boseye",
+     "mother"
+    ],
+    [
+     "mxewitr",
+     "father"
+    ],
+    [
+     "ktpeneye",
+     "mother"
+    ],
+    [
+     "ttktey",
+     "father"
+    ]
+   ],
+   "dev": {
+    "REM_0329": [
+     [
+      "boheye",
+      "mother"
+     ],
+     [
+      "mhewitr",
+      "father"
+     ]
+    ],
+    "REM_0229": [
+     [
+      "boseyi",
+      "mother"
+     ],
+     [
+      "mhewitr",
+      "father"
+     ]
+    ]
+   }
+  },
+  "REM_0244": {
+   "heldout_parents": [
+    [
+     "tmesxide",
+     "father"
+    ],
+    [
+     "yiteli",
+     "mother"
+    ]
+   ],
+   "dev": {
+    "REM_0248": [
+     [
+      "yiteli",
+      "mother"
+     ],
+     [
+      "tmesxide",
+      "father"
+     ]
+    ]
+   }
+  },
+  "REM_0316": {
+   "heldout_parents": [
+    [
+     "ilhmli",
+     "mother"
+    ],
+    [
+     "sweibr",
+     "father"
+    ]
+   ],
+   "dev": {
+    "REM_0259": [
+     [
+      "yilhemli",
+      "mother"
+     ],
+     [
+      "sweyibr",
+      "father"
+     ]
+    ],
+    "REM_0250": [
+     [
+      "yilhmli",
+      "mother"
+     ],
+     [
+      "sweyibr",
+      "father"
+     ]
+    ]
+   }
+  }
+ },
+ "null_fresh_splits": {
+  "M1_repo": {
+   "mean": 17.32,
+   "min": 10,
+   "max": 26,
+   "share_at_least_frozen": 0.605
+  },
+  "M2_any_role": {
+   "mean": 28.075,
+   "min": 19,
+   "max": 39,
+   "share_at_least_frozen": 0.56
+  }
+ },
+ "M4_all_text": {
+  "heldout_texts_compared": 94,
+  "over_0.75_of_shorter": [
+   [
+    "REM_0521",
+    "Meroe_31",
+    1.0
+   ],
+   [
+    "REM_0327",
+    "Meroe_31",
+    1.0
+   ],
+   [
+    "REM_0005",
+    "REM_0041",
+    1.0
+   ],
+   [
+    "Meroe_28",
+    "Meroe_27",
+    1.0
+   ],
+   [
+    "REM_0289",
+    "REM_0219",
+    0.88
+   ],
+   [
+    "REM_0051",
+    "REM_0052",
+    0.85
+   ],
+   [
+    "REM_0224",
+    "REM_0233",
+    0.83
+   ],
+   [
+    "REM_0287",
+    "REM_0540",
+    0.83
+   ],
+   [
+    "REM_0278",
+    "REM_0546",
+    0.8
+   ],
+   [
+    "REM_0217",
+    "REM_0546",
+    0.8
+   ],
+   [
+    "REM_0084",
+    "REM_0041",
+    0.8
+   ],
+   [
+    "REM_0228",
+    "REM_0546",
+    0.8
+   ],
+   [
+    "Meroe_23",
+    "REM_0270",
+    0.76
+   ],
+   [
+    "REM_0231",
+    "REM_0540",
+    0.75
+   ]
+  ],
+  "over_0.6_of_longer": [
+   [
+    "REM_0051",
+    "REM_0052",
+    0.85
+   ]
+  ],
+  "median_best_share_of_shorter": 0.533458411507192,
+  "median_best_share_of_longer": 0.3104505275163958
+ },
+ "M4_funerary_formulas_removed": {
+  "heldout_texts_compared": 56,
+  "over_0.75_of_shorter": [],
+  "over_0.6_of_longer": [],
+  "median_best_share_of_shorter": 0.32129032258064516,
+  "median_best_share_of_longer": 0.1875
+ },
+ "M4_common_words_removed": [
+  "mhe",
+  "wosi",
+  "at",
+  "ato",
+  "soreyi",
+  "terikelowi",
+  "tedxelowi",
+  "xmlol",
+  "yetmdelowi",
+  "asoreyi",
+  "tedxeli",
+  "mxe",
+  "psxrkete",
+  "yetmdelo",
+  "ant",
+  "tedxlowi",
+  "qo",
+  "holkete",
+  "psihte",
+  "pholkete",
+  "holkte",
+  "qowi",
+  "psohte",
+  "mlo",
+  "psohekete",
+  "kditowi",
+  "mlomrse",
+  "terikeli",
+  "yetmdelebkwi",
+  "slhs",
+  "mlomrtowi",
+  "semlowi",
+  "peseto",
+  "psixrkte",
+  "psixrkete",
+  "wisi",
+  "mnpt",
+  "mstowi",
+  "1",
+  "nsedokel"
+ ],
+ "M5": {
+  "funerary": {
+   "texts": 60,
+   "tokens": 972,
+   "token_share_seen_in_dev": 0.6306584362139918,
+   "texts_over_80pct": 9
+  },
+  "document": {
+   "texts": 12,
+   "tokens": 127,
+   "token_share_seen_in_dev": 0.5118110236220472,
+   "texts_over_80pct": 0
+  },
+  "royal or temple": {
+   "texts": 17,
+   "tokens": 219,
+   "token_share_seen_in_dev": 0.4337899543378995,
+   "texts_over_80pct": 1
+  },
+  "graffito": {
+   "texts": 6,
+   "tokens": 34,
+   "token_share_seen_in_dev": 0.4411764705882353,
+   "texts_over_80pct": 1
+  }
+ },
+ "M6_same_object_text_and_site": {
+  "heldout_texts": 1,
+  "examples": {
+   "Meroe_28": [
+    "REM_0430",
+    "Meroe_27",
+    "Meroe_31"
+   ]
+  }
+ },
+ "M6_consecutive_rem_same_site_shared_parent": {
+  "REM_0278": [
+   "REM_0279"
+  ],
+  "REM_0508": [
+   "REM_0507"
+  ],
+  "REM_0051": [
+   "REM_0052"
+  ],
+  "REM_0238": [
+   "REM_0237"
+  ]
+ },
+ "M7": {
+  "splits": 20,
+  "usable": 20,
+  "mean_n_test": 63.45,
+  "mean_share_linked": 0.2175274786121629,
+  "mean_auc_all": 0.7861646778291399,
+  "mean_auc_linked": 0.9541634661634661,
+  "mean_auc_unlinked": 0.7380088109169354,
+  "mean_difference": 0.21615465524653085,
+  "linked_higher_in": 20,
+  "p_sign_two_sided": 1.9073486328125e-06
+ },
+ "sizes": {
+  "dev": 296,
+  "heldout": 97,
+  "heldout_funerary": 60
+ }
+}

@@ -48,10 +48,11 @@ Every claim carries an evidence class: A established scholarship, B a strong sch
 | | |
 |---|---|
 | New meanings established | 0 of 25 |
-| Readings waiting for a specialist and a photograph | 2, both in REM 1333 ([C13, C14](https://osmanwa.github.io/open-meroitic/findings.html#C13)) |
+| Readings waiting for a specialist and a photograph | 1, in REM 1333 ([C13](https://osmanwa.github.io/open-meroitic/findings.html#C13)) |
 | Running words with an established meaning, in the 393 reliable texts | 38.4% |
 | With a published proposal as well | 46.7% |
-| Predictions sealed in advance and tested on new texts | 5, of which 1 confirmed |
+| Predictions sealed in advance and tested on new texts | 5, of which 1 confirmed and still standing after a red team |
+| Round 4 (29 December 2026) | 6 lines of work, 59 tests, no new meaning ([research/ROUND4_RESULTS.md](research/ROUND4_RESULTS.md)) |
 | Ideas tested and rejected | 10 ([docs/CLOSED_ROUTES.md](docs/CLOSED_ROUTES.md)) |
 
 ## Start here
@@ -102,7 +103,7 @@ Share of words by how reliable the reading of the text is:
 
 ## What the research found
 
-**It securely deciphered no new word.** Two readings in the stela of Abratoye (REM 1333) are plausible and still need checking ([research/ROUND3_RESULTS.md](research/ROUND3_RESULTS.md)). Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md). Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything, the site included.
+**It securely deciphered no new word.** One reading in the stela of Abratoye (REM 1333) is plausible and still needs checking; a second was lowered to speculative in round 4 ([research/ROUND3_RESULTS.md](research/ROUND3_RESULTS.md), [research/ROUND4_RESULTS.md](research/ROUND4_RESULTS.md)). Start with [research/EXECUTIVE_SUMMARY.md](research/EXECUTIVE_SUMMARY.md). Layered translations are in `translations/established`, `translations/reconstructed` and `translations/experimental`. `./run_all.sh` rebuilds everything, the site included.
 
 ## Checks, and where this disagrees with others
 

@@ -1,0 +1,162 @@
+{
+ "error_kinds": {
+  "sub": 86,
+  "missed": 34,
+  "extra": 12
+ },
+ "substitutions": [
+  [
+   "el",
+   10
+  ],
+  [
+   "de",
+   9
+  ],
+  [
+   "ms",
+   9
+  ],
+  [
+   "dn",
+   5
+  ],
+  [
+   "hs",
+   4
+  ],
+  [
+   "bd",
+   4
+  ],
+  [
+   "be",
+   4
+  ],
+  [
+   "oy",
+   3
+  ],
+  [
+   "hm",
+   3
+  ],
+  [
+   "sy",
+   3
+  ],
+  [
+   "eo",
+   3
+  ],
+  [
+   "no",
+   2
+  ],
+  [
+   "mt",
+   2
+  ],
+  [
+   "lt",
+   2
+  ],
+  [
+   "ly",
+   2
+  ]
+ ],
+ "substitutions_inside_a_look_alike_group": 37,
+ "missed_signs": [
+  [
+   "n",
+   7
+  ],
+  [
+   "t",
+   5
+  ],
+  [
+   "e",
+   5
+  ],
+  [
+   "o",
+   4
+  ],
+  [
+   "d",
+   3
+  ],
+  [
+   "m",
+   2
+  ],
+  [
+   "l",
+   2
+  ],
+  [
+   "s",
+   2
+  ]
+ ],
+ "extra_signs": [
+  [
+   "t",
+   4
+  ],
+  [
+   "l",
+   2
+  ],
+  [
+   "n",
+   1
+  ],
+  [
+   "b",
+   1
+  ],
+  [
+   "o",
+   1
+  ],
+  [
+   "e",
+   1
+  ],
+  [
+   "d",
+   1
+  ],
+  [
+   "y",
+   1
+  ]
+ ],
+ "inventory": {
+  "machine_only": 366,
+  "machine_only_by_range": {
+   "REM 0001-0141": 25,
+   "REM 0345-0386": 31,
+   "REM 0401-0451": 31,
+   "REM 0505-0542 second copy": 17,
+   "REM 0551-0707": 91,
+   "REM 0801-0850": 26,
+   "REM 1007-1278": 145
+  },
+  "with_two_readings": 245,
+  "two_readings_by_edition": {
+   "Meroitic Inscriptions I-II 1911-12": 68,
+   "Karanog 1911": 131,
+   "Meroe 1911": 5,
+   "Faras 1922": 41
+  },
+  "machine_only_with_an_edition_under_another_id": {
+   "Sh": 19,
+   "Meroe": 24,
+   "F2": 17
+  }
+ }
+}

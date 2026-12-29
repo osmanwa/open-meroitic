@@ -1,0 +1,1281 @@
+{
+ "heldout_texts": 97,
+ "established_types_heldout": 70,
+ "permutations": 5000,
+ "strict_pairs": 60,
+ "kind": {
+  "strict_hits": 22,
+  "strict_pairs": 60,
+  "strict_accuracy": 0.36666666666666664,
+  "strict_null_mean": 17.0744,
+  "strict_p": 0.08678264347130574,
+  "per_slot": {
+   "AFTER:BEGOTTEN": {
+    "predicted": "title",
+    "hits": 3,
+    "n": 6,
+    "new_types": {},
+    "all_types": {
+     "sem": "noun",
+     "ato": "noun",
+     "slhs": "title",
+     "ant": "title",
+     "peseto": "title",
+     "at": "noun"
+    },
+    "p": 0.14577084583083383,
+    "p_holm": 1.0,
+    "control_p_holm": 0.032993401319736056
+   },
+   "AFTER:BLESSVERB": {
+    "predicted": "noun",
+    "hits": 2,
+    "n": 4,
+    "new_types": {},
+    "all_types": {
+     "at": "noun",
+     "wosi": "invocation",
+     "ato": "noun",
+     "pqr": "title"
+    },
+    "p": 0.3693261347730454,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:BORN": {
+    "predicted": "title",
+    "hits": 7,
+    "n": 8,
+    "new_types": {
+     "stmdese": "title",
+     "peseto": "title",
+     "slh": "title",
+     "apote": "title"
+    },
+    "all_types": {
+     "slhs": "title",
+     "snte": "title",
+     "stmdese": "title",
+     "ato": "noun",
+     "peseto": "title",
+     "ssor": "title",
+     "slh": "title",
+     "apote": "title"
+    },
+    "p": 0.0009998000399920016,
+    "p_holm": 0.022995400919816035,
+    "control_p_holm": 0.020995800839832032
+   },
+   "AFTER:NUM": {
+    "predicted": "noun",
+    "hits": 0,
+    "n": 1,
+    "new_types": {},
+    "all_types": {
+     "wosi": "invocation"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:RELATIVE": {
+    "predicted": "title",
+    "hits": 5,
+    "n": 6,
+    "new_types": {},
+    "all_types": {
+     "peseto": "title",
+     "ato": "noun",
+     "tqi": "title",
+     "apotelh": "title",
+     "ant": "title",
+     "beloloke": "title"
+    },
+    "p": 0.0007998400319936012,
+    "p_holm": 0.01919616076784643,
+    "control_p_holm": 0.027194561087782444
+   },
+   "AFTER:START": {
+    "predicted": "god",
+    "hits": 2,
+    "n": 13,
+    "new_types": {
+     "pwrite": "noun",
+     "atri": "god",
+     "snkdxete": "person",
+     "kdi": "noun",
+     "are": "verb",
+     "qowi": "function"
+    },
+    "all_types": {
+     "ntkmni": "person",
+     "pwrite": "noun",
+     "atri": "god",
+     "snkdxete": "person",
+     "kdi": "noun",
+     "qo": "function",
+     "st": "noun",
+     "tewiseti": "noun",
+     "wosi": "invocation",
+     "are": "verb",
+     "apedemk": "god",
+     "qowi": "function",
+     "ato": "noun"
+    },
+    "p": 0.3755248950209958,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:amni": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 3,
+    "new_types": {
+     "mlo": "adjective"
+    },
+    "all_types": {
+     "mlo": "adjective",
+     "at": "noun",
+     "qore": "title"
+    },
+    "p": 0.6898620275944811,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:amnp": {
+    "predicted": "title",
+    "hits": 1,
+    "n": 3,
+    "new_types": {
+     "soni": "title",
+     "bedewi": "place"
+    },
+    "all_types": {
+     "amnote": "god",
+     "soni": "title",
+     "bedewi": "place"
+    },
+    "p": 0.6938612277544491,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:beloloke": {
+    "predicted": "god",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "npte": "place",
+     "amnp": "god"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:kdise": {
+    "predicted": "title",
+    "hits": 3,
+    "n": 4,
+    "new_types": {
+     "ssor": "title",
+     "wosi": "invocation",
+     "soni": "title"
+    },
+    "all_types": {
+     "ssor": "title",
+     "wosi": "invocation",
+     "soni": "title",
+     "peseto": "title"
+    },
+    "p": 0.06818636272745451,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:mlomrse": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "nlote": "place",
+     "teneke": "noun"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:mte": {
+    "predicted": "title",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:peseto": {
+    "predicted": "noun",
+    "hits": 2,
+    "n": 4,
+    "new_types": {
+     "beloloke": "title",
+     "sem": "noun",
+     "mhe": "adjective"
+    },
+    "all_types": {
+     "beloloke": "title",
+     "sem": "noun",
+     "ste": "noun",
+     "mhe": "adjective"
+    },
+    "p": 0.34313137372525493,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:sem": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "ato": "noun",
+     "peseto": "title"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:soreyi": {
+    "predicted": "noun",
+    "hits": 3,
+    "n": 7,
+    "new_types": {
+     "pilqe": "place",
+     "ant": "title",
+     "at": "noun"
+    },
+    "all_types": {
+     "ato": "noun",
+     "pilqe": "place",
+     "wosi": "invocation",
+     "ant": "title",
+     "at": "noun",
+     "kdi": "noun",
+     "qo": "function"
+    },
+    "p": 0.35432913417316536,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:wi": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 4,
+    "new_types": {
+     "stmdese": "title",
+     "wosi": "invocation",
+     "snte": "title"
+    },
+    "all_types": {
+     "stmdese": "title",
+     "wosi": "invocation",
+     "snte": "title",
+     "ato": "noun"
+    },
+    "p": 0.7874425114977005,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:wosi": {
+    "predicted": "place",
+    "hits": 1,
+    "n": 3,
+    "new_types": {
+     "nlw": "function"
+    },
+    "all_types": {
+     "soreyi": "invocation",
+     "pilqe": "place",
+     "nlw": "function"
+    },
+    "p": 0.356128774245151,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:BEGOTTEN": {
+    "predicted": "title",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:END": {
+    "predicted": "noun",
+    "hits": 2,
+    "n": 9,
+    "new_types": {
+     "arikxror": "person",
+     "snptete": "epithet",
+     "snkdxete": "person",
+     "nlw": "function",
+     "wi": "noun",
+     "teneke": "noun"
+    },
+    "all_types": {
+     "arikxror": "person",
+     "snptete": "epithet",
+     "lbxte": "verb",
+     "snkdxete": "person",
+     "nlw": "function",
+     "soreyi": "invocation",
+     "wi": "noun",
+     "mlo": "adjective",
+     "teneke": "noun"
+    },
+    "p": 0.6432713457308539,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:NUM": {
+    "predicted": "noun",
+    "hits": 0,
+    "n": 1,
+    "new_types": {
+     "soreyi": "invocation"
+    },
+    "all_types": {
+     "soreyi": "invocation"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:RELATIVE": {
+    "predicted": "title",
+    "hits": 3,
+    "n": 8,
+    "new_types": {
+     "mte": "noun",
+     "beloloke": "title"
+    },
+    "all_types": {
+     "mte": "noun",
+     "peseto": "title",
+     "beloloke": "title",
+     "atiye": "place",
+     "pqr": "title",
+     "amnote": "god",
+     "npte": "place",
+     "amnp": "god"
+    },
+    "p": 0.4315136972605479,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:amni": {
+    "predicted": "title",
+    "hits": 2,
+    "n": 3,
+    "new_types": {
+     "ntkmni": "person",
+     "ant": "title"
+    },
+    "all_types": {
+     "ntkmni": "person",
+     "ant": "title",
+     "soni": "title"
+    },
+    "p": 0.3111377724455109,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:amnp": {
+    "predicted": "title",
+    "hits": 6,
+    "n": 7,
+    "new_types": {
+     "sleqene": "title",
+     "are": "verb"
+    },
+    "all_types": {
+     "ssor": "title",
+     "ant": "title",
+     "snte": "title",
+     "sleqene": "title",
+     "are": "verb",
+     "slh": "title",
+     "beloloke": "title"
+    },
+    "p": 0.009398120375924815,
+    "p_holm": 0.20675864827034593,
+    "control_p_holm": 0.007198560287942411
+   },
+   "BEFORE:ant": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 2,
+    "new_types": {
+     "soreyi": "invocation"
+    },
+    "all_types": {
+     "soreyi": "invocation",
+     "ste": "noun"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:at": {
+    "predicted": "noun",
+    "hits": 0,
+    "n": 2,
+    "new_types": {
+     "soreyi": "invocation"
+    },
+    "all_types": {
+     "amni": "god",
+     "soreyi": "invocation"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:ato": {
+    "predicted": "noun",
+    "hits": 2,
+    "n": 5,
+    "new_types": {
+     "mhe": "adjective"
+    },
+    "all_types": {
+     "soreyi": "invocation",
+     "sem": "noun",
+     "qowi": "function",
+     "mhe": "adjective",
+     "wi": "noun"
+    },
+    "p": 0.5062987402519497,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:mlo": {
+    "predicted": "noun",
+    "hits": 3,
+    "n": 6,
+    "new_types": {
+     "qowi": "function",
+     "amni": "god",
+     "ste": "noun",
+     "qor": "title"
+    },
+    "all_types": {
+     "qowi": "function",
+     "amni": "god",
+     "ste": "noun",
+     "qor": "title",
+     "at": "noun",
+     "ato": "noun"
+    },
+    "p": 0.27714457108578283,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:mlomrse": {
+    "predicted": "noun",
+    "hits": 2,
+    "n": 2,
+    "new_types": {
+     "mte": "noun",
+     "wi": "noun"
+    },
+    "all_types": {
+     "mte": "noun",
+     "wi": "noun"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:peseto": {
+    "predicted": "title",
+    "hits": 1,
+    "n": 5,
+    "new_types": {
+     "stmdese": "title",
+     "bedewi": "place",
+     "mhe": "adjective"
+    },
+    "all_types": {
+     "stmdese": "title",
+     "sem": "noun",
+     "kdise": "noun",
+     "bedewi": "place",
+     "mhe": "adjective"
+    },
+    "p": 0.8522295540891822,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:wosi": {
+    "predicted": "title",
+    "hits": 0,
+    "n": 5,
+    "new_types": {
+     "kdi": "noun",
+     "kdise": "noun",
+     "mlo": "adjective"
+    },
+    "all_types": {
+     "kdi": "noun",
+     "qo": "function",
+     "kdise": "noun",
+     "soreyi": "invocation",
+     "mlo": "adjective"
+    },
+    "p": 1.0,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BETWEEN:NUM|NUM": {
+    "predicted": "noun",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "END:-l-o": {
+    "predicted": "title",
+    "hits": 1,
+    "n": 6,
+    "new_types": {
+     "wi": "noun",
+     "kroro": "title",
+     "ste": "noun",
+     "are": "verb"
+    },
+    "all_types": {
+     "sem": "noun",
+     "wi": "noun",
+     "kroro": "title",
+     "ste": "noun",
+     "mlo": "adjective",
+     "are": "verb"
+    },
+    "p": 0.9672065586882623,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "END:-l-o-wi": {
+    "predicted": "noun",
+    "hits": 4,
+    "n": 6,
+    "new_types": {
+     "mte": "noun"
+    },
+    "all_types": {
+     "kdi": "noun",
+     "mte": "noun",
+     "kroro": "title",
+     "ste": "noun",
+     "sem": "noun",
+     "mlo": "adjective"
+    },
+    "p": 0.04579084183163367,
+    "p_holm": 0.9158168366326734,
+    "control_p_holm": 1.0
+   },
+   "END:-se-l-o": {
+    "predicted": "noun",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "kdi": "noun",
+     "amni": "god"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "END:-se-l-o-wi": {
+    "predicted": "god",
+    "hits": 2,
+    "n": 3,
+    "new_types": {},
+    "all_types": {
+     "kdi": "noun",
+     "amni": "god",
+     "amnp": "god"
+    },
+    "p": 0.027794441111777646,
+    "p_holm": 0.5836832633473306,
+    "control_p_holm": 1.0
+   },
+   "END:-te-l-o-wi": {
+    "predicted": "place",
+    "hits": 2,
+    "n": 3,
+    "new_types": {
+     "phrse": "place"
+    },
+    "all_types": {
+     "nlote": "place",
+     "phrse": "place",
+     "teneke": "noun"
+    },
+    "p": 0.08838232353529295,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   }
+  },
+  "strict_p_holm": 0.17356528694261147
+ },
+ "field": {
+  "strict_hits": 10,
+  "strict_pairs": 60,
+  "strict_accuracy": 0.16666666666666666,
+  "strict_null_mean": 8.8152,
+  "strict_p": 0.39212157568486306,
+  "per_slot": {
+   "AFTER:BEGOTTEN": {
+    "predicted": "priestly office",
+    "hits": 2,
+    "n": 6,
+    "new_types": {},
+    "all_types": {
+     "sem": "kin",
+     "ato": "food and offering",
+     "slhs": "priestly office",
+     "ant": "priestly office",
+     "peseto": "state or court office",
+     "at": "food and offering"
+    },
+    "p": 0.13197360527894422,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:BLESSVERB": {
+    "predicted": "food and offering",
+    "hits": 2,
+    "n": 4,
+    "new_types": {},
+    "all_types": {
+     "at": "food and offering",
+     "wosi": "deity",
+     "ato": "food and offering",
+     "pqr": "state or court office"
+    },
+    "p": 0.03839232153569286,
+    "p_holm": 0.80623875224955,
+    "control_p_holm": 1.0
+   },
+   "AFTER:BORN": {
+    "predicted": "priestly office",
+    "hits": 3,
+    "n": 8,
+    "new_types": {
+     "stmdese": "state or court office",
+     "peseto": "state or court office",
+     "slh": "priestly office",
+     "apote": "state or court office"
+    },
+    "all_types": {
+     "slhs": "priestly office",
+     "snte": "priestly office",
+     "stmdese": "state or court office",
+     "ato": "food and offering",
+     "peseto": "state or court office",
+     "ssor": "state or court office",
+     "slh": "priestly office",
+     "apote": "state or court office"
+    },
+    "p": 0.08298340331933614,
+    "p_holm": 1.0,
+    "control_p_holm": 0.05598880223955209
+   },
+   "AFTER:NUM": {
+    "predicted": "food and offering",
+    "hits": 0,
+    "n": 1,
+    "new_types": {},
+    "all_types": {
+     "wosi": "deity"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:RELATIVE": {
+    "predicted": "priestly office",
+    "hits": 3,
+    "n": 6,
+    "new_types": {},
+    "all_types": {
+     "peseto": "state or court office",
+     "ato": "food and offering",
+     "tqi": "priestly office",
+     "apotelh": "state or court office",
+     "ant": "priestly office",
+     "beloloke": "priestly office"
+    },
+    "p": 0.0021995600879824036,
+    "p_holm": 0.052789442111577684,
+    "control_p_holm": 0.13597280543891221
+   },
+   "AFTER:START": {
+    "predicted": "deity",
+    "hits": 3,
+    "n": 13,
+    "new_types": {
+     "pwrite": "abstract or other",
+     "atri": "deity",
+     "snkdxete": "royal name",
+     "kdi": "person",
+     "are": "action",
+     "qowi": "grammar word"
+    },
+    "all_types": {
+     "ntkmni": "royal name",
+     "pwrite": "abstract or other",
+     "atri": "deity",
+     "snkdxete": "royal name",
+     "kdi": "person",
+     "qo": "grammar word",
+     "st": "abstract or other",
+     "tewiseti": "abstract or other",
+     "wosi": "deity",
+     "are": "action",
+     "apedemk": "deity",
+     "qowi": "grammar word",
+     "ato": "food and offering"
+    },
+    "p": 0.33993201359728054,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:amni": {
+    "predicted": "food and offering",
+    "hits": 1,
+    "n": 3,
+    "new_types": {
+     "mlo": "quality"
+    },
+    "all_types": {
+     "mlo": "quality",
+     "at": "food and offering",
+     "qore": "state or court office"
+    },
+    "p": 0.28774245150969807,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:amnp": {
+    "predicted": "state or court office",
+    "hits": 0,
+    "n": 3,
+    "new_types": {
+     "soni": "priestly office",
+     "bedewi": "place"
+    },
+    "all_types": {
+     "amnote": "deity",
+     "soni": "priestly office",
+     "bedewi": "place"
+    },
+    "p": 1.0,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:beloloke": {
+    "predicted": "deity",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "npte": "place",
+     "amnp": "deity"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:kdise": {
+    "predicted": "food and offering",
+    "hits": 0,
+    "n": 4,
+    "new_types": {
+     "ssor": "state or court office",
+     "wosi": "deity",
+     "soni": "priestly office"
+    },
+    "all_types": {
+     "ssor": "state or court office",
+     "wosi": "deity",
+     "soni": "priestly office",
+     "peseto": "state or court office"
+    },
+    "p": 1.0,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:mlomrse": {
+    "predicted": "place",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "nlote": "place",
+     "teneke": "land and direction"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:mte": {
+    "predicted": "state or court office",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:peseto": {
+    "predicted": "kin",
+    "hits": 2,
+    "n": 4,
+    "new_types": {
+     "beloloke": "priestly office",
+     "sem": "kin",
+     "mhe": "quality"
+    },
+    "all_types": {
+     "beloloke": "priestly office",
+     "sem": "kin",
+     "ste": "kin",
+     "mhe": "quality"
+    },
+    "p": 0.08338332333533294,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:sem": {
+    "predicted": "food and offering",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "ato": "food and offering",
+     "peseto": "state or court office"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "AFTER:soreyi": {
+    "predicted": "deity",
+    "hits": 1,
+    "n": 7,
+    "new_types": {
+     "pilqe": "place",
+     "ant": "priestly office",
+     "at": "food and offering"
+    },
+    "all_types": {
+     "ato": "food and offering",
+     "pilqe": "place",
+     "wosi": "deity",
+     "ant": "priestly office",
+     "at": "food and offering",
+     "kdi": "person",
+     "qo": "grammar word"
+    },
+    "p": 0.914617076584683,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:wi": {
+    "predicted": "food and offering",
+    "hits": 1,
+    "n": 4,
+    "new_types": {
+     "stmdese": "state or court office",
+     "wosi": "deity",
+     "snte": "priestly office"
+    },
+    "all_types": {
+     "stmdese": "state or court office",
+     "wosi": "deity",
+     "snte": "priestly office",
+     "ato": "food and offering"
+    },
+    "p": 0.3183363327334533,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "AFTER:wosi": {
+    "predicted": "place",
+    "hits": 1,
+    "n": 3,
+    "new_types": {
+     "nlw": "grammar word"
+    },
+    "all_types": {
+     "soreyi": "deity",
+     "pilqe": "place",
+     "nlw": "grammar word"
+    },
+    "p": 0.356128774245151,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:BEGOTTEN": {
+    "predicted": "deity",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:END": {
+    "predicted": "deity",
+    "hits": 1,
+    "n": 9,
+    "new_types": {
+     "arikxror": "royal name",
+     "snptete": "divine or royal epithet",
+     "snkdxete": "royal name",
+     "nlw": "grammar word",
+     "wi": "kin",
+     "teneke": "land and direction"
+    },
+    "all_types": {
+     "arikxror": "royal name",
+     "snptete": "divine or royal epithet",
+     "lbxte": "action",
+     "snkdxete": "royal name",
+     "nlw": "grammar word",
+     "soreyi": "deity",
+     "wi": "kin",
+     "mlo": "quality",
+     "teneke": "land and direction"
+    },
+    "p": 0.7822435512897421,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:NUM": {
+    "predicted": "person",
+    "hits": 0,
+    "n": 1,
+    "new_types": {
+     "soreyi": "deity"
+    },
+    "all_types": {
+     "soreyi": "deity"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:RELATIVE": {
+    "predicted": "state or court office",
+    "hits": 2,
+    "n": 8,
+    "new_types": {
+     "mte": "kin",
+     "beloloke": "priestly office"
+    },
+    "all_types": {
+     "mte": "kin",
+     "peseto": "state or court office",
+     "beloloke": "priestly office",
+     "atiye": "place",
+     "pqr": "state or court office",
+     "amnote": "deity",
+     "npte": "place",
+     "amnp": "deity"
+    },
+    "p": 0.4579084183163367,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:amni": {
+    "predicted": "priestly office",
+    "hits": 2,
+    "n": 3,
+    "new_types": {
+     "ntkmni": "royal name",
+     "ant": "priestly office"
+    },
+    "all_types": {
+     "ntkmni": "royal name",
+     "ant": "priestly office",
+     "soni": "priestly office"
+    },
+    "p": 0.05558888222355529,
+    "p_holm": 1.0,
+    "control_p_holm": 0.19136172765446913
+   },
+   "BEFORE:amnp": {
+    "predicted": "priestly office",
+    "hits": 4,
+    "n": 7,
+    "new_types": {
+     "sleqene": "state or court office",
+     "are": "action"
+    },
+    "all_types": {
+     "ssor": "state or court office",
+     "ant": "priestly office",
+     "snte": "priestly office",
+     "sleqene": "state or court office",
+     "are": "action",
+     "slh": "priestly office",
+     "beloloke": "priestly office"
+    },
+    "p": 0.00639872025594881,
+    "p_holm": 0.14717056588682262,
+    "control_p_holm": 0.014397120575884822
+   },
+   "BEFORE:ant": {
+    "predicted": "kin",
+    "hits": 1,
+    "n": 2,
+    "new_types": {
+     "soreyi": "deity"
+    },
+    "all_types": {
+     "soreyi": "deity",
+     "ste": "kin"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:at": {
+    "predicted": "kin",
+    "hits": 0,
+    "n": 2,
+    "new_types": {
+     "soreyi": "deity"
+    },
+    "all_types": {
+     "amni": "deity",
+     "soreyi": "deity"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:ato": {
+    "predicted": "kin",
+    "hits": 2,
+    "n": 5,
+    "new_types": {
+     "mhe": "quality"
+    },
+    "all_types": {
+     "soreyi": "deity",
+     "sem": "kin",
+     "qowi": "grammar word",
+     "mhe": "quality",
+     "wi": "kin"
+    },
+    "p": 0.08578284343131373,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:mlo": {
+    "predicted": "food and offering",
+    "hits": 2,
+    "n": 6,
+    "new_types": {
+     "qowi": "grammar word",
+     "amni": "deity",
+     "ste": "kin",
+     "qor": "state or court office"
+    },
+    "all_types": {
+     "qowi": "grammar word",
+     "amni": "deity",
+     "ste": "kin",
+     "qor": "state or court office",
+     "at": "food and offering",
+     "ato": "food and offering"
+    },
+    "p": 0.09418116376724656,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:mlomrse": {
+    "predicted": "kin",
+    "hits": 2,
+    "n": 2,
+    "new_types": {
+     "mte": "kin",
+     "wi": "kin"
+    },
+    "all_types": {
+     "mte": "kin",
+     "wi": "kin"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:peseto": {
+    "predicted": "state or court office",
+    "hits": 1,
+    "n": 5,
+    "new_types": {
+     "stmdese": "state or court office",
+     "bedewi": "place",
+     "mhe": "quality"
+    },
+    "all_types": {
+     "stmdese": "state or court office",
+     "sem": "kin",
+     "kdise": "kin",
+     "bedewi": "place",
+     "mhe": "quality"
+    },
+    "p": 0.636872625474905,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BEFORE:wosi": {
+    "predicted": "priestly office",
+    "hits": 0,
+    "n": 5,
+    "new_types": {
+     "kdi": "person",
+     "kdise": "kin",
+     "mlo": "quality"
+    },
+    "all_types": {
+     "kdi": "person",
+     "qo": "grammar word",
+     "kdise": "kin",
+     "soreyi": "deity",
+     "mlo": "quality"
+    },
+    "p": 1.0,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "BETWEEN:NUM|NUM": {
+    "predicted": "food and offering",
+    "hits": 0,
+    "n": 0,
+    "new_types": {},
+    "all_types": {},
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "END:-l-o": {
+    "predicted": "state or court office",
+    "hits": 1,
+    "n": 6,
+    "new_types": {
+     "wi": "kin",
+     "kroro": "state or court office",
+     "ste": "kin",
+     "are": "action"
+    },
+    "all_types": {
+     "sem": "kin",
+     "wi": "kin",
+     "kroro": "state or court office",
+     "ste": "kin",
+     "mlo": "quality",
+     "are": "action"
+    },
+    "p": 0.8232353529294141,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "END:-l-o-wi": {
+    "predicted": "kin",
+    "hits": 3,
+    "n": 6,
+    "new_types": {
+     "mte": "kin"
+    },
+    "all_types": {
+     "kdi": "person",
+     "mte": "kin",
+     "kroro": "state or court office",
+     "ste": "kin",
+     "sem": "kin",
+     "mlo": "quality"
+    },
+    "p": 0.007198560287942412,
+    "p_holm": 0.15836832633473305,
+    "control_p_holm": 1.0
+   },
+   "END:-se-l-o": {
+    "predicted": "deity",
+    "hits": 1,
+    "n": 2,
+    "new_types": {},
+    "all_types": {
+     "kdi": "person",
+     "amni": "deity"
+    },
+    "p": null,
+    "p_holm": null,
+    "control_p_holm": 1.0
+   },
+   "END:-se-l-o-wi": {
+    "predicted": "deity",
+    "hits": 2,
+    "n": 3,
+    "new_types": {},
+    "all_types": {
+     "kdi": "person",
+     "amni": "deity",
+     "amnp": "deity"
+    },
+    "p": 0.14497100579884023,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   },
+   "END:-te-l-o-wi": {
+    "predicted": "place",
+    "hits": 2,
+    "n": 3,
+    "new_types": {
+     "phrse": "place"
+    },
+    "all_types": {
+     "nlote": "place",
+     "phrse": "place",
+     "teneke": "land and direction"
+    },
+    "p": 0.08838232353529295,
+    "p_holm": 1.0,
+    "control_p_holm": 1.0
+   }
+  },
+  "strict_p_holm": 0.39212157568486306
+ },
+ "method_passes_kind": false,
+ "method_passes_field": false,
+ "slots_passing_control_and_heldout_kind": [
+  "AFTER:BORN",
+  "AFTER:RELATIVE"
+ ],
+ "candidates": []
+}

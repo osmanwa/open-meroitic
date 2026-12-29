@@ -1,0 +1,459 @@
+{
+ "slots": 36,
+ "established_types_dev": 103,
+ "permutations": 5000,
+ "kind": {
+  "pairs": 305,
+  "hits": 134,
+  "accuracy": 0.43934426229508194,
+  "null_mean_accuracy": 0.264327868852459,
+  "p": 0.0009998000399920016,
+  "baseline_label": "title",
+  "baseline_accuracy": 0.3344262295081967,
+  "per_slot": {
+   "AFTER:BEGOTTEN": {
+    "hits": 13,
+    "n": 20,
+    "p": 0.0009998000399920016,
+    "p_holm": 0.032993401319736056
+   },
+   "AFTER:BLESSVERB": {
+    "hits": 3,
+    "n": 7,
+    "p": 0.42911417716456707,
+    "p_holm": 1.0
+   },
+   "AFTER:BORN": {
+    "hits": 10,
+    "n": 12,
+    "p": 0.0005998800239952009,
+    "p_holm": 0.020995800839832032
+   },
+   "AFTER:NUM": {
+    "hits": 6,
+    "n": 13,
+    "p": 0.2539492101579684,
+    "p_holm": 1.0
+   },
+   "AFTER:RELATIVE": {
+    "hits": 13,
+    "n": 18,
+    "p": 0.0007998400319936012,
+    "p_holm": 0.027194561087782444
+   },
+   "AFTER:START": {
+    "hits": 0,
+    "n": 17,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:amni": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.40731853629274145,
+    "p_holm": 1.0
+   },
+   "AFTER:amnp": {
+    "hits": 0,
+    "n": 7,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:beloloke": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:kdise": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:mlomrse": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:mte": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:peseto": {
+    "hits": 5,
+    "n": 7,
+    "p": 0.0633873225354929,
+    "p_holm": 1.0
+   },
+   "AFTER:sem": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.38752249550089984,
+    "p_holm": 1.0
+   },
+   "AFTER:soreyi": {
+    "hits": 3,
+    "n": 8,
+    "p": 0.4913017396520696,
+    "p_holm": 1.0
+   },
+   "AFTER:wi": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.37252549490101977,
+    "p_holm": 1.0
+   },
+   "AFTER:wosi": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.38452309538092383,
+    "p_holm": 1.0
+   },
+   "BEFORE:BEGOTTEN": {
+    "hits": 3,
+    "n": 7,
+    "p": 0.45570885822835433,
+    "p_holm": 1.0
+   },
+   "BEFORE:END": {
+    "hits": 5,
+    "n": 17,
+    "p": 0.6862627474505099,
+    "p_holm": 1.0
+   },
+   "BEFORE:NUM": {
+    "hits": 6,
+    "n": 11,
+    "p": 0.11077784443111378,
+    "p_holm": 1.0
+   },
+   "BEFORE:RELATIVE": {
+    "hits": 8,
+    "n": 15,
+    "p": 0.07578484303139373,
+    "p_holm": 1.0
+   },
+   "BEFORE:amni": {
+    "hits": 4,
+    "n": 5,
+    "p": 0.054989002199560086,
+    "p_holm": 1.0
+   },
+   "BEFORE:amnp": {
+    "hits": 8,
+    "n": 9,
+    "p": 0.0001999600079984003,
+    "p_holm": 0.007198560287942411
+   },
+   "BEFORE:ant": {
+    "hits": 3,
+    "n": 5,
+    "p": 0.3205358928214357,
+    "p_holm": 1.0
+   },
+   "BEFORE:at": {
+    "hits": 4,
+    "n": 6,
+    "p": 0.14437112577484504,
+    "p_holm": 1.0
+   },
+   "BEFORE:ato": {
+    "hits": 6,
+    "n": 15,
+    "p": 0.5960807838432314,
+    "p_holm": 1.0
+   },
+   "BEFORE:mlo": {
+    "hits": 3,
+    "n": 5,
+    "p": 0.32693461307738453,
+    "p_holm": 1.0
+   },
+   "BEFORE:mlomrse": {
+    "hits": 3,
+    "n": 5,
+    "p": 0.3165366926614677,
+    "p_holm": 1.0
+   },
+   "BEFORE:peseto": {
+    "hits": 3,
+    "n": 8,
+    "p": 0.4767046590681864,
+    "p_holm": 1.0
+   },
+   "BEFORE:wosi": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BETWEEN:NUM|NUM": {
+    "hits": 4,
+    "n": 6,
+    "p": 0.11197760447910418,
+    "p_holm": 1.0
+   },
+   "END:-l-o": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "END:-l-o-wi": {
+    "hits": 4,
+    "n": 6,
+    "p": 0.15856828634273146,
+    "p_holm": 1.0
+   },
+   "END:-se-l-o": {
+    "hits": 3,
+    "n": 9,
+    "p": 0.5342931413717257,
+    "p_holm": 1.0
+   },
+   "END:-se-l-o-wi": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "END:-te-l-o-wi": {
+    "hits": 2,
+    "n": 6,
+    "p": 0.43431313737252547,
+    "p_holm": 1.0
+   }
+  }
+ },
+ "field": {
+  "pairs": 305,
+  "hits": 75,
+  "accuracy": 0.2459016393442623,
+  "null_mean_accuracy": 0.11818950819672132,
+  "p": 0.0015996800639872025,
+  "baseline_label": "state or court office",
+  "baseline_accuracy": 0.17704918032786884,
+  "per_slot": {
+   "AFTER:BEGOTTEN": {
+    "hits": 0,
+    "n": 20,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:BLESSVERB": {
+    "hits": 3,
+    "n": 7,
+    "p": 0.18316336732653468,
+    "p_holm": 1.0
+   },
+   "AFTER:BORN": {
+    "hits": 7,
+    "n": 12,
+    "p": 0.0015996800639872025,
+    "p_holm": 0.05598880223955209
+   },
+   "AFTER:NUM": {
+    "hits": 0,
+    "n": 13,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:RELATIVE": {
+    "hits": 8,
+    "n": 18,
+    "p": 0.003999200159968006,
+    "p_holm": 0.13597280543891221
+   },
+   "AFTER:START": {
+    "hits": 6,
+    "n": 17,
+    "p": 0.05138972205558888,
+    "p_holm": 1.0
+   },
+   "AFTER:amni": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:amnp": {
+    "hits": 0,
+    "n": 7,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:beloloke": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:kdise": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:mlomrse": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:mte": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:peseto": {
+    "hits": 4,
+    "n": 7,
+    "p": 0.04859028194361128,
+    "p_holm": 1.0
+   },
+   "AFTER:sem": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:soreyi": {
+    "hits": 0,
+    "n": 8,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "AFTER:wi": {
+    "hits": 1,
+    "n": 6,
+    "p": 0.3233353329334133,
+    "p_holm": 1.0
+   },
+   "AFTER:wosi": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.15556888622275544,
+    "p_holm": 1.0
+   },
+   "BEFORE:BEGOTTEN": {
+    "hits": 0,
+    "n": 7,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BEFORE:END": {
+    "hits": 4,
+    "n": 17,
+    "p": 0.3795240951809638,
+    "p_holm": 1.0
+   },
+   "BEFORE:NUM": {
+    "hits": 0,
+    "n": 11,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BEFORE:RELATIVE": {
+    "hits": 0,
+    "n": 15,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BEFORE:amni": {
+    "hits": 4,
+    "n": 5,
+    "p": 0.0057988402319536095,
+    "p_holm": 0.19136172765446913
+   },
+   "BEFORE:amnp": {
+    "hits": 7,
+    "n": 9,
+    "p": 0.0003999200159968006,
+    "p_holm": 0.014397120575884822
+   },
+   "BEFORE:ant": {
+    "hits": 3,
+    "n": 5,
+    "p": 0.11517696460707859,
+    "p_holm": 1.0
+   },
+   "BEFORE:at": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.15696860627874426,
+    "p_holm": 1.0
+   },
+   "BEFORE:ato": {
+    "hits": 5,
+    "n": 15,
+    "p": 0.22735452909418116,
+    "p_holm": 1.0
+   },
+   "BEFORE:mlo": {
+    "hits": 0,
+    "n": 5,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BEFORE:mlomrse": {
+    "hits": 2,
+    "n": 5,
+    "p": 0.1957608478304339,
+    "p_holm": 1.0
+   },
+   "BEFORE:peseto": {
+    "hits": 3,
+    "n": 8,
+    "p": 0.235752849430114,
+    "p_holm": 1.0
+   },
+   "BEFORE:wosi": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "BETWEEN:NUM|NUM": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "END:-l-o": {
+    "hits": 0,
+    "n": 6,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   "END:-l-o-wi": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.17896420715856828,
+    "p_holm": 1.0
+   },
+   "END:-se-l-o": {
+    "hits": 3,
+    "n": 9,
+    "p": 0.2623475304939012,
+    "p_holm": 1.0
+   },
+   "END:-se-l-o-wi": {
+    "hits": 3,
+    "n": 5,
+    "p": 0.08858228354329134,
+    "p_holm": 1.0
+   },
+   "END:-te-l-o-wi": {
+    "hits": 3,
+    "n": 6,
+    "p": 0.1241751649670066,
+    "p_holm": 1.0
+   }
+  }
+ }
+}

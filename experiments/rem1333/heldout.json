@@ -1,0 +1,81 @@
+{
+ "side": "heldout",
+ "texts": 97,
+ "types": 680,
+ "t": {
+  "sign": "t",
+  "pairs": [
+   [
+    "dxelowi",
+    "tdxelowi"
+   ]
+  ],
+  "stems": 1,
+  "null_mean": 0.278,
+  "p": 0.2546745325467453,
+  "types_with_sign": 41,
+  "types_tested": 624,
+  "verblike_rests": 4,
+  "p_holm": 0.2823717628237176,
+  "stems_not_paired_in_dev": []
+ },
+ "te": {
+  "sign": "te",
+  "pairs": [
+   [
+    "dxelowi",
+    "tedxelowi"
+   ]
+  ],
+  "stems": 1,
+  "null_mean": 0.1463,
+  "p": 0.1411858814118588,
+  "types_with_sign": 27,
+  "types_tested": 624,
+  "verblike_rests": 4,
+  "p_holm": 0.2823717628237176,
+  "stems_not_paired_in_dev": []
+ },
+ "controls": {
+  "p": {
+   "sign": "p",
+   "pairs": [
+    [
+     "holkete",
+     "pholkete"
+    ]
+   ],
+   "stems": 1,
+   "null_mean": 0.594,
+   "p": 0.5327467253274673,
+   "types_with_sign": 73,
+   "types_tested": 624,
+   "verblike_rests": 4
+  },
+  "y": {
+   "sign": "y",
+   "pairs": [],
+   "stems": 0,
+   "null_mean": 0.3568,
+   "p": 1.0,
+   "types_with_sign": 47,
+   "types_tested": 624,
+   "verblike_rests": 4
+  },
+  "e": {
+   "sign": "e",
+   "pairs": [
+    [
+     "lxte",
+     "elxte"
+    ]
+   ],
+   "stems": 1,
+   "null_mean": 0.0749,
+   "p": 0.0731926807319268,
+   "types_with_sign": 13,
+   "types_tested": 624,
+   "verblike_rests": 4
+  }
+ }
+}

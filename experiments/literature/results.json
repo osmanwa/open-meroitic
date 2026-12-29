@@ -1,0 +1,32 @@
+{
+ "rows": 47,
+ "distinct_forms": 45,
+ "by_status": {
+  "proposed": 24,
+  "settled": 21,
+  "rejected": 2
+ },
+ "by_kind": {
+  "new form": 17,
+  "grammar": 5,
+  "new meaning": 11,
+  "changed meaning": 4,
+  "rival meaning": 3,
+  "rejected meaning": 2,
+  "missing from lexicon": 3,
+  "status change": 2
+ },
+ "by_source": {
+  "G22": 11,
+  "B22": 6,
+  "S21": 12,
+  "D7": 5,
+  "H17": 4,
+  "S24": 5,
+  "S22": 3,
+  "U22": 1
+ },
+ "sources_read": 9,
+ "tests_run_on_meroitic_data": 0,
+ "counts_toward_the_25": 0
+}

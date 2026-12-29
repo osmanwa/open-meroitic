@@ -1,0 +1,50 @@
+{
+ "title_entries": 308,
+ "loans": [
+  {
+   "meroitic": "ant",
+   "pool": 308,
+   "rank_pessimistic": 48,
+   "better": 39
+  },
+  {
+   "meroitic": "apote",
+   "pool": 309,
+   "rank_pessimistic": 1,
+   "better": 0
+  },
+  {
+   "meroitic": "pelmos",
+   "pool": 308,
+   "rank_pessimistic": 16,
+   "better": 11
+  },
+  {
+   "meroitic": "perite",
+   "pool": 309,
+   "rank_pessimistic": 86,
+   "better": 66
+  },
+  {
+   "meroitic": "ssor",
+   "pool": 309,
+   "rank_pessimistic": 86,
+   "better": 39
+  },
+  {
+   "meroitic": "peseto",
+   "pool": 308,
+   "rank_pessimistic": 178,
+   "better": 114
+  },
+  {
+   "meroitic": "plsn",
+   "pool": 308,
+   "rank_pessimistic": 17,
+   "better": 12
+  }
+ ],
+ "top10": 1,
+ "n": 7,
+ "median_rank_pessimistic": 48.0
+}

@@ -1,0 +1,624 @@
+{
+ "registered": {
+  "n_mothers": 19,
+  "n_fathers": 17,
+  "auc": 0.7616099071207431,
+  "p_all": 0.0039998000099995,
+  "p_within_site": 0.007699615019249037,
+  "site_table": {
+   "Arminna": [
+    2,
+    1
+   ],
+   "Debeira West": [
+    1,
+    1
+   ],
+   "Karanog": [
+    0,
+    2
+   ],
+   "Kerma": [
+    1,
+    0
+   ],
+   "Nag Gamus": [
+    2,
+    2
+   ],
+   "Nag Gamus region": [
+    5,
+    3
+   ],
+   "Qustul": [
+    1,
+    0
+   ],
+   "Sedeinga": [
+    2,
+    1
+   ],
+   "not stated in MN6": [
+    4,
+    6
+   ],
+   "see MN4": [
+    1,
+    1
+   ]
+  },
+  "S1_family_rule": {
+   "n_mothers": 17,
+   "n_fathers": 17,
+   "auc": 0.7612456747404844,
+   "p": 0.0039998000099995
+  },
+  "S2_no_shared_run_of_5": {
+   "n_mothers": 13,
+   "n_fathers": 14,
+   "auc": 0.8736263736263736,
+   "p": 0.00039998000099995
+  },
+  "names_up_to_12_letters": {
+   "n_mothers": 16,
+   "n_fathers": 11,
+   "auc": 0.9261363636363636,
+   "p": 9.99950002499875e-05
+  },
+  "names_over_12_letters": {
+   "n_mothers": 3,
+   "n_fathers": 6,
+   "auc": 0.2777777777777778,
+   "p": 0.8635568221588921
+  },
+  "same_text": {
+   "texts": 8,
+   "mother_higher": 7,
+   "p_sign": 0.03515625
+  },
+  "names": [
+   [
+    "xrwtelipileqemdtni",
+    0,
+    0.484,
+    "Karanog"
+   ],
+   [
+    "tebwewwitni",
+    0,
+    0.317,
+    "Karanog"
+   ],
+   [
+    "meteseyne",
+    0,
+    0.472,
+    "Nag Gamus region"
+   ],
+   [
+    "ktoyli",
+    1,
+    0.551,
+    "Arminna"
+   ],
+   [
+    "ktoyetd",
+    1,
+    0.685,
+    "Arminna"
+   ],
+   [
+    "wetrrintemhbli",
+    0,
+    0.099,
+    "Sedeinga"
+   ],
+   [
+    "aboroy",
+    0,
+    0.574,
+    "not stated in MN6"
+   ],
+   [
+    "yeyitidye",
+    1,
+    0.93,
+    "not stated in MN6"
+   ],
+   [
+    "ameroye",
+    0,
+    0.592,
+    "Nag Gamus"
+   ],
+   [
+    "boqeke",
+    1,
+    0.736,
+    "Nag Gamus"
+   ],
+   [
+    "yele",
+    1,
+    0.677,
+    "Nag Gamus region"
+   ],
+   [
+    "pmreye",
+    0,
+    0.627,
+    "see MN4"
+   ],
+   [
+    "kdiliye",
+    1,
+    0.953,
+    "see MN4"
+   ],
+   [
+    "dbonelhmeteyeteriasemiyetedli",
+    1,
+    0.202,
+    "not stated in MN6"
+   ],
+   [
+    "woswetneyinoqelisowye",
+    1,
+    0.577,
+    "Sedeinga"
+   ],
+   [
+    "mresemeteyewiadomiye",
+    1,
+    0.193,
+    "Debeira West"
+   ],
+   [
+    "psdlhyetekeli",
+    0,
+    0.499,
+    "Debeira West"
+   ],
+   [
+    "miyeteli",
+    1,
+    0.578,
+    "Nag Gamus region"
+   ],
+   [
+    "mni",
+    0,
+    0.436,
+    "Nag Gamus region"
+   ],
+   [
+    "ihesito",
+    1,
+    0.617,
+    "not stated in MN6"
+   ],
+   [
+    "etsible",
+    0,
+    0.476,
+    "not stated in MN6"
+   ],
+   [
+    "arbrye",
+    1,
+    0.85,
+    "not stated in MN6"
+   ],
+   [
+    "pesebse",
+    1,
+    0.89,
+    "Nag Gamus"
+   ],
+   [
+    "axetkkid",
+    0,
+    0.397,
+    "Nag Gamus"
+   ],
+   [
+    "tmetemome",
+    0,
+    0.113,
+    "not stated in MN6"
+   ],
+   [
+    "xmtetekdiyetete",
+    0,
+    0.934,
+    "Arminna"
+   ],
+   [
+    "piyese",
+    1,
+    0.885,
+    "Nag Gamus region"
+   ],
+   [
+    "dxeye",
+    1,
+    0.78,
+    "Sedeinga"
+   ],
+   [
+    "myeqopresible",
+    0,
+    0.581,
+    "not stated in MN6"
+   ],
+   [
+    "mesenl",
+    0,
+    0.489,
+    "Nag Gamus region"
+   ],
+   [
+    "pqdl",
+    1,
+    0.547,
+    "Nag Gamus region"
+   ],
+   [
+    "anqimkse",
+    1,
+    0.598,
+    "Kerma"
+   ],
+   [
+    "sedxnyitokeqoodslipeboliedxliendpo",
+    0,
+    0.878,
+    "not stated in MN6"
+   ],
+   [
+    "yibretey",
+    0,
+    0.129,
+    "not stated in MN6"
+   ],
+   [
+    "kdikir",
+    1,
+    0.672,
+    "Nag Gamus region"
+   ],
+   [
+    "ameteye",
+    1,
+    0.508,
+    "Qustul"
+   ]
+  ]
+ },
+ "repaired": {
+  "n_mothers": 22,
+  "n_fathers": 19,
+  "auc": 0.7057416267942583,
+  "p_all": 0.01184940752962352,
+  "p_within_site": 0.029698515074246288,
+  "site_table": {
+   "Arminna": [
+    2,
+    1
+   ],
+   "Debeira West": [
+    1,
+    1
+   ],
+   "Karanog": [
+    0,
+    2
+   ],
+   "Kerma": [
+    1,
+    0
+   ],
+   "Nag Gamus": [
+    2,
+    3
+   ],
+   "Nag Gamus region": [
+    5,
+    3
+   ],
+   "Qustul": [
+    1,
+    0
+   ],
+   "Sedeinga": [
+    3,
+    1
+   ],
+   "not stated in MN6": [
+    5,
+    6
+   ],
+   "see MN4": [
+    2,
+    2
+   ]
+  },
+  "S1_family_rule": {
+   "n_mothers": 20,
+   "n_fathers": 19,
+   "auc": 0.7,
+   "p": 0.017399130043497826
+  },
+  "S2_no_shared_run_of_5": {
+   "n_mothers": 15,
+   "n_fathers": 16,
+   "auc": 0.8291666666666667,
+   "p": 0.0007999600019999
+  },
+  "names_up_to_12_letters": {
+   "n_mothers": 19,
+   "n_fathers": 13,
+   "auc": 0.8299595141700404,
+   "p": 0.0007999600019999
+  },
+  "names_over_12_letters": {
+   "n_mothers": 3,
+   "n_fathers": 6,
+   "auc": 0.2777777777777778,
+   "p": 0.8659567021648917
+  },
+  "same_text": {
+   "texts": 9,
+   "mother_higher": 7,
+   "p_sign": 0.08984375
+  },
+  "names": [
+   [
+    "xrwtelipileqemdtni",
+    0,
+    0.484,
+    "Karanog"
+   ],
+   [
+    "tebwewwitni",
+    0,
+    0.317,
+    "Karanog"
+   ],
+   [
+    "mlisdse",
+    1,
+    0.881,
+    "Sedeinga"
+   ],
+   [
+    "meteseyne",
+    0,
+    0.472,
+    "Nag Gamus region"
+   ],
+   [
+    "ktoyli",
+    1,
+    0.551,
+    "Arminna"
+   ],
+   [
+    "ktoyetd",
+    1,
+    0.685,
+    "Arminna"
+   ],
+   [
+    "wetrrintemhbli",
+    0,
+    0.099,
+    "Sedeinga"
+   ],
+   [
+    "aboroy",
+    0,
+    0.574,
+    "not stated in MN6"
+   ],
+   [
+    "yeyitidye",
+    1,
+    0.93,
+    "not stated in MN6"
+   ],
+   [
+    "ameroye",
+    0,
+    0.592,
+    "Nag Gamus"
+   ],
+   [
+    "boqeke",
+    1,
+    0.736,
+    "Nag Gamus"
+   ],
+   [
+    "yele",
+    1,
+    0.677,
+    "Nag Gamus region"
+   ],
+   [
+    "setebolh",
+    0,
+    0.218,
+    "see MN4"
+   ],
+   [
+    "sweremeteli",
+    1,
+    0.055,
+    "see MN4"
+   ],
+   [
+    "teweli",
+    1,
+    0.327,
+    "not stated in MN6"
+   ],
+   [
+    "pmreye",
+    0,
+    0.627,
+    "see MN4"
+   ],
+   [
+    "kdiliye",
+    1,
+    0.953,
+    "see MN4"
+   ],
+   [
+    "pesebixtkkid",
+    0,
+    0.674,
+    "Nag Gamus"
+   ],
+   [
+    "dbonelhmeteyeteriasemiyetedli",
+    1,
+    0.202,
+    "not stated in MN6"
+   ],
+   [
+    "woswetneyinoqelisowye",
+    1,
+    0.577,
+    "Sedeinga"
+   ],
+   [
+    "mresemeteyewiadomiye",
+    1,
+    0.193,
+    "Debeira West"
+   ],
+   [
+    "psdlhyetekeli",
+    0,
+    0.499,
+    "Debeira West"
+   ],
+   [
+    "miyeteli",
+    1,
+    0.578,
+    "Nag Gamus region"
+   ],
+   [
+    "mni",
+    0,
+    0.436,
+    "Nag Gamus region"
+   ],
+   [
+    "ihesito",
+    1,
+    0.617,
+    "not stated in MN6"
+   ],
+   [
+    "etsible",
+    0,
+    0.476,
+    "not stated in MN6"
+   ],
+   [
+    "arbrye",
+    1,
+    0.85,
+    "not stated in MN6"
+   ],
+   [
+    "pesebse",
+    1,
+    0.89,
+    "Nag Gamus"
+   ],
+   [
+    "axetkkid",
+    0,
+    0.397,
+    "Nag Gamus"
+   ],
+   [
+    "tmetemome",
+    0,
+    0.113,
+    "not stated in MN6"
+   ],
+   [
+    "xmtetekdiyetete",
+    0,
+    0.934,
+    "Arminna"
+   ],
+   [
+    "piyese",
+    1,
+    0.885,
+    "Nag Gamus region"
+   ],
+   [
+    "dxeye",
+    1,
+    0.78,
+    "Sedeinga"
+   ],
+   [
+    "myeqopresible",
+    0,
+    0.581,
+    "not stated in MN6"
+   ],
+   [
+    "mesenl",
+    0,
+    0.489,
+    "Nag Gamus region"
+   ],
+   [
+    "pqdl",
+    1,
+    0.547,
+    "Nag Gamus region"
+   ],
+   [
+    "anqimkse",
+    1,
+    0.598,
+    "Kerma"
+   ],
+   [
+    "sedxnyitokeqoodslipeboliedxliendpo",
+    0,
+    0.878,
+    "not stated in MN6"
+   ],
+   [
+    "yibretey",
+    0,
+    0.129,
+    "not stated in MN6"
+   ],
+   [
+    "kdikir",
+    1,
+    0.672,
+    "Nag Gamus region"
+   ],
+   [
+    "ameteye",
+    1,
+    0.508,
+    "Qustul"
+   ]
+  ]
+ }
+}
