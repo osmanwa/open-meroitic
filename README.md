@@ -72,6 +72,8 @@ Every claim carries an evidence class: A established scholarship, B a strong sch
 | Someone with a proposed reading | [Submit it](https://github.com/osmanwa/open-meroitic/issues/new?template=submit-reading.yml). It is tested the same way as ours |
 | A programmer or statistician | Take a task from the [board](board/README.md), or try to break a finding |
 
+Contact: contact@meroe.io
+
 The rules of evidence are in [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/AGENT_BRIEF.md](docs/AGENT_BRIEF.md).
 
 ## Reading an entry
