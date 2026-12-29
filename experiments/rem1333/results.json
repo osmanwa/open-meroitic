@@ -25,7 +25,7 @@
  },
  "task12": {
   "prereg": "prereg/2026-12-29_rem1333.md",
-  "seal_commit": "27851df",
+  "seal_commit": "ada299f",
   "dev": {
    "texts": 296,
    "types": 2210,

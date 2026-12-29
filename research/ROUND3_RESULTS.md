@@ -1,6 +1,6 @@
 # Round 3: results of the predictions, and two new readings
 
-The predictions are in `prereg/2026_round3.md`. The test code was committed (e43506f) before the typed texts were read for it.
+The predictions are in `prereg/2026_round3.md`. The test code was committed (944cfcc) before the typed texts were read for it.
 
 **New data.** 184 texts typed from page images of the *Meroitic Newsletter*. 33 were dropped as copies or as texts already held, which leaves 151. The typed texts are under copyright and are not in this repository. The readers estimate 95 to 99% of signs agree with the print. Nobody has checked that independently.
 

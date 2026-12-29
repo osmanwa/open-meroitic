@@ -42,7 +42,7 @@ Read in full or searched as text (local copies in `vendor/`, not in the reposito
 
 **Answer: yes for one stem, and it is already in print. The statistical test cannot tell *t-* from chance.**
 
-Sealed plan: `prereg/2026-12-29_rem1333.md` (commit 27851df, sealed with the code and `dev.json` before the held-out run).
+Sealed plan: `prereg/2026-12-29_rem1333.md` (commit ada299f, sealed with the code and `dev.json` before the held-out run).
 
 Test: count stems X such that X and *t*X are both word types on one side of the split, X has two or more signs, and X is verb-like by form (lexicon verb, filiation predicate, or blessing verb). Null: first signs shuffled among types of the same length, 10,000 times.
 

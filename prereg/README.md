@@ -37,12 +37,12 @@ The check runs on every pull request. A sealed file that no longer matches its l
 
 | File | Sealed | Notes |
 |---|---|---|
-| `2026_round3.md` | commit `f8ce09a`, 23 December 2026 | Five predictions about names and blessing verbs, and the accounts test. Results: `research/ROUND3_RESULTS.md` |
+| `2026_round3.md` | commit `fbb50a2`, 23 December 2026 | Five predictions about names and blessing verbs, and the accounts test. Results: `research/ROUND3_RESULTS.md` |
 
-**The round 3 file was sealed by commit, before hashing existed.** It was committed as `research/PREREGISTRATION_ROUND3.md` in `f8ce09a` ("Fix predictions before reading new texts"). The test code followed in `e43506f` and the results in `027d829`. The file was moved here unchanged when this folder was made, and its hash was added to `HASHES.txt` at that point. The time on its line is the time of commit `f8ce09a`. Anyone can confirm the file is unchanged:
+**The round 3 file was sealed by commit, before hashing existed.** It was committed as `research/PREREGISTRATION_ROUND3.md` in `fbb50a2` ("Fix predictions before reading new texts"). The test code followed in `944cfcc` and the results in `f526dab`. The file was moved here unchanged when this folder was made, and its hash was added to `HASHES.txt` at that point. The time on its line is the time of commit `fbb50a2`. Anyone can confirm the file is unchanged:
 
 ```
-git show f8ce09a:research/PREREGISTRATION_ROUND3.md | shasum -a 256
+git show fbb50a2:research/PREREGISTRATION_ROUND3.md | shasum -a 256
 ```
 
 The test code for round 3 was not sealed by hash. The results commit changed `src/validation/round3.py` to add a second run with a repaired duplicate rule. That run is reported as after the fact, and the registered rule is still the default in the code.

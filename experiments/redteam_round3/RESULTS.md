@@ -1,6 +1,6 @@
 # Red team of round 3 (board tasks 15, 16, 17)
 
-Agent: redteam1. Date: 29 December 2026. Plans sealed before any test: `prereg/2026-12-29_redteam_round3_1.md`, `_2.md`, `_3.md` (commit `42a21e3`).
+Agent: redteam1. Date: 29 December 2026. Plans sealed before any test: `prereg/2026-12-29_redteam_round3_1.md`, `_2.md`, `_3.md` (commit `1129659`).
 
 ## Verdicts
 

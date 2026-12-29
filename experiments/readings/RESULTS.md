@@ -37,7 +37,7 @@ The counts by number range are in `results_analysis.json`. For the 91 ids in REM
 
 ## Task 5. Blind re-reading
 
-Sealed plan: `prereg/2026-12-29_readings.md` (commit `ef5e06f`), with the sample and the scoring script. The readings were sealed by `prereg/2026-12-29_readings_2.md` (commit `206ee8b`) before the script was run. It was run once.
+Sealed plan: `prereg/2026-12-29_readings.md` (commit `b37e99b`), with the sample and the scoring script. The readings were sealed by `prereg/2026-12-29_readings_2.md` (commit `bc715bf`) before the script was run. It was run once.
 
 ### Design
 

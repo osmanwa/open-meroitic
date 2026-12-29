@@ -2,7 +2,7 @@
 
 **Verdict: negative. No candidate reading.** A matcher that knows only sound correspondences does far better than chance at finding the donor of a known loan (p = 0.0001 on both lists), but it cannot name the donor: the true word is in the first ten for 2 of 18 known loans in the Demotic list and for 0 of 12 in the Coptic list. The sealed pass mark was half of them. The matcher was therefore not run on unknown words, as the plan requires.
 
-Plan: `prereg/2026-12-29_loans.md`, sealed in commit `7c34864` together with `matcher.py`, `known_loans.csv` and `build_lists.py`, before any Meroitic word was scored against any donor form. Numbers: `results.json`, `control.json`, `posthoc.json`.
+Plan: `prereg/2026-12-29_loans.md`, sealed in commit `4bfc24e` together with `matcher.py`, `known_loans.csv` and `build_lists.py`, before any Meroitic word was scored against any donor form. Numbers: `results.json`, `control.json`, `posthoc.json`.
 
 ## Task 1. The loans already known
 

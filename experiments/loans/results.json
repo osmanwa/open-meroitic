@@ -1,7 +1,7 @@
 {
  "verdict": "negative: the control passes the signal mark and fails the top-10 mark on both lists; nothing was run on unknown words",
  "prereg": "prereg/2026-12-29_loans.md",
- "seal_commit": "7c34864",
+ "seal_commit": "4bfc24e",
  "known_loans": {
   "rows": 51,
   "settled": 15,
