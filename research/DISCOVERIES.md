@@ -107,7 +107,7 @@ No finding reached class C (new, with several independent lines of evidence). C1
 - **Rests on:** Griffith's lettering stages
 - **Reproduce:** `src/inference/chronology.py`
 
-### C13. In REM 1333 *tdmlo* and *ttmdebxelo*, which follow counts of 72 and 100 donkeys, are verbs for taking them. *tdmlo* may contain the known verb *dm* 'take, receive'.
+### C13. In REM 1333 *tdmlo* and *ttmdebxelo* follow counts of 72 and 100 donkeys and look like verb forms with a plural object. *tdmlo* may contain the known verb *dm* 'take, receive'. What each word means is not known.
 
 - **Class:** D. **Status:** open; needs a new photograph of lines 20, 21 and 24
 - **Is it new?** The general idea is in print: Carrier (2001, p. 33) guessed that men were killed and livestock captured, and Rilly (2020) says the *-l-o* forms after counted animals in this text are participles of verbs like 'take'. The readings of these two words were not found in Rilly 2003 (both volumes), Rilly 2016, 2020 or 2022, Carrier 2001 or the Newsletter. Millet 1996, Rilly 2007 and 2010, and Rilly and de Voogt 2012 were not read in full, so they may be in print.

@@ -7,7 +7,9 @@ A prediction counts only if it was written down and sealed before the test was r
 1. Write `prereg/YYYY-MM-DD_<area>.md`. It must state:
    - the hypothesis;
    - the exact test, and which side of `data/splits.json` or which new texts it runs on;
-   - the null;
+   - the one main test, and every other test in the same family (all are corrected together, Holm);
+   - the unit that is counted (text family, object, person), and the null, which must keep site, kind of text and word frequency as they are;
+   - the smallest effect worth finding and the power to find it, by simulation;
    - the pass mark;
    - the known-answer control: which established words are hidden, and what counts as recovering them;
    - how many tests the file fixes;
@@ -22,7 +24,7 @@ A prediction counts only if it was written down and sealed before the test was r
    ```
    Append only, for example with `>>`. Never edit or remove a line.
 4. Commit the file and its line on their own, before any commit that holds results. The commit time is the public record that the prediction came first.
-5. Do not edit a sealed file. If the plan has to change, write a new file, seal it, and say in the results why it changed. A script or table that the plan fixes can be sealed the same way.
+5. Do not edit a sealed file, and do not seal the same path twice: the check fails on both. If the plan has to change, write a new file with a new name, seal it, and say in the results why it changed. A script or table that the plan fixes can be sealed the same way.
 
 ## The check
 
@@ -31,7 +33,9 @@ python scripts/check_prereg_hashes.py                  # every sealed file still
 python scripts/check_prereg_hashes.py --base origin/main   # and HASHES.txt has only grown since that revision
 ```
 
-The check runs on every pull request. A sealed file that no longer matches its line fails it. So does a line that was changed or removed.
+The check runs on every pull request. A sealed file that no longer matches its line fails it. So does a path sealed twice, and a line that was changed, removed or moved.
+
+What the check does not prove: that nobody looked at the outcome before sealing. The public record for that is the order of commits on GitHub, which is why the sealed file is pushed on its own before any results.
 
 ## What is sealed so far
 

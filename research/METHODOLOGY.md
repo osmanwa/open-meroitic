@@ -15,6 +15,24 @@ A established scholarship. B a strong scholarly proposal, or a measurement that 
 
 Nothing in this project reached class C.
 
+## What counts toward the 25
+
+Fixed on 29 December 2026, before anything has been counted. The unit is one sense of one dictionary word.
+
+| Result | Counted? |
+|---|---|
+| A meaning for a word that has none in print | Yes |
+| A second, clearly different sense of a known word, with its own evidence | Yes |
+| A new spelling or inflected form of a known word | No |
+| A broad field only ("a title", "an animal", "a verb of giving") | No |
+| Confirming a meaning that is already proposed in print | No. Recorded apart, as a confirmation |
+| A personal name or place name identified | No |
+| A grammatical ending or rule | No. Recorded apart |
+
+Each candidate is written up with: the dictionary form, the proposed sense, the nearest competing sense, every occurrence used, which books were checked for it and which could not be read, and what result would reject it. The specialist accepts that sense of that word, by name and in public. "Plausible" is not acceptance.
+
+Three kinds of review are kept apart on every claim: an automated red team (another agent tries to break it), an independent re-run by a person with their own code, and judgement by a specialist. So far only the first has happened.
+
 ## Models
 
 | Question | Method | Checked against |

@@ -1,4 +1,4 @@
-// Menu, table filter and table sort. No dependencies.
+// Menu, table filter (kept in the address, so a search can be shared) and table sort. No dependencies.
 (function () {
   var b = document.querySelector(".burger"), n = document.querySelector(".top nav");
   if (b) b.addEventListener("click", function () { var o = n.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
@@ -14,6 +14,9 @@
         r.hidden = !ok; if (ok) k++;
       });
       c.textContent = k + " of " + rows.length;
+      var u = new URLSearchParams();
+      ["s", "q", "g"].forEach(function (k) { if (f.elements[k] && f.elements[k].value) u.set(k, f.elements[k].value); });
+      var qs = u.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
     }
     f.addEventListener("input", run); f.addEventListener("submit", function (e) { e.preventDefault(); }); run();
   });

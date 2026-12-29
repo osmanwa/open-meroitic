@@ -32,6 +32,20 @@ This repository holds 773 inscriptions from open sources, a word-by-word gloss o
 
 **[Read the texts on the site](https://openmeroitic.org/)** · [Findings](https://openmeroitic.org/findings.html) · [Closed routes](https://openmeroitic.org/closed.html) · [For specialists](https://openmeroitic.org/experts.html) · [Contribute](CONTRIBUTING.md)
 
+## Run it
+
+Works from a clean checkout. No downloads beyond the Python packages.
+
+```
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pytest -q tests                  # the tests
+.venv/bin/python scripts/check.py                    # must report 0 problems
+.venv/bin/python scripts/check_prereg_hashes.py      # every sealed file still matches its hash
+.venv/bin/python site/build.py                       # the whole site, into site/dist
+```
+
+`./run_all.sh` re-runs every analysis as well. Some of its steps need the source downloads in `vendor/`, which are not in the repository; see [Rebuilding](#rebuilding).
+
 ## What counts as a new meaning
 
 A reading counts toward the 25 only when all four hold:
@@ -40,6 +54,8 @@ A reading counts toward the 25 only when all four hold:
 2. **Held-out texts.** It holds on texts it was not fitted to, against a stated null.
 3. **Red team.** Someone who did not make the claim tries to break it and fails.
 4. **A specialist accepts it,** by name and in public.
+
+What is and is not counted (a new spelling of a known word is not, nor a broad field such as "a title") is fixed in [research/METHODOLOGY.md](research/METHODOLOGY.md#what-counts-toward-the-25).
 
 Every claim carries an evidence class: A established scholarship, B a strong scholarly proposal or a measurement that agrees with one, C new with several independent lines of evidence, D plausible but weak, E speculative, X rejected. Nothing in this project has reached class C.
 

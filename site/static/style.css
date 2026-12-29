@@ -113,3 +113,11 @@ footer{background:var(--night);color:#b9ad97;font:14px/1.6 var(--sans);padding:2
 footer a{color:#e6dac4}.fl{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:12px}footer p{margin:.5em 0;max-width:60em}
 
 section h3{margin-top:1.4em}.layer h3{margin-top:0}.claim h3{margin-top:0}
+
+/* round 5 review */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:.6em 0}
+details summary{cursor:pointer;font:600 15px var(--sans)}details[open] summary{margin-bottom:10px}
+@media(max-width:700px){#wt th:nth-child(2),#wt td:nth-child(2),#wt th:nth-child(5),#wt td:nth-child(5),#wt th:nth-child(7),#wt td:nth-child(7),
+#tt th:nth-child(3),#tt td:nth-child(3),#tt th:nth-child(5),#tt td:nth-child(5),#tt th:nth-child(7),#tt td:nth-child(7){display:none}}
+.prose code,main p code,main li code,td code{overflow-wrap:anywhere}

@@ -1,6 +1,6 @@
 # REM 1333 (stela of Abratoye, Cairo JE 90008), lines 20, 21 and 24: two questions for a Meroiticist
 
-Status: two weak proposals (class D). Nothing here is established. We ask whether they are wrong, or already in print.
+Status: one weak proposal (C13, class D) and one speculative one (C14, class E, lowered by the round 4 red team). Nothing here is established. We ask whether they are wrong, or already in print.
 
 ## The text, as printed by Carrier 2001 (*Meroitic Newsletter* 28, p. 24)
 
@@ -15,7 +15,7 @@ Carrier gives no note on the words in bold. In his list of number phrases (p. 33
 ## What we propose
 
 1. **C13.** *tdmlo* and *ttmdebxelo* are verb forms for taking the counted donkeys. *tdmlo* may be *t-dm-l-o* with *dm* "take, receive" (Rilly 2003 II, p. 73). For *ttmdebxelo* a link to *dm* is only a guess (class E).
-2. **C14.** *henese* (first word of l. 21) is a spelling of *anese* "donkey" (Rilly 2020, ex. 20).
+2. **C14 (speculative).** *henese* (first word of l. 21) is a spelling of *anese* "donkey" (Rilly 2020, ex. 20).
 
 ## Evidence for, as it stands
 

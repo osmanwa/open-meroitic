@@ -71,14 +71,21 @@ def md(text, skip_h1=True):
                        "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table></div>"); i = j; continue
         m = re.match(r"(\s*)([-*]|\d+\.) (.*)", l)
         if m:
-            tag = "ol" if m[2][0].isdigit() else "ul"; items = []
+            tag = "ol" if m[2][0].isdigit() else "ul"; items = []; pre = []
             while i < len(lines) and (re.match(r"\s*([-*]|\d+\.) ", lines[i]) or (lines[i].startswith("  ") and lines[i].strip())):
+                if lines[i].strip().startswith("```") and items:                      # a fenced block inside a list item
+                    j = i + 1
+                    while j < len(lines) and not lines[j].strip().startswith("```"): j += 1
+                    pre.append("<pre><code>" + esc("\n".join(x.strip() for x in lines[i + 1:j])) + "</code></pre>")
+                    items[-1] += f" PREBLOCK{len(pre) - 1}X "; i = j + 1; continue
                 mm = re.match(r"(\s*)([-*]|\d+\.) (.*)", lines[i])
                 if mm and len(mm[1]) < 2: items.append(mm[3])
                 elif mm: items[-1] += "<br>&bull; " + mm[3]
                 else: items[-1] += " " + lines[i].strip()
                 i += 1
-            out.append(f"<{tag}>" + "".join(f"<li>{inline(x).replace('&lt;br&gt;&amp;bull;', '<br>&bull;')}</li>" for x in items) + f"</{tag}>"); continue
+            h = f"<{tag}>" + "".join(f"<li>{inline(x).replace('&lt;br&gt;&amp;bull;', '<br>&bull;')}</li>" for x in items) + f"</{tag}>"
+            for k, b in enumerate(pre): h = h.replace(f"PREBLOCK{k}X", b)
+            out.append(h); continue
         if l.startswith(">"):
             j = i; q = []
             while j < len(lines) and lines[j].startswith(">"): q.append(lines[j].lstrip("> ")); j += 1
@@ -100,6 +107,7 @@ def load():
     D["claims"] = list(csv.DictReader(open(ROOT / "data/evidence_registry.csv", encoding="utf-8")))
     D["hyp"] = list(csv.DictReader(open(ROOT / "data/semantic_hypotheses.csv", encoding="utf-8")))
     D["metrics"] = json.load(open(ROOT / "reports/metrics.json"))
+    D["ledger"] = list(csv.DictReader(open(ROOT / "docs/test_ledger.csv", encoding="utf-8", newline="")))
     D["updates"] = json.load(open(SITE / "updates.json", encoding="utf-8"))
     b = ROOT / "board/board.json"; D["board"] = json.load(open(b)) if b.exists() else None
     g = SITE / "data/griffith.json"; D["griffith"] = json.load(open(g, encoding="utf-8")) if g.exists() else {}
@@ -166,7 +174,7 @@ def tok_html(t, f2w, up):
     seg = t["segmentation"] if "-" in t["segmentation"] else ""
     mean = t["meaning"] or {"unknown": "?", "damaged": "damaged"}.get(shown(t), "")
     key = f2w.get(form.replace("?", ""))
-    inner = (f'<span class="mer" dir="rtl" lang="xmr">{esc(scr)}</span><span class="f">{esc(form)}</span>'
+    inner = (f'<span class="sr">{STATUS[shown(t)][1]}: </span><span class="mer" dir="rtl" lang="xmr" aria-hidden="true">{esc(scr)}</span><span class="f">{esc(form)}</span>'
              + (f'<span class="sg">{esc(seg)}</span>' if seg else "") + f'<span class="g">{esc(mean)}</span>')
     tag = f'a href="{up}w/{wslug(key)}.html"' if key else "span"
     return f'<{tag} class="tk {st}"' + (f' title="{esc(t["citation"])}"' if t["citation"] else "") + f'>{inner}</{tag.split()[0]}>'
@@ -182,6 +190,17 @@ def script_line(toks): return " \u205a ".join(to_script(t["form"]) for t in toks
 
 def cover(toks):
     n = len(toks) or 1; return round(100 * sum(shown(t) in KNOWN for t in toks) / n)
+
+
+def breakdown(toks):
+    """'49 words: 20 established, 14 names, ...' so a proposal is never counted as understood."""
+    names = {"established": "established", "name": ("name", "names"), "number": ("number", "numbers"), "proposed": ("published proposal", "published proposals"),
+             "unknown": "unknown", "damaged": "damaged"}
+    parts = []
+    for s_, nm in names.items():
+        k = sum(shown(t) == s_ for t in toks)
+        if k: parts.append(f"{k} {nm if isinstance(nm, str) else nm[k != 1]}")
+    return f"{len(toks)} word{'s' if len(toks) != 1 else ''}: " + ", ".join(parts) + "." if toks else "No words read."
 
 
 def bar(toks):
@@ -219,7 +238,7 @@ def texts(D, f2w):
         if t["notes"]: extra += "<h3>Notes</h3><ul>" + "".join(f"<li>{inline(a)}</li>" for a in t["notes"]) + "</ul>"
         body = f"""<div class="wrap"><p class="crumb"><a href="../texts.html">Texts</a></p>
 <h1>{label(t["id"])} <span class="q {q[1]}">{q[0]}</span></h1>
-<p class="lead">{esc(t["site"] if t["site"] != "unknown" else "Site not recorded")}{", " + esc(t["object"]) if t["object"] != "unknown" else ""}. {len(toks)} words, {cv}% with a meaning or identified as a name.</p>{warn}
+<p class="lead">{esc(t["site"] if t["site"] != "unknown" else "Site not recorded")}{", " + esc(t["object"]) if t["object"] != "unknown" else ""}. {breakdown(toks)}</p>{warn}
 <section><h2>The text</h2><p class="merline" dir="rtl" lang="xmr">{esc(script_line(toks))}</p>
 <p class="note">Shown in Meroitic cursive, right to left, generated from the transliteration. It is not a drawing of the stone: sign shapes, line breaks and word dividers are normalised.</p>
 <p class="tl">{esc(t["source_text"])}</p></section>
@@ -228,7 +247,9 @@ def texts(D, f2w):
 <section><h2>Record</h2><dl class="meta">{meta}</dl>
 <p><a href="{REPO}/blob/main/translations/{t["id"]}.md">Entry in the repository</a> · <a href="{REPO}/issues/new?template=report-error.yml&title={t["id"]}:+">Report an error in this text</a></p></section>
 <nav class="pn">{prev}{nxt}</nav></div>"""
-        page(f"t/{t['id']}.html", label(t["id"]), body, f"{label(t['id'])}: Meroitic text from {t['site']}, word by word, with what is and is not understood.")
+        kind = t["genre"].split(" (")[0]; kind = kind + " text" if kind in ("funerary", "non-funerary", "royal or temple") else kind; where = f" from {t['site']}" if t["site"] != "unknown" else ""
+        ttl = f"{label(t['id'])}: {kind}{where}" if kind and kind != "unknown" else f"{label(t['id'])}: Meroitic inscription{where}"
+        page(f"t/{t['id']}.html", ttl, body, f"{ttl}. Meroitic inscription read word by word. {breakdown(toks)}")
         first = t["established"] if cv else ""
         rows.append(f'<tr data-q="{t["quality"]}" data-g="{esc(t["genre"].split(" (")[0])}" data-s="{esc((t["id"] + " " + t["site"] + " " + t["object"] + " " + t["normalized"]).lower())}">'
                     f'<td><a href="t/{t["id"]}.html">{label(t["id"])}</a></td><td>{esc(t["site"] if t["site"] != "unknown" else "")}</td><td>{esc(t["genre"].split(" (")[0])}</td>'
@@ -239,7 +260,7 @@ def texts(D, f2w):
 <form class="filter" data-table="tt"><input type="search" name="s" placeholder="Search by number, site, or Meroitic word" aria-label="Search texts">
 <select name="q" aria-label="Reading"><option value="">Any reading</option><option value="edition">Printed edition</option><option value="reviewed">Checked by a person</option><option value="ocr">Machine reading only</option></select>
 <select name="g" aria-label="Kind"><option value="">Any kind</option>{"".join(f"<option>{esc(g)}</option>" for g in genres)}</select><span class="count" aria-live="polite"></span></form>
-<div class="scroll"><table id="tt" class="list sortable"><thead><tr><th>Text</th><th>Site</th><th>Kind</th><th>Reading</th><th class="n">Words</th><th class="n">Understood</th><th>Established translation</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>"""
+<div class="scroll"><table id="tt" class="list sortable"><thead><tr><th>Text</th><th>Site</th><th>Kind</th><th>Reading</th><th class="n">Words</th><th class="n" title="Established words, names and numbers, and published proposals">Read</th><th>Established translation</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>"""
     page("texts.html", "Texts", body, f"All {len(T)} Meroitic inscriptions in open sources, each with a word-by-word reading.")
 
 
@@ -297,9 +318,9 @@ def home(D, f2w):
             ("REM_0018", "A short royal prayer"), ("REM_0094", "King Kharamadoye at Kalabsha")]
     feat = "".join(f'<a class="card" href="t/{i}.html"><span class="mer" dir="rtl" lang="xmr">{esc(script_line(D["tok"][i][:6]))}</span><strong>{label(i)}</strong><span>{d}</span>{bar(D["tok"][i])}</a>' for i, d in feat if i in T)
     ups = "".join(f'<li><time>{u["date"]}</time><span>{inline(u["text"])}</span></li>' for u in D["updates"][:3])
-    body = f"""<section class="hero"><div class="wrap"><p class="kick">An open project on the language of ancient Kush</p>
+    body = f"""<section class="hero"><div class="wrap"><p class="kick">We can read the letters of ancient Kush. Most of the words are still unknown.</p>
 <h1>Establish {GOAL_N} new Meroitic word meanings by {GOAL_BY}.</h1>
-<p class="lead">Meroitic was written in Sudan from about 300 BCE to 400 CE. Its script was read in 1911. The language behind it is still mostly closed: about a hundred words are securely understood. Every text, every test and every failure is published here.</p>
+<p class="lead">Meroitic was written in Sudan from about 300 BCE to 400 CE. Its script was read in 1911. The language behind it is still mostly closed: about a hundred words are securely understood. Every text from open sources, every test and every failure is published here.</p>
 <p class="cta"><a class="btn" href="texts.html">Read the {len(D["texts"])} texts</a><a class="btn ghost" href="contribute.html">Help with a task</a></p></div>{PYR}</section>
 <section class="score"><div class="wrap grid3">
 <div><span class="big">{won}<small> of {GOAL_N}</small></span><h2>New meanings established</h2><p>{len(pend)} reading{"s are" if len(pend) != 1 else " is"} waiting for a specialist and a photograph. <a href="findings.html#C13">See them</a>.</p></div>
@@ -341,16 +362,29 @@ def static_pages(D):
         rows = [l.split() for l in hs.read_text().splitlines() if l.strip() and not l.startswith("#")]
         sealed = '<div class="scroll"><table><thead><tr><th>Sealed file</th><th>sha256</th><th>Sealed (UTC)</th></tr></thead><tbody>' + "".join(
             f'<tr><td><a href="{REPO}/blob/main/{r[1]}"><code>{esc(r[1])}</code></a></td><td><code>{r[0][:16]}…</code></td><td>{esc(" ".join(r[2:]))}</td></tr>' for r in rows if len(r) >= 2) + "</tbody></table></div>"
-    r3 = (ROOT / "research/ROUND3_RESULTS.md").read_text(encoding="utf-8")
-    doc("predictions.html", "Predictions", "A prediction is written and sealed before the test is run. The file's hash goes into a list that can only grow, and the build fails if a sealed file changes.",
-        f"<h2>Sealed files</h2>{sealed or '<p>None yet.</p>'}<h2>Round 3: five predictions on 151 new texts</h2>" + md(r3), "Sealed predictions about Meroitic and how each one came out.")
-    for path, title, lead, src in [
-        ("experts.html", "For specialists", "Where the open data runs out, and the material that would move each question.", "docs/EXPERT_GATES.md"),
-        ("method.html", "Method", "The rules every claim on this site has to follow.", "research/METHODOLOGY.md"),
-        ("contribute.html", "Contribute", f"The goal is {GOAL_N} new word meanings by {GOAL_BY}. A careful contribution counts, including one that breaks a result of ours.", "CONTRIBUTING.md"),
+    r3 = (ROOT / "research/ROUND3_RESULTS.md").read_text(encoding="utf-8"); r4 = (ROOT / "research/ROUND4_RESULTS.md").read_text(encoding="utf-8")
+    L = D["ledger"]; pre = [r for r in L if r["preregistered"] == "yes"]
+    now = "".join(f'<tr><td><a href="findings.html#{c["id"]}">{c["id"]}</a></td><td>{chip(c["class"])}</td><td>{inline(c["claim"])}</td><td>{esc(c["status"])}</td></tr>'
+                  for c in sorted(live, key=lambda c: c["id"]) if c["type"] == "semantic")
+    doc("predictions.html", "Predictions", "A prediction is written and sealed before the test is run. The file's hash goes into a list that can only grow, and the checks fail if a sealed file changes or is sealed twice.",
+        f"""<h2>Where things stand</h2>
+<p>{len(L)} tests are on record, {len(pre)} of them sealed before they were run. New meanings established: {D["metrics"]["other"]["new_word_meanings_established"]} of {GOAL_N}. No reading has been accepted by a specialist, and no result has been re-run by an outside person.</p>
+<div class="scroll"><table><thead><tr><th>Claim</th><th>Class</th><th>Reading under test</th><th>Status</th></tr></thead><tbody>{now}</tbody></table></div>
+<p>This table is written from the <a href="{REPO}/blob/main/data/evidence_registry.csv">evidence registry</a> and is the current grade. The round reports below are kept as they were written; where an older report gives a different grade, this table is right. Every test, with its number and verdict, is in the <a href="{REPO}/blob/main/docs/test_ledger.csv">test ledger</a>.</p>
+<h2>Round 4: six lines of work, 29 December 2026</h2>{md(r4)}
+<h2>Round 3: five predictions on 151 new texts</h2>
+<p class="warn"><strong>Kept as written on 23 December 2026.</strong> The round 4 red team later narrowed C13 and lowered C14 (<i>henese</i>) from class D to class E. Current grades are in the table above.</p>{md(r3)}
+<h2>Sealed files</h2><details><summary>{sealed.count("<tr>") - 1 if sealed else 0} sealed files and their hashes</summary>{sealed or '<p>None yet.</p>'}</details>""", "Sealed predictions about Meroitic, how each one came out, and the current grade of every reading under test.")
+    for path, title, lead, src, dsc in [
+        ("experts.html", "For specialists", "Where the open data runs out, and the material that would move each question.", "docs/EXPERT_GATES.md",
+         "For Meroiticists, Egyptologists and collections: the photographs, editions and judgements that would settle each open question about a Meroitic text."),
+        ("method.html", "Method", "The rules every claim on this site has to follow.", "research/METHODOLOGY.md",
+         "How Open Meroitic grades evidence, what counts as a new word meaning, and how each test is checked."),
+        ("contribute.html", "Contribute", f"The goal is {GOAL_N} new word meanings by {GOAL_BY}. A careful contribution counts, including one that breaks a result of ours.", "CONTRIBUTING.md",
+         "How to help read Meroitic: take a task, check a reading against its edition, offer photographs, or try to break a finding."),
     ]:
         f = ROOT / src
-        doc(path, title, lead, md(f.read_text(encoding="utf-8")) if f.exists() else f"<p>This page is being written. See the <a href='{REPO}'>repository</a>.</p>")
+        doc(path, title, lead, md(f.read_text(encoding="utf-8")) if f.exists() else f"<p>This page is being written. See the <a href='{REPO}'>repository</a>.</p>", dsc)
     lic = ROOT / "LICENSING.md"
     doc("data.html", "Data and sources", "Everything here comes from open sources at fixed versions. What is missing, and why, is listed too.",
         f"""<h2>Download</h2><ul><li><a href="{REPO}/blob/main/data/inscriptions.jsonl">inscriptions.jsonl</a>: every text with each reading, its edition and licence</li>
@@ -358,8 +392,9 @@ def static_pages(D):
 <li><a href="{REPO}/blob/main/data/evidence_registry.csv">evidence_registry.csv</a>: every claim, with evidence and counterevidence</li><li><a href="{REPO}/blob/main/data/tokens.parquet">tokens.parquet</a>: one row per word of every text</li></ul>"""
         + md((ROOT / "SOURCES.md").read_text(encoding="utf-8")) + (("<h2>Licences</h2>" + md(lic.read_text(encoding="utf-8"))) if lic.exists() else "")
         + "<h2>Not included</h2>" + md((ROOT / "NOT_INCLUDED.md").read_text(encoding="utf-8").split("## Texts in closed editions")[0])
-        + f'<p>The full list of texts in closed editions is in <a href="{REPO}/blob/main/NOT_INCLUDED.md">NOT_INCLUDED.md</a>.</p>')
-    page("updates.html", "Updates", '<div class="wrap narrow"><h1>Updates</h1><ul class="ups long">' + "".join(f'<li><time>{u["date"]}</time><span>{inline(u["text"])}</span></li>' for u in D["updates"]) + "</ul></div>")
+        + f'<p>The full list of texts in closed editions is in <a href="{REPO}/blob/main/NOT_INCLUDED.md">NOT_INCLUDED.md</a>.</p>',
+        "Download the Open Meroitic data: inscriptions, lexicon, evidence registry and word table, with the source and licence of each.")
+    page("updates.html", "Updates", '<div class="wrap narrow"><h1>Updates</h1><ul class="ups long">' + "".join(f'<li><time>{u["date"]}</time><span>{inline(u["text"])}</span></li>' for u in D["updates"]) + "</ul></div>", "What changed in Open Meroitic, newest first: research rounds, corrections and new data.")
     B = D["board"]
     if B:
         ms = B.get("milestones", {}); tasks = B.get("tasks", []); rows = ""
@@ -372,7 +407,7 @@ def static_pages(D):
                 f'<td>{esc(t.get("verdict", "") or "")} {esc(t.get("summary", "") or "")}</td></tr>' for t in ts) + "</tbody></table></div>" if ts else "<p>No tasks yet.</p>")
         tb = f'<p>The board is a file in the repository. To take a task, open an issue with its number, or read <a href="{REPO}/blob/main/board/README.md">how the board works</a>.</p>{rows}'
     else: tb = f"<p>The board is being set up. See the <a href='{REPO}'>repository</a>.</p>"
-    doc("tracker.html", "Task board", "What is being worked on, what is free to take, and what has landed.", tb)
+    doc("tracker.html", "Task board", "What is being worked on, what is free to take, and what has landed.", tb, "Open research tasks on Meroitic: what is free to take, what is in progress and what each finished task found.")
 
 
 def check():

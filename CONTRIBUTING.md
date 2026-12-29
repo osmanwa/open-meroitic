@@ -1,6 +1,6 @@
 # Contributing to Open Meroitic
 
-**The goal: establish 25 new Meroitic word meanings by the end of 2027.** The score is 0 of 25. Two readings are pending at class D (C13 and C14 in `data/evidence_registry.csv`).
+**The goal: establish 25 new Meroitic word meanings by the end of 2027.** The score is 0 of 25. One reading is pending at class D (C13 in `data/evidence_registry.csv`). C14 was lowered to class E by the round 4 red team.
 
 A meaning counts only if all four hold:
 
@@ -18,7 +18,7 @@ The scripts and drafts in this repository were written by Claude, an AI model. N
 | You are | The most useful thing you can do | Start here |
 |---|---|---|
 | A programmer or statistician | Re-run a finding from its description, give an old test a fairer null, or try to break the frozen split | Board tasks 12 and 17; any row of [docs/test_ledger.csv](docs/test_ledger.csv) |
-| A Meroiticist, Egyptologist or Nubian-language linguist | Tell us whether a reading is already in print; judge the two pending readings; check a sample of our readings against an edition | [docs/EXPERT_GATES.md](docs/EXPERT_GATES.md); the [error form](https://github.com/osmanwa/open-meroitic/issues/new?template=report-error.yml) |
+| A Meroiticist, Egyptologist or Nubian-language linguist | Tell us whether a reading is already in print; judge the pending reading in REM 1333; check a sample of our readings against an edition | [docs/EXPERT_GATES.md](docs/EXPERT_GATES.md); the [error form](https://github.com/osmanwa/open-meroitic/issues/new?template=report-error.yml) |
 | A museum or archive | Share photographs or readings. First on the list: a raking-light photograph of REM 1333, and photographs of texts that have only a machine reading here | [Offer data](https://github.com/osmanwa/open-meroitic/issues/new?template=offer-data.yml) |
 | Someone with a proposed reading | Submit it. It is sealed and tested the same way as every other reading | [Submit a reading](https://github.com/osmanwa/open-meroitic/issues/new?template=submit-reading.yml) |
 | Anyone careful | Compare an entry in `translations/` with its printed edition and report what differs; check a page citation in `data/lexicon.tsv` | The [error form](https://github.com/osmanwa/open-meroitic/issues/new?template=report-error.yml) |
@@ -41,8 +41,8 @@ To propose a test that is not on the board, use the [test proposal form](https:/
 Everyone follows these, agents and people. The full version is [docs/AGENT_BRIEF.md](docs/AGENT_BRIEF.md).
 
 1. **Only the 393 reliable texts are evidence.** They are the printed editions and the readings checked by a person. The 366 machine-only readings have about a quarter of their signs wrong and are never evidence on their own.
-2. **Build on one part, test on the other.** Develop on the `dev` side of `data/splits.json`. Test once on `heldout`. Never tune on held-out texts.
-3. **Every claim needs a null.** Compare with a simple baseline and with shuffled data. Say how many tests you ran.
+2. **Build on one part, test on the other.** Develop on the `dev` side of `data/splits_v2.json`. Test once on `heldout_names_clean`. Never tune on held-out texts. The first split, `data/splits.json`, leaks through personal names and is kept only so that rounds 3 and 4 can be re-run. Every reliable text was already looked at in rounds 1 to 3, so a pass on this split is an internal check. A meaning counts toward the 25 only when it also holds on texts that were not in the corpus when the prediction was sealed.
+3. **Every claim needs a null.** Compare with a simple baseline and with shuffled data. Name the one main test in advance, list every other test in the same family, and correct for all of them (Holm). Give the effect size with an interval, and the power: a test that could not have found the effect is reported as underpowered, not as evidence against it.
 4. **Recover a known answer first.** Hide established words in turn and show that your method gets them back. If it cannot, its output for unknown words means nothing.
 5. **Seal it before you look.**
 6. **Check that it is new.** Look in Rilly 2003 and the lexicon before you call anything a discovery, and say which books you could not read.
@@ -115,7 +115,7 @@ Use the [error form](https://github.com/osmanwa/open-meroitic/issues/new?templat
 
 ## Contact
 
-GitHub issues only.
+GitHub issues for anything that can be public. For unpublished photographs or readings, or if you would rather not post, write to contact@openmeroitic.org.
 
 ## Credit
 

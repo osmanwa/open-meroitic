@@ -2,7 +2,7 @@
 
 Read this before you start. It applies to people too.
 
-**Goal.** Establish 25 new Meroitic word meanings by the end of 2027. The score is 0 of 25. Two readings are pending at class D (C13 and C14 in `data/evidence_registry.csv`).
+**Goal.** Establish 25 new Meroitic word meanings by the end of 2027. The score is 0 of 25. One reading is pending at class D (C13 in `data/evidence_registry.csv`). C14 was lowered to class E by the round 4 red team.
 
 A meaning counts only if all four hold:
 
@@ -66,7 +66,7 @@ The other 366 texts have only a machine reading (`quality` = `ocr`). Those readi
 
 ## Rules of evidence
 
-1. **Use the split.** Develop on `dev` in `data/splits.json`. Test once on `heldout`. Never tune on held-out texts. The unit is the text family: near-copies and parts of one inscription are on the same side. The split was frozen after rounds 1 to 3, which used all 393 texts, so it protects against fitting from now on. It does not make old findings independent. Truly new texts are a stronger test than the held-out side.
+1. **Use the split.** Develop on `dev` in `data/splits_v2.json`. Test once on `heldout_names_clean` (`data/splits.json` is the first split, kept so rounds 3 and 4 can be re-run; it leaks through names). Never tune on held-out texts. The unit is the text family: near-copies and parts of one inscription are on the same side. The split was frozen after rounds 1 to 3, which used all 393 texts, so it protects against fitting from now on. It does not make old findings independent. Truly new texts are a stronger test than the held-out side.
 2. **Count once.** Spellings of one name or word stay on the same side of any further split. A repeated formula is one observation per text, not one per occurrence.
 3. **Every claim needs a null.** Compare with a simple baseline and with shuffled data. The shuffle must keep what is not under test: word frequencies, text lengths, genre and site.
 4. **Recover a known answer first.** Hide established words in turn and show that the method gets them back above the null. For a planted control, put a known pattern into shuffled data of the same size and show the method finds it. A method that cannot do this tells us nothing about unknown words.
