@@ -1,0 +1,56 @@
+{
+ "seed": 20261223,
+ "frame_size": 128,
+ "sample": [
+  {
+   "id": "REM_0208",
+   "where": "Kar. 8, p. 131 (leaf n146)",
+   "edition_signs": 166
+  },
+  {
+   "id": "REM_0212",
+   "where": "Kar. 12, p. 132 (leaf n147)",
+   "edition_signs": 104
+  },
+  {
+   "id": "REM_0219",
+   "where": "Kar. 19, p. 135 (leaf n150)",
+   "edition_signs": 136
+  },
+  {
+   "id": "REM_0227",
+   "where": "Kar. 27, p. 138 (leaf n153)",
+   "edition_signs": 147
+  },
+  {
+   "id": "REM_0228",
+   "where": "Kar. 28, p. 139 (leaf n154)",
+   "edition_signs": 111
+  },
+  {
+   "id": "REM_0232",
+   "where": "Kar. 32, p. 141 (leaf n156)",
+   "edition_signs": 68
+  },
+  {
+   "id": "REM_0244",
+   "where": "Kar. 44, p. 145 (leaf n160)",
+   "edition_signs": 73
+  },
+  {
+   "id": "REM_0273",
+   "where": "Kar. 73, p. 155 (leaf n170)",
+   "edition_signs": 152
+  },
+  {
+   "id": "REM_0280",
+   "where": "Kar. 80, p. 158 (leaf n173)",
+   "edition_signs": 32
+  },
+  {
+   "id": "REM_0292",
+   "where": "Kar. 92, p. 162 (leaf n177)",
+   "edition_signs": 105
+  }
+ ]
+}
