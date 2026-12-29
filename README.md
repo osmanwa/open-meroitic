@@ -14,13 +14,13 @@ ______________________________________________________________________________
 ```
 
 [![checks](https://github.com/osmanwa/open-meroitic/actions/workflows/checks.yml/badge.svg)](https://github.com/osmanwa/open-meroitic/actions/workflows/checks.yml)
-[![new meanings](https://img.shields.io/badge/new_meanings-0_of_25-9c3a1c)](https://osmanwa.github.io/open-meroitic/findings.html)
-[![texts](https://img.shields.io/badge/texts-773-16242f)](https://osmanwa.github.io/open-meroitic/texts.html)
-[![words understood](https://img.shields.io/badge/running_words_understood-38%25-2f6b4f)](https://osmanwa.github.io/open-meroitic/)
-[![ideas rejected](https://img.shields.io/badge/ideas_tested_and_rejected-10-6b5e4c)](https://osmanwa.github.io/open-meroitic/closed.html)
+[![new meanings](https://img.shields.io/badge/new_meanings-0_of_25-9c3a1c)](https://openmeroitic.org/findings.html)
+[![texts](https://img.shields.io/badge/texts-773-16242f)](https://openmeroitic.org/texts.html)
+[![words understood](https://img.shields.io/badge/running_words_understood-38%25-2f6b4f)](https://openmeroitic.org/)
+[![ideas rejected](https://img.shields.io/badge/ideas_tested_and_rejected-10-6b5e4c)](https://openmeroitic.org/closed.html)
 [![code MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![data CC BY 4.0](https://img.shields.io/badge/data-CC_BY_4.0-blue)](LICENSING.md)
-[![site](https://img.shields.io/badge/site-open--meroitic-d9a441)](https://osmanwa.github.io/open-meroitic/)
+[![site](https://img.shields.io/badge/site-openmeroitic.org-d9a441)](https://openmeroitic.org/)
 
 # Open Meroitic
 
@@ -30,7 +30,7 @@ Meroitic was the written language of Kush, in what is now Sudan, from about 300 
 
 This repository holds 773 inscriptions from open sources, a word-by-word gloss of each, as much English as the evidence allows, and every test run on them, including the ones that failed. A Meroitic specialist should check anything here before it is cited.
 
-**[Read the texts on the site](https://osmanwa.github.io/open-meroitic/)** · [Findings](https://osmanwa.github.io/open-meroitic/findings.html) · [Closed routes](https://osmanwa.github.io/open-meroitic/closed.html) · [For specialists](https://osmanwa.github.io/open-meroitic/experts.html) · [Contribute](CONTRIBUTING.md)
+**[Read the texts on the site](https://openmeroitic.org/)** · [Findings](https://openmeroitic.org/findings.html) · [Closed routes](https://openmeroitic.org/closed.html) · [For specialists](https://openmeroitic.org/experts.html) · [Contribute](CONTRIBUTING.md)
 
 ## What counts as a new meaning
 
@@ -48,7 +48,7 @@ Every claim carries an evidence class: A established scholarship, B a strong sch
 | | |
 |---|---|
 | New meanings established | 0 of 25 |
-| Readings waiting for a specialist and a photograph | 1, in REM 1333 ([C13](https://osmanwa.github.io/open-meroitic/findings.html#C13)) |
+| Readings waiting for a specialist and a photograph | 1, in REM 1333 ([C13](https://openmeroitic.org/findings.html#C13)) |
 | Running words with an established meaning, in the 393 reliable texts | 38.4% |
 | With a published proposal as well | 46.7% |
 | Predictions sealed in advance and tested on new texts | 5, of which 1 confirmed and still standing after a red team |

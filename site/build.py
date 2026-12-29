@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 DIST = SITE / "dist"
 REPO = "https://github.com/osmanwa/open-meroitic"
-BASE = os.environ.get("SITE_BASE", "https://osmanwa.github.io/open-meroitic").rstrip("/")  # set to the custom domain once it is live
+BASE = os.environ.get("SITE_BASE", "https://openmeroitic.org").rstrip("/")
 GOAL_N, GOAL_BY = 25, "the end of 2027"
 esc = html.escape
 
