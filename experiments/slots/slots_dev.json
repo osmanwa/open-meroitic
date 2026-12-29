@@ -1,0 +1,4060 @@
+{
+ "fixed_neighbours": [
+  "BEGOTTEN",
+  "BLESSVERB",
+  "BORN",
+  "END",
+  "NUM",
+  "RELATIVE",
+  "START",
+  "amni",
+  "amnp",
+  "ant",
+  "at",
+  "ato",
+  "beloloke",
+  "dole",
+  "kdi",
+  "kdise",
+  "li",
+  "mhe",
+  "mk",
+  "mlo",
+  "mlomrse",
+  "mte",
+  "nsedoke",
+  "pelmos",
+  "peseto",
+  "pqr",
+  "qo",
+  "qowi",
+  "sem",
+  "slhs",
+  "soreyi",
+  "wi",
+  "wosi",
+  "xmlol"
+ ],
+ "testable": {
+  "AFTER:BEGOTTEN": {
+   "established": {
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "soni": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     25,
+     25
+    ],
+    "xlbine": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "slhs": [
+     "title",
+     "priestly office",
+     3,
+     3
+    ],
+    "ssor": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "pqr": [
+     "title",
+     "state or court office",
+     9,
+     9
+    ],
+    "deseke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     4,
+     4
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     6,
+     6
+    ],
+    "trtekese": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "tqi": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "sleqene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     1,
+     1
+    ],
+    "beloloke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "pelmos": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "ssimete": [
+     "title",
+     "priestly office",
+     3,
+     3
+    ],
+    "sor": [
+     "noun",
+     "abstract or other",
+     1,
+     1
+    ],
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "nsedoke": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "mleke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mreperi": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "atepedemo": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "a": 1,
+    "al": 1,
+    "amhe": 1,
+    "areqebtr": 1,
+    "atohe": 1,
+    "derepehi": 1,
+    "ke": 1,
+    "mlne": 1,
+    "msemrekeli": 1,
+    "mtm": 1,
+    "pe": 1,
+    "snetelh": 1,
+    "tete": 1,
+    "woroteliye": 1,
+    "yeteneye": 1
+   },
+   "names": [
+    "blye",
+    "kdipoloyi",
+    "ksye",
+    "mkedeqoli",
+    "mlitmide",
+    "mlitrqide",
+    "mteron",
+    "nebeyros",
+    "penli",
+    "qomye",
+    "qowoli",
+    "s",
+    "skelye",
+    "srbiye",
+    "stkineyi",
+    "syokeli",
+    "temye",
+    "terihlbe",
+    "tewineye",
+    "tmlnemksel",
+    "totepemte",
+    "tseyise",
+    "tyesi",
+    "xrt",
+    "yiwod"
+   ]
+  },
+  "AFTER:BLESSVERB": {
+   "established": {
+    "ato": [
+     "noun",
+     "food and offering",
+     7,
+     7
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     93,
+     92
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     8,
+     8
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     5,
+     5
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "athe": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "pqr": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "xmlol": [
+     "noun",
+     "food and offering",
+     54,
+     53
+    ],
+    "xlhl": [
+     "noun",
+     "food and offering",
+     9,
+     9
+    ],
+    "attx": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ],
+    "nsedoke": [
+     "noun",
+     "food and offering",
+     8,
+     8
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "dkretri": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "atepo": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "te": 3,
+    "xm": 2,
+    "adol": 1,
+    "amlol": 1,
+    "atmh": 1,
+    "atohe": 1,
+    "attxmlolxepisitxkete": 1,
+    "dikte": 1,
+    "hke": 1,
+    "kete": 1,
+    "ketese": 1,
+    "lowitxe": 1,
+    "mlomrdlwi": 1,
+    "nmlitedx": 1,
+    "pisiklekte": 1,
+    "rkete": 1,
+    "rketese": 1,
+    "siwi": 1,
+    "sxkte": 1,
+    "tese": 1,
+    "xmll": 1,
+    "xmosidt": 1,
+    "xmyl": 1,
+    "xrkete": 1,
+    "y": 1
+   },
+   "names": [
+    "yebxtei"
+   ]
+  },
+  "AFTER:BORN": {
+   "established": {
+    "pelmos": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     18,
+     17
+    ],
+    "slhs": [
+     "title",
+     "priestly office",
+     5,
+     5
+    ],
+    "ssor": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "tqi": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "snte": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "teter": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "deseke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "soni": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "xrpxene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mlomrse": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "dkretri": [
+     "title",
+     "state or court office",
+     3,
+     3
+    ],
+    "womnith": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "xmlol": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "mesen": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "widebese": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "medo": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "qorenelh": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "amero": 1,
+    "amokelbedrp": 1,
+    "arlemo": 1,
+    "artwte": 1,
+    "etkkte": 1,
+    "mseh": 1,
+    "pqry": 1,
+    "pyesi": 1,
+    "qeremye": 1,
+    "wrtxn": 1
+   },
+   "names": [
+    "aeqykr",
+    "ansyi",
+    "atkelol",
+    "atqoli",
+    "atqolil",
+    "axheliye",
+    "axpoye",
+    "blikemome",
+    "dboti",
+    "kesote",
+    "keyne",
+    "lhloye",
+    "ltlemome",
+    "meslxble",
+    "mksormloli",
+    "mlobesr",
+    "mlosxli",
+    "mloye",
+    "mnitme",
+    "mqidt",
+    "msehx",
+    "mselh",
+    "msmye",
+    "mye",
+    "netelletey",
+    "newkr",
+    "nobtr",
+    "nsotr",
+    "petmos",
+    "pidewtr",
+    "qelomr",
+    "sbreye",
+    "selekiye",
+    "skliye",
+    "slhsadihli",
+    "slxtey",
+    "smtlh",
+    "ssmri",
+    "stemoenekelqoli",
+    "sweyibr",
+    "sxibetr",
+    "sxneteli",
+    "tbixemye",
+    "telepol",
+    "temeyye",
+    "tmes",
+    "trebidemseli",
+    "tytide",
+    "wone",
+    "woniye",
+    "wxi",
+    "wyeteye",
+    "yetohetr",
+    "yi",
+    "yibo",
+    "yinetemheli"
+   ]
+  },
+  "AFTER:NUM": {
+   "established": {
+    "dime": [
+     "noun",
+     "animal",
+     1,
+     1
+    ],
+    "kelw": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     5,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     3,
+     1
+    ],
+    "qo": [
+     "function",
+     "grammar word",
+     2,
+     2
+    ],
+    "amnpte": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     2,
+     1
+    ],
+    "qoli": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "xre": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "asr": [
+     "noun",
+     "food and offering",
+     2,
+     1
+    ],
+    "ns": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "hrw": [
+     "noun",
+     "land and direction",
+     1,
+     1
+    ],
+    "bqo": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "nmlo": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "qoleb": [
+     "function",
+     "grammar word",
+     3,
+     2
+    ],
+    "mno": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "mt": [
+     "god",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "wi": 2,
+    "abhlh": 1,
+    "amnb": 1,
+    "apette": 1,
+    "aqedise": 1,
+    "areneli": 1,
+    "arike": 1,
+    "bd": 1,
+    "bek": 1,
+    "blilemo": 1,
+    "dd": 1,
+    "de": 1,
+    "deteyi": 1,
+    "ehl": 1,
+    "erqo": 1,
+    "erqote": 1,
+    "etose": 1,
+    "iddnessime": 1,
+    "ilkde": 1,
+    "li": 1,
+    "lw": 1,
+    "mkedo": 1,
+    "mkltewi": 1,
+    "mksey": 1,
+    "mro": 1,
+    "mto": 1,
+    "nmrolde": 1,
+    "nptewelnlol": 1,
+    "resi": 1,
+    "sber": 1,
+    "sbk": 1,
+    "se": 1,
+    "sime": 1,
+    "terol": 1,
+    "timhe": 1,
+    "tmneteke": 1,
+    "tseno": 1,
+    "wwikewi": 1,
+    "x": 1,
+    "y": 1,
+    "yereke": 1,
+    "yo": 1
+   },
+   "names": [
+    "abrtnli",
+    "ap",
+    "mksxi",
+    "mnqer",
+    "mroneli",
+    "sle"
+   ]
+  },
+  "AFTER:RELATIVE": {
+   "established": {
+    "perite": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "snptete": [
+     "epithet",
+     "divine or royal epithet",
+     1,
+     1
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     2,
+     2
+    ],
+    "tqi": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "beloloke": [
+     "title",
+     "priestly office",
+     4,
+     4
+    ],
+    "trtekese": [
+     "title",
+     "priestly office",
+     3,
+     2
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     10,
+     10
+    ],
+    "mklh": [
+     "epithet",
+     "divine or royal epithet",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     11,
+     11
+    ],
+    "slhs": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     5,
+     3
+    ],
+    "snte": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "stmdese": [
+     "title",
+     "state or court office",
+     3,
+     3
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     1,
+     1
+    ],
+    "teter": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "pelmos": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "apote": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "apotelh": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "mleyose": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mlkeyose": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     10,
+     10
+    ],
+    "mreperi": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "womnise": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mdek": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "atepedemo": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "aptelh": 1,
+    "areqoebr": 1,
+    "beke": 1,
+    "kror": 1,
+    "litxror": 1,
+    "md": 1,
+    "metelhse": 1,
+    "mlomrsenlo": 1,
+    "mqolteqye": 1,
+    "mtewwi": 1,
+    "no": 1,
+    "pedelmotbr": 1,
+    "pheme": 1,
+    "plhn": 1,
+    "psetoleb": 1,
+    "si": 1,
+    "sotnkel": 1,
+    "sqoltebmde": 1,
+    "tbxemxr": 1,
+    "xrpene": 1,
+    "xrpne": 1
+   },
+   "names": [
+    "abot",
+    "amewil",
+    "mlidwse",
+    "srbikde",
+    "tyeno",
+    "yetmdeqese"
+   ]
+  },
+  "AFTER:START": {
+   "established": {
+    "amnbse": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "apedemk": [
+     "god",
+     "deity",
+     4,
+     4
+    ],
+    "amni": [
+     "god",
+     "deity",
+     5,
+     5
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     5,
+     5
+    ],
+    "ntkmni": [
+     "person",
+     "royal name",
+     2,
+     2
+    ],
+    "qor": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     134,
+     134
+    ],
+    "amnisxeto": [
+     "person",
+     "royal name",
+     1,
+     1
+    ],
+    "qo": [
+     "function",
+     "grammar word",
+     22,
+     22
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "xrmdoye": [
+     "person",
+     "royal name",
+     1,
+     1
+    ],
+    "tewiseti": [
+     "noun",
+     "abstract or other",
+     5,
+     5
+    ],
+    "xbxne": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "st": [
+     "noun",
+     "abstract or other",
+     2,
+     2
+    ],
+    "soreyi": [
+     "invocation",
+     "deity",
+     2,
+     2
+    ],
+    "amnirense": [
+     "person",
+     "royal name",
+     1,
+     1
+    ],
+    "qore": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "womnith": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "qoresemle": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "yesebohe": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "tmitebqo": [
+     "title",
+     "",
+     1,
+     1
+    ],
+    "arbte": [
+     "noun",
+     "goods and measures",
+     1,
+     1
+    ],
+    "xmlol": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "aleqese": 2,
+    "aq": 1,
+    "aqedi": 1,
+    "arekete": 1,
+    "arkiwl": 1,
+    "asitbre": 1,
+    "atohe": 1,
+    "axleqoleba": 1,
+    "benesbo": 1,
+    "d": 1,
+    "detedometoli": 1,
+    "dle": 1,
+    "dorekid": 1,
+    "dqrid": 1,
+    "holkete": 1,
+    "kelekele": 1,
+    "li": 1,
+    "loq": 1,
+    "mde": 1,
+    "me": 1,
+    "mhdi": 1,
+    "mimnli": 1,
+    "mlorse": 1,
+    "mnitenmomide": 1,
+    "nkne": 1,
+    "nnibess": 1,
+    "ose": 1,
+    "se": 1,
+    "semldolh": 1,
+    "sewitw": 1,
+    "sl": 1,
+    "sleqeteyi": 1,
+    "so": 1,
+    "sorkxror": 1,
+    "sqoskin": 1,
+    "stq": 1,
+    "tbkid": 1,
+    "teriteqseqore": 1,
+    "tineso": 1,
+    "tkidemni": 1,
+    "wim": 1,
+    "wo": 1,
+    "wxm": 1,
+    "ye": 1,
+    "yedo": 1,
+    "yeqoqebliso": 1,
+    "yitek": 1,
+    "ylxne": 1,
+    "yo": 1
+   },
+   "names": [
+    "axmnkrr",
+    "bye",
+    "de",
+    "deqeli",
+    "dmkte",
+    "iline",
+    "knr",
+    "mro",
+    "nweli",
+    "tyesi",
+    "w",
+    "wosns"
+   ]
+  },
+  "AFTER:amni": {
+   "established": {
+    "lh": [
+     "adjective",
+     "quality",
+     2,
+     2
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "teter": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "qore": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "aritene": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "xmlol": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "medo": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "notete": 2,
+    "arresese": 1,
+    "d": 1,
+    "pso": 1,
+    "terese": 1
+   },
+   "names": [
+    "b",
+    "elx"
+   ]
+  },
+  "AFTER:amnp": {
+   "established": {
+    "amnote": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     3,
+     3
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "slh": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "qore": [
+     "title",
+     "state or court office",
+     2,
+     1
+    ]
+   },
+   "proposed": {
+    "sete": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "nete": [
+     "noun",
+     "kin",
+     3,
+     3
+    ]
+   },
+   "unknown": {
+    "amsi": 1,
+    "apnewke": 1,
+    "arosd": 1,
+    "atoolh": 1,
+    "brtrl": 1,
+    "idebx": 1,
+    "kek": 1,
+    "netesemlolw": 1,
+    "pidelke": 1,
+    "pnkk": 1,
+    "qoreneqori": 1,
+    "yiroh": 1,
+    "yotremlewidetopmsen": 1
+   },
+   "names": [
+    "ameye",
+    "ltmkse",
+    "mseye",
+    "pedemetelisi",
+    "qoqoli",
+    "sbonetkel",
+    "trosetme"
+   ]
+  },
+  "AFTER:beloloke": {
+   "established": {
+    "pedeme": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     4,
+     4
+    ],
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "npte": [
+     "place",
+     "place",
+     4,
+     3
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "mse": [
+     "noun",
+     "kin",
+     1,
+     1
+    ]
+   },
+   "unknown": {},
+   "names": [
+    "tmneteapesilikr"
+   ]
+  },
+  "AFTER:kdise": {
+   "established": {
+    "ato": [
+     "noun",
+     "food and offering",
+     4,
+     4
+    ],
+    "teter": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "beloloke": [
+     "title",
+     "priestly office",
+     3,
+     3
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "lo": 1,
+    "snemdet": 1,
+    "xrpxli": 1
+   },
+   "names": []
+  },
+  "AFTER:mlomrse": {
+   "established": {
+    "ato": [
+     "noun",
+     "food and offering",
+     5,
+     5
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "nlote": [
+     "place",
+     "place",
+     4,
+     4
+    ],
+    "atiye": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "teneke": [
+     "noun",
+     "land and direction",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "akine": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "xmlol": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "amoke": 1,
+    "atmsot": 1
+   },
+   "names": []
+  },
+  "AFTER:mte": {
+   "established": {
+    "kdi": [
+     "noun",
+     "person",
+     1,
+     1
+    ],
+    "pelmos": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "wse": [
+     "noun",
+     "land and direction",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "dxrs": 1,
+    "klmese": 1,
+    "tiy": 1,
+    "tlo": 1
+   },
+   "names": []
+  },
+  "AFTER:peseto": {
+   "established": {
+    "pelmos": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "yetmde": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "wi": [
+     "noun",
+     "kin",
+     2,
+     2
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     4,
+     4
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ste": [
+     "noun",
+     "kin",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "akine": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "brtoye": 2,
+    "netewitr": 1,
+    "netewitror": 1,
+    "pqrilke": 1,
+    "qoleyesem": 1,
+    "se": 1,
+    "tewineye": 1,
+    "xwitror": 1
+   },
+   "names": []
+  },
+  "AFTER:sem": {
+   "established": {
+    "xbxne": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     3,
+     3
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "xmlol": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {},
+   "names": [
+    "mitleye"
+   ]
+  },
+  "AFTER:soreyi": {
+   "established": {
+    "qo": [
+     "function",
+     "grammar word",
+     11,
+     11
+    ],
+    "mklh": [
+     "epithet",
+     "divine or royal epithet",
+     2,
+     2
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     2,
+     2
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "pwrite": [
+     "noun",
+     "abstract or other",
+     1,
+     1
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "wetrri": [
+     "epithet",
+     "divine or royal epithet",
+     3,
+     3
+    ],
+    "attx": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ],
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "abxrtke": 1,
+    "antboqxw": 1,
+    "axhloli": 1,
+    "lptenke": 1,
+    "tebey": 1,
+    "yokemln": 1
+   },
+   "names": [
+    "abeseye",
+    "abewyetey",
+    "abkye",
+    "abrye",
+    "adero",
+    "akilible",
+    "amnielixe",
+    "apotkde",
+    "aqmkse",
+    "aqolhli",
+    "arer",
+    "arere",
+    "ariylnemkse",
+    "atmeteliqe",
+    "beleki",
+    "blekewiteke",
+    "brxet",
+    "bxneyi",
+    "ddokey",
+    "dli",
+    "heloyi",
+    "hpoye",
+    "kditoye",
+    "kesye",
+    "kpenke",
+    "lolewitr",
+    "mentyd",
+    "meqenli",
+    "meqonet",
+    "metekdi",
+    "meteye",
+    "metitbrs",
+    "metkesito",
+    "mlitekes",
+    "mlithide",
+    "mliwitemome",
+    "mlotey",
+    "mloton",
+    "mlotoye",
+    "mlowitr",
+    "mmwikde",
+    "mosseyi",
+    "mqoslwteror",
+    "mrosikli",
+    "msenke",
+    "nlkid",
+    "nptdle",
+    "nsye",
+    "nsyedxe",
+    "nweli",
+    "nwtey",
+    "pedemoketme",
+    "pinetibe",
+    "pkdi",
+    "pmete",
+    "qenbelile",
+    "qerem",
+    "qodot",
+    "sblye",
+    "sbye",
+    "sidokeneye",
+    "silleyi",
+    "skl",
+    "smlbe",
+    "snsye",
+    "sxiye",
+    "tbiye",
+    "tebiki",
+    "temeykdiye",
+    "tendxr",
+    "tewide",
+    "tirl",
+    "tkr",
+    "tktidmni",
+    "tllomewi",
+    "tmo",
+    "tnbelile",
+    "tnikr",
+    "tosye",
+    "tqose",
+    "treyidtli",
+    "twxi",
+    "tytineli",
+    "wetkidlbe",
+    "wiretelito",
+    "witiyb",
+    "wosmol",
+    "xmloye",
+    "xpoye",
+    "xrmlomkse",
+    "yidotbelile",
+    "yililike",
+    "yimklit",
+    "yinqe"
+   ]
+  },
+  "AFTER:wi": {
+   "established": {
+    "apote": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "are": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     3,
+     3
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "yerki": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "arbte": [
+     "noun",
+     "goods and measures",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "mlomrtoxwi": 1
+   },
+   "names": [
+    "toletli"
+   ]
+  },
+  "AFTER:wosi": {
+   "established": {
+    "soreyi": [
+     "invocation",
+     "deity",
+     137,
+     128
+    ],
+    "pilqe": [
+     "place",
+     "place",
+     5,
+     5
+    ],
+    "bedewi": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "perite": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "soni": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "atiye": [
+     "place",
+     "place",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "wetneyineqeli": [
+     "epithet",
+     "divine or royal epithet",
+     3,
+     3
+    ],
+    "tk": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "wosqer": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "tebwe": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "wetrri": [
+     "epithet",
+     "divine or royal epithet",
+     1,
+     1
+    ],
+    "mseqorose": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "seb": 2,
+    "yntke": 2,
+    "antmnpteb": 1,
+    "bto": 1,
+    "dmte": 1,
+    "lw": 1,
+    "mkdilh": 1,
+    "tebwetelikolw": 1,
+    "txne": 1,
+    "wetneyinoqeli": 1
+   },
+   "names": [
+    "qoremnye"
+   ]
+  },
+  "BEFORE:BEGOTTEN": {
+   "established": {
+    "ant": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "nlw": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "sye": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "mk": [
+     "noun",
+     "deity",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "soni": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "temey": [
+     "noun",
+     "person",
+     1,
+     1
+    ]
+   },
+   "unknown": {},
+   "names": [
+    "aeqykr",
+    "ametol",
+    "amewil",
+    "amnitnide",
+    "ansyi",
+    "atkelol",
+    "atolit",
+    "atqoli",
+    "atqolil",
+    "axeynetko",
+    "axheliye",
+    "axpoye",
+    "beropnetpote",
+    "bleli",
+    "blikemome",
+    "blikr",
+    "dboti",
+    "dewitr",
+    "ere",
+    "kesote",
+    "keyne",
+    "kirede",
+    "lhloye",
+    "ltlemome",
+    "meslxble",
+    "mhewitr",
+    "mksormloli",
+    "mlobesr",
+    "mlosxli",
+    "mloye",
+    "mnitme",
+    "mqidd",
+    "mqidt",
+    "mselh",
+    "mseye",
+    "msmye",
+    "netelletey",
+    "newkr",
+    "nhsnye",
+    "nkeli",
+    "nobtr",
+    "nsotr",
+    "pedemetelisi",
+    "pesilikr",
+    "phome",
+    "pidewtr",
+    "ppl",
+    "ptenoti",
+    "qelomr",
+    "qoqoli",
+    "qrkili",
+    "sbonetkel",
+    "sbreye",
+    "selekiye",
+    "skliye",
+    "sleketey",
+    "slhsadihli",
+    "slxtey",
+    "smedeli",
+    "snpteli",
+    "sotnkeli",
+    "stemeyye",
+    "stemoenekelqoli",
+    "sweyibr",
+    "sx",
+    "sxibetr",
+    "sxneteli",
+    "t",
+    "tbixemye",
+    "tedoke",
+    "tekeyewi",
+    "telepol",
+    "teliye",
+    "temeyye",
+    "tesye",
+    "tkemroli",
+    "tkide",
+    "tmneteapesilikr",
+    "toletli",
+    "trebidemseli",
+    "trebineti",
+    "trebit",
+    "trosetme",
+    "tytide",
+    "wibikror",
+    "wmili",
+    "woniye",
+    "wxi",
+    "wyeteye",
+    "xide",
+    "xwili",
+    "ye",
+    "yetohetr",
+    "yibo",
+    "yilmenk",
+    "yinetemheli",
+    "yiremed"
+   ]
+  },
+  "BEFORE:END": {
+   "established": {
+    "lbxte": [
+     "verb",
+     "action",
+     2,
+     2
+    ],
+    "tolkte": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "mnitore": [
+     "person",
+     "royal name",
+     1,
+     1
+    ],
+    "soreyi": [
+     "invocation",
+     "deity",
+     5,
+     5
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     3,
+     3
+    ],
+    "qo": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "amnisxeto": [
+     "person",
+     "royal name",
+     1,
+     1
+    ],
+    "mk": [
+     "noun",
+     "deity",
+     2,
+     2
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     5,
+     5
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "adb": [
+     "noun",
+     "land and direction",
+     1,
+     1
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     9,
+     9
+    ],
+    "mklh": [
+     "epithet",
+     "divine or royal epithet",
+     1,
+     1
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "nlote": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "apedemk": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "qoresemle": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "yeso": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "wosqer": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "ptroti": [
+     "god",
+     "deity",
+     2,
+     2
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "wte": [
+     "noun",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "holkete": 10,
+    "holkte": 9,
+    "pholkete": 7,
+    "pisixr": 4,
+    "psixrkete": 4,
+    "psixr": 3,
+    "psxrkete": 3,
+    "holbxekete": 2,
+    "holketese": 2,
+    "ke": 2,
+    "li": 2,
+    "psholkete": 2,
+    "seb": 2,
+    "te": 2,
+    "yixrkete": 2,
+    "a": 1,
+    "abenb": 1,
+    "aqedi": 1,
+    "aqoobe": 1,
+    "artepo": 1,
+    "atmhseyix": 1,
+    "axrkete": 1,
+    "ayi": 1,
+    "bek": 1,
+    "berwi": 1,
+    "bli": 1,
+    "bohlekw": 1,
+    "bsix": 1,
+    "bsxr": 1,
+    "dikte": 1,
+    "diyhokete": 1,
+    "dtsehro": 1,
+    "dxrs": 1,
+    "ek": 1,
+    "ep": 1,
+    "erqo": 1,
+    "hlkte": 1,
+    "hol": 1,
+    "holbxte": 1,
+    "holketesese": 1,
+    "idotedikte": 1,
+    "idso": 1,
+    "ixht": 1,
+    "kdem": 1,
+    "kelbo": 1,
+    "kepone": 1,
+    "kesekeyi": 1,
+    "kete": 1,
+    "ketese": 1,
+    "likel": 1,
+    "loq": 1,
+    "metemso": 1,
+    "metq": 1,
+    "mimnli": 1,
+    "mlomrdlwi": 1,
+    "mlopso": 1,
+    "mlostohe": 1,
+    "mnitenmomide": 1,
+    "mnxble": 1,
+    "molbxeketese": 1,
+    "mteqe": 1,
+    "nkdyteliso": 1,
+    "nxene": 1,
+    "pbx": 1,
+    "pe": 1,
+    "peml": 1,
+    "pesixrkete": 1,
+    "phl": 1,
+    "pholb": 1,
+    "phonii": 1,
+    "pisihool": 1,
+    "pisihte": 1,
+    "pisohte": 1,
+    "pitosixerbxekese": 1,
+    "psihte": 1,
+    "psikehkete": 1,
+    "psitx": 1,
+    "psitxkete": 1,
+    "psixri": 1,
+    "psixrk": 1,
+    "psixrkte": 1,
+    "psmte": 1,
+    "psohebxekese": 1,
+    "psokte": 1,
+    "psxkete": 1,
+    "psxr": 1,
+    "psxrketese": 1,
+    "psxrkte": 1,
+    "pxrkte": 1,
+    "qensker": 1,
+    "qomlise": 1,
+    "rtebkwi": 1,
+    "semldolh": 1,
+    "sewit": 1,
+    "si": 1,
+    "sime": 1,
+    "siremrek": 1,
+    "sle": 1,
+    "sqoskin": 1,
+    "t": 1,
+    "tbkid": 1,
+    "telh": 1,
+    "teli": 1,
+    "telm": 1,
+    "tete": 1,
+    "tike": 1,
+    "wople": 1,
+    "wwike": 1,
+    "xm": 1,
+    "xmosidt": 1,
+    "xrkete": 1,
+    "yel": 1,
+    "yeqoqebliso": 1,
+    "yereke": 1,
+    "yetxkese": 1,
+    "yetxkete": 1,
+    "yetxte": 1,
+    "yidokete": 1,
+    "yidotediyekese": 1,
+    "yimte": 1,
+    "yiteb": 1,
+    "yitetbxte": 1,
+    "yitkb": 1,
+    "yiwebxte": 1,
+    "yld": 1,
+    "ylxne": 1,
+    "yrs": 1,
+    "ytx": 1
+   },
+   "names": [
+    "iline",
+    "mnitwwi",
+    "mstrqye",
+    "tqoroye"
+   ]
+  },
+  "BEFORE:NUM": {
+   "established": {
+    "xlbi": [
+     "noun",
+     "animal",
+     1,
+     1
+    ],
+    "dime": [
+     "noun",
+     "animal",
+     1,
+     1
+    ],
+    "qore": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "abr": [
+     "noun",
+     "person",
+     3,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     3,
+     1
+    ],
+    "amnpte": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "qo": [
+     "function",
+     "grammar word",
+     3,
+     3
+    ],
+    "qoli": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "asr": [
+     "noun",
+     "food and offering",
+     2,
+     1
+    ],
+    "ns": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mno": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "kene": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "do": [
+     "noun",
+     "goods and measures",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "li": 3,
+    "te": 2,
+    "wi": 2,
+    "3apette": 1,
+    "abet": 1,
+    "abhlh": 1,
+    "abinte": 1,
+    "adeqe": 1,
+    "amnb": 1,
+    "antliselw": 1,
+    "apette": 1,
+    "aqedise": 1,
+    "aqtoyese": 1,
+    "arike": 1,
+    "axborotene": 1,
+    "axidebxewi": 1,
+    "axleqoleba": 1,
+    "b": 1,
+    "blxe": 1,
+    "boqe": 1,
+    "brtoye": 1,
+    "dd": 1,
+    "deb": 1,
+    "dle": 1,
+    "dliketel": 1,
+    "e": 1,
+    "edxne": 1,
+    "erqote": 1,
+    "etose": 1,
+    "hlw": 1,
+    "ilkde": 1,
+    "klmese": 1,
+    "krinkror": 1,
+    "lw": 1,
+    "me": 1,
+    "mh": 1,
+    "mksey": 1,
+    "mleqe": 1,
+    "mnemeke": 1,
+    "mrke": 1,
+    "mrm": 1,
+    "mro": 1,
+    "mtotiwxne": 1,
+    "netewitror": 1,
+    "ose": 1,
+    "pteno": 1,
+    "pxtotne": 1,
+    "qoremdese": 1,
+    "sber": 1,
+    "sbk": 1,
+    "se": 1,
+    "ser": 1,
+    "teke": 1,
+    "teperet": 1,
+    "tineso": 1,
+    "tiselke": 1,
+    "tkinelw": 1,
+    "tmneteke": 1,
+    "tnese": 1,
+    "ty": 1,
+    "w": 1,
+    "wtotrse": 1,
+    "x": 1,
+    "xtebemeyose": 1,
+    "xwitror": 1,
+    "yete": 1,
+    "yiti": 1
+   },
+   "names": [
+    "abrtnli",
+    "de",
+    "moskde",
+    "mr",
+    "mroneli"
+   ]
+  },
+  "BEFORE:RELATIVE": {
+   "established": {
+    "pelmos": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "bedewi": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "perite": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "pedeme": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "atiye": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "pqr": [
+     "title",
+     "state or court office",
+     10,
+     10
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     14,
+     14
+    ],
+    "ssor": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "slhs": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "amnote": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     6,
+     5
+    ],
+    "snte": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "phrse": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "sleqene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "npte": [
+     "place",
+     "place",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "sdose": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "tketore": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "atepedemo": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "tbo": [
+     "number",
+     "number",
+     1,
+     1
+    ],
+    "yesebohe": [
+     "verb",
+     "action",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "adblit": 1,
+    "antmnpteb": 1,
+    "apoteoleb": 1,
+    "apoteye": 1,
+    "areqoebr": 1,
+    "atiyxr": 1,
+    "atolit": 1,
+    "atpete": 1,
+    "be": 1,
+    "berxil": 1,
+    "brtoye": 1,
+    "dodewiye": 1,
+    "hboye": 1,
+    "kror": 1,
+    "krorl": 1,
+    "lhl": 1,
+    "lit": 1,
+    "litxror": 1,
+    "menotel": 1,
+    "msemrekeli": 1,
+    "netewitr": 1,
+    "nhsnye": 1,
+    "ntepokl": 1,
+    "pesetolit": 1,
+    "pqrle": 1,
+    "pqry": 1,
+    "psbix": 1,
+    "psetoleb": 1,
+    "qoye": 1,
+    "setol": 1,
+    "sotnkel": 1,
+    "sxibehe": 1,
+    "tbxemxr": 1,
+    "tenekitnide": 1,
+    "tepeyetmite": 1,
+    "tetbl": 1,
+    "tit": 1,
+    "to": 1,
+    "wostkel": 1,
+    "xlosi": 1,
+    "ye": 1,
+    "ymel": 1
+   },
+   "names": []
+  },
+  "BEFORE:amni": {
+   "established": {
+    "soni": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "beloloke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "are": [
+     "verb",
+     "action",
+     1,
+     1
+    ],
+    "tqi": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "deseke": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "ssimete": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mesen": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "erke": 1,
+    "esebe": 1,
+    "iddnessime": 1,
+    "mxrlosene": 1,
+    "qomlise": 1,
+    "teqride": 1
+   },
+   "names": [
+    "tewide"
+   ]
+  },
+  "BEFORE:amnp": {
+   "established": {
+    "soreyi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "beloloke": [
+     "title",
+     "priestly office",
+     4,
+     4
+    ],
+    "slhs": [
+     "title",
+     "priestly office",
+     4,
+     4
+    ],
+    "ssor": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     5,
+     4
+    ],
+    "teter": [
+     "title",
+     "priestly office",
+     3,
+     2
+    ],
+    "slh": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "snte": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "soni": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "medo": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "mesen": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "nete": [
+     "noun",
+     "kin",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "amero": 1,
+    "arosd": 1,
+    "arresese": 1,
+    "ayot": 1,
+    "elb": 1,
+    "eqelohe": 1,
+    "eretese": 1,
+    "ipk": 1,
+    "leb": 1,
+    "mdekr": 1,
+    "mlolh": 1,
+    "nslw": 1,
+    "ynkteke": 1,
+    "ysdrpt": 1
+   },
+   "names": []
+  },
+  "BEFORE:ant": {
+   "established": {
+    "pilqe": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "ste": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "wi": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "qowi": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "penn": [
+     "noun",
+     "abstract or other",
+     1,
+     1
+    ],
+    "akine": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "ms": [
+     "god",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "eqetxne": 1,
+    "semekeke": 1,
+    "stebe": 1,
+    "tdx": 1,
+    "xe": 1
+   },
+   "names": [
+    "lolewitr",
+    "tqose"
+   ]
+  },
+  "BEFORE:at": {
+   "established": {
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "nlote": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "wi": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "teneke": [
+     "noun",
+     "land and direction",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "elxte": [
+     "verb",
+     "action",
+     2,
+     2
+    ]
+   },
+   "unknown": {
+    "psihte": 15,
+    "psohte": 12,
+    "psohekete": 11,
+    "psihekete": 6,
+    "psoh": 4,
+    "yihekete": 4,
+    "pisihte": 3,
+    "pisohte": 3,
+    "psohebxekete": 3,
+    "psohe": 2,
+    "psohete": 2,
+    "pste": 2,
+    "bisohebxekese": 1,
+    "bsihe": 1,
+    "bsokete": 1,
+    "edx": 1,
+    "ketese": 1,
+    "pisidokte": 1,
+    "pisihbxte": 1,
+    "pisihekete": 1,
+    "pismte": 1,
+    "pisoh": 1,
+    "pisohekete": 1,
+    "psekese": 1,
+    "psih": 1,
+    "psihebxte": 1,
+    "psihekese": 1,
+    "psimte": 1,
+    "pskete": 1,
+    "psobxte": 1,
+    "psoheb": 1,
+    "psohebxeketese": 1,
+    "psohebxte": 1,
+    "psohetese": 1,
+    "psoho": 1,
+    "psokete": 1,
+    "psoxekete": 1,
+    "psoxte": 1,
+    "pwihte": 1,
+    "tmi": 1,
+    "yihte": 1,
+    "yixrkte": 1,
+    "yoheb": 1
+   },
+   "names": []
+  },
+  "BEFORE:ato": {
+   "established": {
+    "pelmos": [
+     "title",
+     "state or court office",
+     3,
+     3
+    ],
+    "ste": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "wi": [
+     "noun",
+     "kin",
+     3,
+     3
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     3,
+     3
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     4,
+     4
+    ],
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     2,
+     2
+    ],
+    "nlote": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "kroro": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "ssor": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "soreyi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "qowi": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mlomrse": [
+     "title",
+     "state or court office",
+     5,
+     5
+    ],
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ms": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "sedew": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "wi": 3,
+    "holkte": 2,
+    "pisixrkte": 2,
+    "abxrtke": 1,
+    "aso": 1,
+    "dor": 1,
+    "dorekid": 1,
+    "holkete": 1,
+    "ke": 1,
+    "mlomrsenlo": 1,
+    "mlomrtoxwi": 1,
+    "psixrkese": 1,
+    "psixrkte": 1,
+    "psobrkte": 1,
+    "siml": 1,
+    "skneye": 1,
+    "snn": 1,
+    "srq": 1,
+    "srw": 1,
+    "ssinoli": 1,
+    "stmde": 1,
+    "sxkte": 1,
+    "tidbli": 1,
+    "wretxnms": 1,
+    "wxm": 1,
+    "yitxbxte": 1
+   },
+   "names": [
+    "melikdiye",
+    "meteye",
+    "mmye",
+    "mpotwe",
+    "smlbe",
+    "tbiye",
+    "xrmlomkse"
+   ]
+  },
+  "BEFORE:mlo": {
+   "established": {
+    "at": [
+     "noun",
+     "food and offering",
+     7,
+     7
+    ],
+    "soreyi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "ato": [
+     "noun",
+     "food and offering",
+     5,
+     5
+    ]
+   },
+   "proposed": {
+    "attx": [
+     "noun",
+     "food and offering",
+     2,
+     2
+    ],
+    "mtese": [
+     "noun",
+     "person",
+     1,
+     1
+    ],
+    "beqe": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "nete": [
+     "noun",
+     "kin",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "pholkete": 3,
+    "adol": 1,
+    "holkete": 1,
+    "mr": 1,
+    "pisiklekte": 1,
+    "si": 1,
+    "xitkkete": 1,
+    "yidotedikte": 1
+   },
+   "names": [
+    "metkesito",
+    "msenke",
+    "tnbelile"
+   ]
+  },
+  "BEFORE:mlomrse": {
+   "established": {
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     1,
+     1
+    ]
+   },
+   "proposed": {},
+   "unknown": {
+    "mtm": 1,
+    "nloti": 1,
+    "psholkete": 1
+   },
+   "names": []
+  },
+  "BEFORE:peseto": {
+   "established": {
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "xlbine": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "pqr": [
+     "title",
+     "state or court office",
+     3,
+     3
+    ],
+    "sleqene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "kdise": [
+     "noun",
+     "kin",
+     1,
+     1
+    ]
+   },
+   "proposed": {},
+   "unknown": {
+    "bekeme": 1,
+    "mlne": 1,
+    "pholbxte": 1,
+    "si": 1,
+    "tsemerehwy": 1
+   },
+   "names": [
+    "arotnye",
+    "mrosikli",
+    "tendxr",
+    "xwitror"
+   ]
+  },
+  "BEFORE:wosi": {
+   "established": {
+    "arette": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "perite": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "qo": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "pilqe": [
+     "place",
+     "place",
+     2,
+     2
+    ],
+    "ant": [
+     "title",
+     "priestly office",
+     2,
+     2
+    ],
+    "soreyi": [
+     "invocation",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "semle": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "yeso": [
+     "verb",
+     "action",
+     2,
+     2
+    ],
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "ksbne": [
+     "epithet",
+     "divine or royal epithet",
+     3,
+     3
+    ],
+    "tbo": [
+     "number",
+     "number",
+     1,
+     1
+    ],
+    "mlomrse": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "holkete": 3,
+    "eptereqetesdtqt": 1,
+    "hol": 1,
+    "holkte": 1,
+    "ixrkte": 1,
+    "pholkete": 1,
+    "pisohekete": 1,
+    "psholkete": 1,
+    "psxrkete": 1,
+    "tlo": 1,
+    "wrtxn": 1,
+    "xtke": 1,
+    "yewi": 1,
+    "yiwriyipno": 1,
+    "ytkide": 1
+   },
+   "names": [
+    "kdeyone",
+    "mstrqye"
+   ]
+  },
+  "BETWEEN:NUM|NUM": {
+   "established": {
+    "dime": [
+     "noun",
+     "animal",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     3,
+     1
+    ],
+    "amnpte": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "qoli": [
+     "function",
+     "grammar word",
+     1,
+     1
+    ],
+    "asr": [
+     "noun",
+     "food and offering",
+     2,
+     1
+    ],
+    "ns": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mno": [
+     "god",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "abhlh": 1,
+    "amnb": 1,
+    "apette": 1,
+    "aqedise": 1,
+    "arike": 1,
+    "dd": 1,
+    "erqote": 1,
+    "etose": 1,
+    "ilkde": 1,
+    "lw": 1,
+    "mksey": 1,
+    "mro": 1,
+    "sber": 1,
+    "sbk": 1,
+    "se": 1,
+    "tmneteke": 1,
+    "wi": 1,
+    "x": 1
+   },
+   "names": [
+    "abrtnli",
+    "mroneli"
+   ]
+  },
+  "END:-l-o": {
+   "established": {
+    "sem": [
+     "noun",
+     "kin",
+     4,
+     3
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "peseto": [
+     "title",
+     "state or court office",
+     4,
+     4
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     7,
+     7
+    ],
+    "sleqene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "pqr": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "wosqer": [
+     "title",
+     "priestly office",
+     1,
+     1
+    ],
+    "nmlo": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "wte": [
+     "noun",
+     "deity",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "qoredek": 2,
+    "amokelbedrp": 1,
+    "bke": 1,
+    "bowid": 1,
+    "dtsehro": 1,
+    "edx": 1,
+    "enowi": 1,
+    "erke": 1,
+    "ke": 1,
+    "klike": 1,
+    "lem": 1,
+    "lesel": 1,
+    "mde": 1,
+    "mleselkealeqesewide": 1,
+    "mlisxi": 1,
+    "mlostohe": 1,
+    "nloti": 1,
+    "nmlitedx": 1,
+    "qensker": 1,
+    "sqoskin": 1,
+    "sqtelh": 1,
+    "sretk": 1,
+    "tdx": 1,
+    "woroteliye": 1,
+    "wwike": 1,
+    "xm": 1,
+    "xtke": 1,
+    "yinnido": 1
+   },
+   "names": [
+    "hlikm",
+    "mselh",
+    "nsepinineteqom",
+    "sx",
+    "tyeno"
+   ]
+  },
+  "END:-l-o-wi": {
+   "established": {
+    "kroro": [
+     "title",
+     "state or court office",
+     3,
+     2
+    ],
+    "mlo": [
+     "adjective",
+     "quality",
+     7,
+     7
+    ],
+    "ste": [
+     "noun",
+     "kin",
+     5,
+     4
+    ],
+    "wi": [
+     "noun",
+     "kin",
+     6,
+     5
+    ],
+    "sem": [
+     "noun",
+     "kin",
+     10,
+     10
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "qorene": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "wi": 5,
+    "ke": 2,
+    "abxrtke": 1,
+    "ademeqo": 1,
+    "benesbo": 1,
+    "brtr": 1,
+    "derepehi": 1,
+    "di": 1,
+    "edmde": 1,
+    "lptenke": 1,
+    "lx": 1,
+    "pedemoke": 1,
+    "pso": 1,
+    "qoleyesem": 1,
+    "reqore": 1,
+    "siremrek": 1,
+    "smtlh": 1,
+    "sqke": 1,
+    "srq": 1,
+    "tebey": 1,
+    "tebisilh": 1,
+    "womnisekroro": 1,
+    "wxm": 1,
+    "xe": 1
+   },
+   "names": [
+    "adero",
+    "brxet",
+    "ddokey",
+    "kpenke",
+    "mentyd",
+    "metekdi",
+    "mlotey",
+    "msenke",
+    "yinqe"
+   ]
+  },
+  "END:-se-l-o": {
+   "established": {
+    "qor": [
+     "title",
+     "state or court office",
+     2,
+     2
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     2,
+     2
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     3,
+     1
+    ],
+    "at": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     2,
+     1
+    ],
+    "amni": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "qes": [
+     "place",
+     "place",
+     3,
+     1
+    ],
+    "are": [
+     "verb",
+     "action",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "seb": [
+     "function",
+     "grammar word",
+     2,
+     2
+    ],
+    "tdemdese": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "nk": [
+     "title",
+     "state or court office",
+     1,
+     1
+    ],
+    "tk": [
+     "verb",
+     "action",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "pese": 6,
+    "ihlh": 3,
+    "yo": 3,
+    "iple": 2,
+    "li": 2,
+    "psohe": 2,
+    "3ipx": 1,
+    "5ipx": 1,
+    "8ipx": 1,
+    "abenb": 1,
+    "abrselikede": 1,
+    "akitk": 1,
+    "al": 1,
+    "amnpteseyotk": 1,
+    "aqedi": 1,
+    "arike": 1,
+    "arp": 1,
+    "arre": 1,
+    "besx": 1,
+    "bsihe": 1,
+    "bsxr": 1,
+    "di": 1,
+    "dosbdb": 1,
+    "ehl": 1,
+    "ekedb": 1,
+    "ekede": 1,
+    "elb": 1,
+    "erqo": 1,
+    "esepese": 1,
+    "etewie": 1,
+    "hr": 1,
+    "ilol": 1,
+    "iplesk": 1,
+    "ipx": 1,
+    "irx": 1,
+    "itnkihlh": 1,
+    "ittmi": 1,
+    "itwd": 1,
+    "ixht": 1,
+    "kdiseliarede": 1,
+    "lhsmlowo": 1,
+    "mdemde": 1,
+    "mnip": 1,
+    "mr": 1,
+    "mseh": 1,
+    "mteqe": 1,
+    "nmrokyo": 1,
+    "pdit": 1,
+    "pedemeyoti": 1,
+    "pisihool": 1,
+    "pisixr": 1,
+    "psixr": 1,
+    "ptpo": 1,
+    "pwixr": 1,
+    "sdemde": 1,
+    "sime": 1,
+    "teritk": 1,
+    "ye": 1,
+    "ynkteke": 1,
+    "yonpx": 1,
+    "ytpo": 1,
+    "ytx": 1,
+    "ywi": 1
+   },
+   "names": [
+    "inwe",
+    "nsyedxe"
+   ]
+  },
+  "END:-se-l-o-wi": {
+   "established": {
+    "amni": [
+     "god",
+     "deity",
+     7,
+     7
+    ],
+    "amnp": [
+     "god",
+     "deity",
+     7,
+     5
+    ],
+    "wosi": [
+     "invocation",
+     "deity",
+     3,
+     3
+    ],
+    "kdi": [
+     "noun",
+     "person",
+     12,
+     8
+    ],
+    "yer": [
+     "noun",
+     "food and offering",
+     1,
+     1
+    ]
+   },
+   "proposed": {
+    "mlomrse": [
+     "title",
+     "state or court office",
+     10,
+     10
+    ],
+    "ms": [
+     "god",
+     "deity",
+     9,
+     5
+    ],
+    "xs": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "mt": [
+     "god",
+     "deity",
+     1,
+     1
+    ],
+    "yesebohe": [
+     "verb",
+     "action",
+     3,
+     1
+    ]
+   },
+   "unknown": {
+    "aqoobe": 1,
+    "aro": 1,
+    "mde": 1,
+    "mheyo": 1,
+    "mit": 1,
+    "mleyo": 1,
+    "mselh": 1,
+    "nkdeyo": 1,
+    "ntme": 1,
+    "qebt": 1,
+    "qoreneqori": 1,
+    "sqori": 1,
+    "stebe": 1,
+    "stmde": 1,
+    "wretxnms": 1,
+    "yetmdeqebl": 1,
+    "ytkide": 1
+   },
+   "names": []
+  },
+  "END:-te-l-o-wi": {
+   "established": {
+    "mlo": [
+     "adjective",
+     "quality",
+     1,
+     1
+    ],
+    "nlote": [
+     "place",
+     "place",
+     5,
+     5
+    ],
+    "mte": [
+     "noun",
+     "kin",
+     2,
+     2
+    ],
+    "sye": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "npte": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "teneke": [
+     "noun",
+     "land and direction",
+     2,
+     2
+    ]
+   },
+   "proposed": {
+    "hlite": [
+     "place",
+     "place",
+     2,
+     1
+    ],
+    "akine": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "simlo": [
+     "place",
+     "place",
+     1,
+     1
+    ],
+    "sete": [
+     "noun",
+     "kin",
+     1,
+     1
+    ],
+    "mene": [
+     "place",
+     "place",
+     1,
+     1
+    ]
+   },
+   "unknown": {
+    "mtm": 2,
+    "dor": 1,
+    "siml": 1,
+    "tmi": 1
+   },
+   "names": [
+    "tqose",
+    "yililike"
+   ]
+  }
+ }
+}

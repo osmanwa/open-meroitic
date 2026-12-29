@@ -1,0 +1,253 @@
+form,kind,status,gloss,field
+wosi,invocation,established,O Isis,deity
+soreyi,invocation,established,O Osiris,deity
+ato,noun,established,water,food and offering
+at,noun,established,bread,food and offering
+mhe,adjective,established,abundant,quality
+abr,noun,established,man,person
+asr,noun,established,"meat, animal",food and offering
+kdi,noun,established,woman,person
+kdise,noun,established,sister,kin
+sem,noun,established,wife,kin
+ste,noun,established,mother (or tutor),kin
+wi,noun,established,brother,kin
+mte,noun,established,child,kin
+ar,noun,established,boy,person
+st,noun,established,feet,abstract or other
+dime,noun,established,cow,animal
+xre,noun,established,meal,food and offering
+xlbi,noun,established,bull,animal
+pwrite,noun,established,life,abstract or other
+wle,noun,established,dog,animal
+yer,noun,established,milk,food and offering
+ns,noun,established,offering,food and offering
+adb,noun,established,land,land and direction
+nbr,noun,established,gold,goods and measures
+teneke,noun,established,west,land and direction
+mk,noun,established,god,deity
+mkdi,noun,established,goddess,deity
+tewiseti,noun,established,adoration,abstract or other
+athe,noun,established,bread and beer,food and offering
+slw,noun,established,one who holds authority,state or court office
+mlo,adjective,established,good,quality
+lh,adjective,established,great,quality
+nobo,adjective,established,Nubian,quality
+ked,verb,established,kill,action
+tkk,verb,established,plunder or seize,action
+abrsel,noun,established,each man,person
+kdisel,noun,established,each woman,person
+are,verb,established,"take, receive",action
+tke,verb,established,love,action
+tre,verb,established,offer,action
+dik,function,established,all the way,grammar word
+nlw,function,established,before,grammar word
+qo,function,established,this,grammar word
+qowi,function,established,this is,grammar word
+qoli,function,established,this,grammar word
+kelw,function,established,also,grammar word
+aqese,function,established,his or her,grammar word
+qebese,function,established,their,grammar word
+lxte,verb,established,give him or her,action
+lbxte,verb,established,give them,action
+qore,title,established,ruler,state or court office
+qor,title,established,the ruler,state or court office
+qorise,title,established,royal,state or court office
+ktke,title,established,Candace,state or court office
+pqr,title,established,prince,state or court office
+peseto,title,established,viceroy,state or court office
+pelmos,title,established,general,state or court office
+ant,title,established,priest,priestly office
+apote,title,established,envoy,state or court office
+apotelh,title,established,great envoy,state or court office
+ssor,title,established,scribe,state or court office
+perite,title,established,agent (temple official),priestly office
+xrpxene,title,established,governor,state or court office
+beloloke,title,established,senior priest (beloloke),priestly office
+soni,title,established,priest (soni),priestly office
+tqi,title,established,priest (tqi),priestly office
+slhs,title,established,priest (slhs),priestly office
+slh,title,established,priest (slh),priestly office
+teter,title,established,priest (teter),priestly office
+deseke,title,established,priest (deseke),priestly office
+sleqene,title,established,official (sleqene),state or court office
+snte,title,established,senior priest (snte),priestly office
+stmdese,title,established,high official of the viceroy (stmdese),state or court office
+siremroke,title,established,high state official (siremroke),state or court office
+xbxne,title,established,official of the royal household (xbxne),state or court office
+xlbine,title,established,official of the viceroy (xlbine),state or court office
+ttne,title,established,official of the royal household (ttne),state or court office
+trtekese,title,established,priest of Apedemak (trtekese),priestly office
+kroro,title,established,kroro (title),state or court office
+amni,god,established,Amun,deity
+amnp,god,established,Amanap (Amun of Thebes),deity
+amnpte,god,established,Amun of Napata,deity
+amnote,god,established,Amun of Thebes (Amnote),deity
+amnbse,god,established,Amun of Pnubs,deity
+apedemk,god,established,Apedemak,deity
+mkedeke,god,established,Mkedeke,deity
+arette,god,established,Harendotes (arette),deity
+snptete,epithet,established,Napatan,divine or royal epithet
+mnitke,epithet,established,mnitke (epithet built on Amun),divine or royal epithet
+bedewi,place,established,Meroe,place
+npte,place,established,Napata,place
+pilqe,place,established,Philae,place
+atiye,place,established,Sedeinga,place
+phrse,place,established,Faras,place
+pedeme,place,established,Primis (Qasr Ibrim or Amara),place
+sye,place,established,Sai,place
+nlote,place,established,Karanog,place
+tolkte,place,established,Naga,place
+adomn,place,established,Arminna,place
+arome,place,established,Rome,place
+qoreti,place,established,Qurta,place
+aborepi,place,established,Musawwarat es-Sufra,place
+qes,place,established,Kush,place
+ntkmni,person,established,Natakamani,royal name
+mnitore,person,established,Amanitore,royal name
+arikxror,person,established,Arikankharor,royal name
+arkxtni,person,established,Arikakahtani,royal name
+sorkror,person,established,Sherkaror,royal name
+tneyidmni,person,established,Taneyidamani,royal name
+amnisxeto,person,established,Amanishakheto,royal name
+snkdxete,person,established,Shanakdakhete,royal name
+amnirense,person,established,Amanirenas,royal name
+xrmdoye,person,established,Kharamadoye,royal name
+yetmde,noun,established,nephew or niece,kin
+atri,god,established,Hathor,deity
+mklh,epithet,established,great god,divine or royal epithet
+xmlol,noun,proposed,fine meal,food and offering
+xlhl,noun,proposed,great meal,food and offering
+ntki,noun,proposed,strength,abstract or other
+mlowi,noun,proposed,health or beauty,abstract or other
+pke,noun,proposed,favour or protection,abstract or other
+nsedoke,noun,proposed,fine offering,food and offering
+akine,place,proposed,Akine (northern Nubia),place
+simlo,place,proposed,Simlo (Qasr Ibrim?),place
+selele,place,proposed,Selele (Shellal?),place
+tebwe,place,proposed,the Abaton (Biggeh),place
+tmne,place,proposed,Tmne,place
+adere,place,proposed,Adere,place
+dqri,place,proposed,Dangeil,place
+aritene,god,proposed,Aritene (divine name or epithet),deity
+ms,god,proposed,Mash (sun god?),deity
+ptroti,god,proposed,Lord (ptroti),deity
+hshseli,god,proposed,Hshseli,deity
+xs,god,proposed,Khonsu,deity
+mt,god,proposed,Mut,deity
+mlomrse,title,proposed,native (mlomrse),state or court office
+mreperi,title,proposed,official of the royal household (mreperi),state or court office
+qorene,title,proposed,qorene official,state or court office
+qorenelh,title,proposed,great qorene official,state or court office
+tbqo,title,proposed,high administrator (tbqo),state or court office
+nk,title,proposed,nk (high office),state or court office
+dkretri,title,proposed,dkretri (honorific),state or court office
+aribet,title,proposed,aribet (title),state or court office
+mdek,title,proposed,priest (mdek),priestly office
+medo,title,proposed,"medo (title, clergy of Amanap)",priestly office
+mkesxe,title,proposed,senior priest (mkesxe),priestly office
+petedew,title,proposed,petedew (title?),state or court office
+pholetri,title,proposed,pholetri (title),state or court office
+plsn,title,proposed,temple administrator (plsn),priestly office
+pqrtr,title,proposed,great prince,state or court office
+qoresem,title,proposed,royal spouse,state or court office
+snmdese,title,proposed,official of the viceroy (snmdese),state or court office
+mleyose,title,proposed,mleyose (priestly title),priestly office
+mlekeyose,title,proposed,mlekeyose (title),state or court office
+ssimete,title,proposed,ssimete (temple office),priestly office
+sekesekine,title,proposed,sekesekine (title),state or court office
+mse,noun,proposed,child or son,kin
+mdese,noun,proposed,descendant (of a god),kin
+penn,noun,proposed,"year, or rising of a star",abstract or other
+mtr,noun,proposed,frontier,land and direction
+temey,noun,proposed,temey (a hostile people?),person
+ase,noun,proposed,girl,person
+ss,noun,proposed,child or old person,person
+mreke,noun,proposed,horse,animal
+nete,noun,proposed,father or divine gift,kin
+sor,noun,proposed,book,abstract or other
+mtese,noun,proposed,dependant (mtese),person
+hrw,noun,proposed,north,land and direction
+yireqe,noun,proposed,south,land and direction
+nob,noun,proposed,Nubian or slave,person
+sqo,noun,proposed,this person,person
+bqo,verb,proposed,control (a territory),action
+xrpxe,verb,proposed,command,action
+tmot,function,proposed,indeed,grammar word
+wido,function,proposed,wido (unclear particle),grammar word
+do,noun,proposed,do (unit of weight),goods and measures
+tr,adjective,proposed,great,quality
+dole,adjective,proposed,dole (good quality?),quality
+dot,adjective,proposed,favourable,quality
+sxi,adjective,proposed,small or young,quality
+ksbne,epithet,proposed,ksbne (eternally renewed?),divine or royal epithet
+ntk,adjective,proposed,strong,quality
+qoleb,function,proposed,these,grammar word
+elxte,verb,proposed,give this person,action
+womnith,title,proposed,chief priest of Amun,priestly office
+womnise,title,proposed,priest of Amun,priestly office
+wte,noun,proposed,divine gift (wte),deity
+wse,noun,proposed,land,land and direction
+yed,noun,proposed,silver,goods and measures
+yerki,verb,proposed,take or enslave,action
+wyekite,title,proposed,wyekite (title),state or court office
+yeso,verb,proposed,made by,action
+yesebohe,verb,proposed,"beloved of, or blessed by",action
+wetneyineqeli,epithet,proposed,powerful one,divine or royal epithet
+wetrri,epithet,proposed,life-giver,divine or royal epithet
+sete,noun,proposed,father,kin
+yemoqe,noun,proposed,belongings,goods and measures
+wkbte,verb,proposed,seize,action
+atepedemo,title,proposed,"atepedemo (title, perhaps linked to Primis)",state or court office
+mleke,title,proposed,priest of Mash (mleke),priestly office
+wosqer,title,proposed,servant of Isis (wosqer),priestly office
+mesen,title,proposed,senior priest (mesen),priestly office
+sdose,place,proposed,Sdose,place
+hlite,place,proposed,Hlite,place
+yerwdode,place,proposed,Yerwdode,place
+nmlo,place,proposed,Nmlo,place
+beqe,place,proposed,Beqe (Qubban?),place
+mene,place,proposed,Mene,place
+tketore,place,proposed,Tketore,place
+mno,god,proposed,Amun of Napata (Mno),deity
+attx,noun,proposed,offering (attx),food and offering
+arbte,noun,proposed,artaba (grain measure),goods and measures
+kene,function,proposed,and (?),grammar word
+seb,function,proposed,and (?),grammar word
+pl,noun,proposed,lord or lady (pl),deity
+tdemdese,title,proposed,tdemdese (title),state or court office
+kb,verb,proposed,"seize, plunder",action
+tk,verb,proposed,seize,action
+arohe,verb,proposed,"take control of, protect",action
+ertd,verb,proposed,take or capture,action
+ekedbto,verb,proposed,kill,action
+mdxe,noun,proposed,virgin,person
+anese,noun,proposed,donkey,animal
+hrl,noun,proposed,the north,land and direction
+alose,function,proposed,entirely,grammar word
+kesekene,function,proposed,also,grammar word
+eqebesewit,function,proposed,their,grammar word
+stebese,noun,proposed,their mother,kin
+widebese,noun,proposed,their brother or brothers,kin
+apotebese,noun,proposed,their envoy,state or court office
+arese,function,proposed,your (one god),grammar word
+debse,function,proposed,your (several gods),grammar word
+tbo,number,proposed,two,number
+tenekelxe,noun,proposed,to the west,land and direction
+sedew,adjective,proposed,abundant,quality
+semle,noun,proposed,wife,kin
+qoresemle,title,proposed,royal consort,state or court office
+ssorlh,title,proposed,great scribe,state or court office
+kbx,verb,proposed,"seize, plunder",action
+nle,function,proposed,"before, in the presence of",grammar word
+adereke,place,proposed,from or to Adere,place
+pilqoke,place,proposed,from or to Philae,place
+pilqoyte,place,proposed,as far as Philae,place
+seleleke,place,proposed,from or to Selele,place
+seleleyte,place,proposed,as far as Selele,place
+boqxw,place,proposed,from Boq,place
+mlkeyose,title,proposed,mlkeyose (title),state or court office
+mseqorose,title,proposed,mseqorose (title),state or court office
+pelmetreyose,title,proposed,pelmetreyose (title),state or court office
+pelmosneyi,title,proposed,general,state or court office
+pwide,noun,proposed,pwide (epithet of the king),state or court office
+atepo,noun,proposed,offerings,food and offering

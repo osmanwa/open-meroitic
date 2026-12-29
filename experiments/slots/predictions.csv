@@ -1,0 +1,37 @@
+slot,predicted_kind,kind_share_dev,predicted_field,field_share_dev,established_types_dev
+AFTER:BEGOTTEN,title,0.65,priestly office,0.35,20
+AFTER:BLESSVERB,noun,0.429,food and offering,0.429,7
+AFTER:BORN,title,0.833,priestly office,0.583,12
+AFTER:NUM,noun,0.462,food and offering,0.231,13
+AFTER:RELATIVE,title,0.722,priestly office,0.444,18
+AFTER:START,god,0.235,deity,0.353,17
+AFTER:amni,noun,0.5,food and offering,0.333,6
+AFTER:amnp,title,0.429,state or court office,0.286,7
+AFTER:beloloke,god,0.4,deity,0.4,5
+AFTER:kdise,title,0.6,food and offering,0.4,5
+AFTER:mlomrse,noun,0.4,place,0.4,5
+AFTER:mte,title,0.6,state or court office,0.4,5
+AFTER:peseto,noun,0.714,kin,0.571,7
+AFTER:sem,noun,0.5,food and offering,0.333,6
+AFTER:soreyi,noun,0.375,deity,0.25,8
+AFTER:wi,noun,0.5,food and offering,0.333,6
+AFTER:wosi,place,0.5,place,0.5,6
+BEFORE:BEGOTTEN,title,0.429,deity,0.286,7
+BEFORE:END,noun,0.294,deity,0.235,17
+BEFORE:NUM,noun,0.545,person,0.182,11
+BEFORE:RELATIVE,title,0.533,state or court office,0.333,15
+BEFORE:amni,title,0.8,priestly office,0.8,5
+BEFORE:amnp,title,0.889,priestly office,0.778,9
+BEFORE:ant,noun,0.6,kin,0.6,5
+BEFORE:at,noun,0.667,kin,0.5,6
+BEFORE:ato,noun,0.4,kin,0.333,15
+BEFORE:mlo,noun,0.6,food and offering,0.4,5
+BEFORE:mlomrse,noun,0.6,kin,0.4,5
+BEFORE:peseto,title,0.5,state or court office,0.5,8
+BEFORE:wosi,title,0.333,priestly office,0.333,6
+BETWEEN:NUM|NUM,noun,0.667,food and offering,0.333,6
+END:-l-o,title,0.5,state or court office,0.5,6
+END:-l-o-wi,noun,0.667,kin,0.5,6
+END:-se-l-o,noun,0.333,deity,0.333,9
+END:-se-l-o-wi,god,0.4,deity,0.6,5
+END:-te-l-o-wi,place,0.5,place,0.5,6
