@@ -12,7 +12,7 @@ All tests hide something already known and see whether the method gets it back.
 | Class, new words in new texts, average recall | split 12 ways | 50% | 19% | |
 | Meaning from related languages, Top-1 | 14 | 1 | 0.5 for random languages | |
 | Meaning from related languages, Top-5 | 14 | 1 | 1.0 for random languages | 0.76 |
-| Stem boundary found by Morfessor | 147 | 67% (precision 63%) | 18% | |
+| Stem boundary found by Morfessor | 147 | 63 to 67% across runs (precision 62 to 63%) | 18% | |
 | Hidden word restored in epitaphs, Top-1 / Top-5 | 3,797 | 31% / 42% | 7% / 24% | |
 | Hidden word restored elsewhere, Top-1 / Top-5 | 1,945 | 6% / 8% | 0.1% / 1% | |
 

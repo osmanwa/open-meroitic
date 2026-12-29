@@ -17,7 +17,8 @@
 
 - `data/evidence_registry.csv`: C13 reworded, C14 lowered to E.
 - `data/splits_v2.json`: a list of 68 held-out texts with no name link to the dev side, to be used for any test that involves names or epitaph slots.
-- Two figures corrected to match the report files: Morfessor finds 67% of known stem boundaries (precision 63%), not 65% (62%); the related-languages test ran on 12 words, not 14.
+- Two figures corrected: the Morfessor score is not stable from run to run (63 to 67% of known stem boundaries, precision 62 to 63%), so the files now give the range; the related-languages test ran on 12 words, not 14.
+- One page citation corrected in the lexicon: *atri* "Hathor" is on p. 51 of Rilly 2003 II, not p. 50.
 - A side finding to check: 60 of the 366 machine-only texts appear to have a printed reading already under another id (Shablul, Meroe and second copies of Faras texts). If that holds, 306 texts are truly machine-only.
 
 ## What would move things now

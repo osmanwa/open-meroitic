@@ -64,7 +64,7 @@ No finding reached class C (new, with several independent lines of evidence). C1
 
 - **Class:** B. **Status:** accepted
 - **Is it new?** Expected from other languages.
-- **Evidence:** Morfessor finds 67% of known stem boundaries (precision 63%); a random cut finds 18%.
+- **Evidence:** Morfessor finds about 65% of known stem boundaries (63 to 67% from run to run; precision 62 to 63%); a random cut finds 18%.
 - **Against it:** It learns spellings. It says nothing about what an ending means.
 - **Rests on:** word list
 - **Reproduce:** `src/linguistics/morphology.py`

@@ -113,5 +113,5 @@ snkdxete||person|Shanakdakhete|R213,U4
 amnirense|amniren|person|Amanirenas|U8
 xrmdoye||person|Kharamadoye|R87
 yetmde||noun|nephew or niece|R272
-atri||god|Hathor|R50
+atri||god|Hathor|R51
 mklh|mklhl,mklhli|epithet|great god|R115,R126

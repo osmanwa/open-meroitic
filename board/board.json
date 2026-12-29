@@ -8,7 +8,7 @@
   "M5": "Open literature sweep 2016 to 2026. Meanings in open-access work that are not yet in data/lexicon.tsv.",
   "M6": "Red team. Every positive result gets an independent attempt to break it."
  },
- "next_id": 31,
+ "next_id": 32,
  "tasks": [
   {
    "id": 1,
@@ -528,6 +528,23 @@
    "owner": null,
    "created_by": "slots",
    "created": "2026-12-29T12:49:38Z",
+   "claimed": null,
+   "finished": null
+  },
+  {
+   "id": 31,
+   "milestone": "M6",
+   "title": "Fix the random seed of the Morfessor run",
+   "body": "The stem-boundary score moves between 63% and 67% from run to run. Seed it in src/linguistics/morphology.py, rerun five times, and replace the range in the registry with the fixed figure.",
+   "needs": "",
+   "done_when": "",
+   "parent": null,
+   "deps": [],
+   "prio": 5,
+   "status": "open",
+   "owner": null,
+   "created_by": "",
+   "created": "2026-12-29T13:14:37Z",
    "claimed": null,
    "finished": null
   }
