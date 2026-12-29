@@ -1,7 +1,11 @@
 [
  {
   "date": "2026-12-29",
-  "text": "An outside review of the site and method, and the fixes that followed. The seal check now fails if a file is sealed twice or the list is reordered. The grade of each reading is written from one table, so pages no longer disagree about C13 and C14. What counts toward the 25 is now fixed on the [method](method.html) page: a new spelling of a known word does not count, nor a broad field such as \"a title\". Text pages count established words, names and proposals apart. Next round: [meanings tied to objects](tracker.html), where a painted animal or a jar says what a word should mean."
+  "text": "The site is redesigned after an outside review of its look. Text pages put the translation beside the script and words, the word and text lists come in pages with filters that stay in view, phones get proper layouts instead of sideways scrolling, and there is a dark theme."
+ },
+ {
+  "date": "2026-12-29",
+  "text": "An outside review of the site and method, and the fixes that followed. The seal check now fails if a file is sealed twice or the list is reordered. The grade of each reading is written from one table, so pages no longer disagree about C13 and C14. What counts toward the 25 is now fixed on the [method](https://openmeroitic.org/method.html) page: a new spelling of a known word does not count, nor a broad field such as \"a title\". Text pages count established words, names and proposals apart. Next round: [meanings tied to objects](https://openmeroitic.org/tracker.html), where a painted animal or a jar says what a word should mean."
  },
  {
   "date": "2026-12-29",
