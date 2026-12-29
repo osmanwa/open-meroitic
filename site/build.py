@@ -180,8 +180,10 @@ def page(path, title, body, desc="", cls=""):
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fcols">{foot}</div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>
-<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p></div></footer>
-<script src="{up}static/app.js" defer></script></body></html>"""
+<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p>
+<p>Visits are counted with <a href="https://www.goatcounter.com">GoatCounter</a>: page, referring site, country and screen size. No cookies, and nothing that identifies a person.</p></div></footer>
+<script src="{up}static/app.js" defer></script>
+<script data-goatcounter="https://openmeroitic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>"""
     f = DIST / path; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(out, encoding="utf-8")
 
 
