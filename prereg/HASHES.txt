@@ -14,3 +14,7 @@ e6e3ecabe6667c2461cb728ccfbd647a8c1747a90baeb7f0c134fcb1a2a391cf  experiments/sl
 b9f68ef4d19a02b076b1e18e88f77b07eb8798bdc7417aef7fb8d68e8fee480b  experiments/readings/sample.json  2026-12-29T12:15:26Z
 ba2cee292c6448d5fd4783abc8834be8f7726c925e45a43b35d4300f2b888c02  experiments/readings/sample.py  2026-12-29T12:15:26Z
 5078baf5e46d3cb97f87b16939068f39b9f8934e8a3d5dc62f1a680f137b0707  experiments/readings/score.py  2026-12-29T12:15:26Z
+1cd1c8552cfc51f1b67e64d4aeb6fb421ebf1ef11bcbbc058fec37a15ab53a19  prereg/2026-12-29_loans.md  2026-12-29T12:20:25Z
+e123a90db45026bfd62d1d84e34d00941c70ab84a6ed4c1f6984a94971ebe8bc  experiments/loans/matcher.py  2026-12-29T12:20:25Z
+04dacf6d0f63578e6d7b978604335e114cc61ee29fb6194e63c9051dd2db3206  experiments/loans/known_loans.csv  2026-12-29T12:20:25Z
+4574cc9f4f8d3c5fe61bfd541c46a9666108e8d7643341a90745b1312354c7b0  experiments/loans/build_lists.py  2026-12-29T12:20:25Z
