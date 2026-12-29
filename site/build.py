@@ -147,7 +147,7 @@ def page(path, title, body, desc="", cls=""):
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fl">{foot}<a href="{REPO}">Code and data on GitHub</a></div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>
-<p>Contact: <a href="mailto:contact@meroe.io">contact@meroe.io</a></p>
+<p>Contact: <a href="mailto:contact@openmeroitic.org">contact@openmeroitic.org</a></p>
 <p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Script font: Noto Sans Meroitic (OFL). Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p></div></footer>
 <script src="{up}static/app.js" defer></script></body></html>"""
     f = DIST / path; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(out, encoding="utf-8")
@@ -321,7 +321,7 @@ def home(D, f2w):
 <div><h2>How to help</h2><ul class="help"><li><strong>You read Meroitic, Egyptian, Demotic or a Nubian language.</strong> <a href="experts.html">See what would unlock the next step</a>, or check one entry and tell us what is wrong.</li>
 <li><strong>You hold photographs or unpublished texts.</strong> <a href="{REPO}/issues/new?template=offer-data.yml">Offer data</a>. More reliable texts is the thing most likely to move the count.</li>
 <li><strong>You have a reading.</strong> <a href="{REPO}/issues/new?template=submit-reading.yml">Submit it</a>. It is tested the same way as ours.</li>
-<li><strong>You would rather write.</strong> <a href="mailto:contact@meroe.io">contact@meroe.io</a>.</li>
+<li><strong>You would rather write.</strong> <a href="mailto:contact@openmeroitic.org">contact@openmeroitic.org</a>.</li>
 <li><strong>You write code.</strong> <a href="tracker.html">Take a task from the board</a>, or try to break a finding.</li></ul></div></div></section>"""
     page("index.html", "Open Meroitic", body, cls="home")
 
