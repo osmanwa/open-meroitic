@@ -140,6 +140,8 @@ MARK = '<img class="mark" width="36" height="36" src="{}static/favicon.svg" alt=
 GH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>'
 
 
+GA_ID = "G-XXV3EW9XKM"  # Google Analytics measurement ID; loaded by static/consent.js only after consent
+
 def page(path, title, body, desc="", cls=""):
     up = "../" * path.count("/"); here = "texts.html" if path.startswith("t/") else "words.html" if path.startswith("w/") else path
     nav = ""
@@ -169,8 +171,10 @@ def page(path, title, body, desc="", cls=""):
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fcols">{foot}</div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>
-<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Apedemak artwork is a modern AI-generated illustration. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p></div></footer>
-<script src="{up}static/app.js" defer></script></body></html>"""
+<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Apedemak artwork is a modern AI-generated illustration. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p>
+<p>If you agree, visits are counted with Google Analytics, which sets cookies and sends the page, referring site, rough location and device type to Google. Nothing is sent if you decline. <button class="ck" type="button">Cookie settings</button></p></div></footer>
+<script src="{up}static/app.js" defer></script>
+<script src="{up}static/consent.js" data-ga="{GA_ID}"></script></body></html>"""
     f = DIST / path; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(out, encoding="utf-8")
 
 
