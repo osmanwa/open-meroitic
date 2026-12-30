@@ -135,20 +135,9 @@ GROUPS = [("Explore", [("texts.html", "Texts"), ("words.html", "Words")]),
           ("Contribute", [("contribute.html", "How to contribute"), ("tracker.html", "Task board")])]
 
 
-def sky(pyrs, w, cls):
-    """A group of Meroe pyramids: steep sides, some with the top lost, each with its chapel and pylon on the east side."""
-    d = ""
-    for x, bw, h, lost in pyrs:
-        top = bw * (0.3 if lost else 0.1); l = x + (bw - top) / 2; cw = bw * 0.3; ch = h * 0.24; cx = x + bw - cw * 0.35
-        d += f"M{x} 96L{l:.1f} {96 - h}h{top:.1f}L{x + bw} 96zM{cx:.1f} 96v-{ch:.1f}h{cw:.1f}v{ch:.1f}zM{cx + cw * 0.8:.1f} 96v-{ch * 1.3:.1f}h{cw * 0.32:.1f}v{ch * 1.3:.1f}z"
-    return f'<svg class="sky {cls}" viewBox="0 0 {w} 96" aria-hidden="true"><path d="{d}"/></svg>'
-
-
-SKY = (sky([(8, 34, 44, 1), (50, 54, 72, 0), (116, 38, 40, 1), (176, 66, 88, 0), (256, 36, 48, 0), (304, 46, 50, 1), (392, 30, 38, 0)], 440, "r")
-       + sky([(10, 40, 52, 0), (62, 28, 30, 1), (128, 46, 60, 0)], 190, "l"))
-MARK = '<svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21 8.2 3h3.6L18 21zM15.5 21v-5h3v-2h2.5v7z"/></svg>'
+# The rosette echoes the mane in the modern Apedemak illustration.
+MARK = '<img class="mark" width="36" height="36" src="{}static/favicon.svg" alt="">'
 GH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>'
-ORN = '<span class="orn" aria-hidden="true">\u205a</span>'
 
 
 GA_ID = "G-XXV3EW9XKM"  # Google Analytics measurement ID; loaded by static/consent.js only after consent
@@ -172,17 +161,17 @@ def page(path, title, body, desc="", cls=""):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(full)}</title><meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(full)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
-<meta property="og:url" content="{BASE}/{'' if path == 'index.html' else path}"><meta property="og:image" content="{BASE}/static/social.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{BASE}/{'' if path == 'index.html' else path}"><meta property="og:image" content="{BASE}/static/social.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{BASE}/{'' if path == 'index.html' else path}"><link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#132831"><script>try{{var t=localStorage.getItem("theme");if(t&&t!=="system")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
+<meta name="theme-color" content="#10252b"><script>try{{var t=localStorage.getItem("theme");if(t&&t!=="system")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <link rel="preload" href="{up}static/font/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{up}static/style.css"></head>
 <body class="{cls}"><a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="brand" href="{up}index.html">{MARK}<span>Open Meroitic</span></a>
+<header class="top"><div class="wrap"><a class="brand" href="{up}index.html">{MARK.format(up)}<span>Open Meroitic</span></a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">{nav}<a class="icon" href="{REPO}" aria-label="Code on GitHub">{GH}</a><button class="theme" type="button" aria-label="Change colour theme">Theme: System</button></nav></div></header>
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fcols">{foot}</div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>
-<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p>
+<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Apedemak artwork is a modern AI-generated illustration. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p>
 <p>If you agree, visits are counted with Google Analytics, which sets cookies and sends the page, referring site, rough location and device type to Google. Nothing is sent if you decline. <button class="ck" type="button">Cookie settings</button></p></div></footer>
 <script src="{up}static/app.js" defer></script>
 <script src="{up}static/consent.js" data-ga="{GA_ID}"></script></body></html>"""
@@ -364,29 +353,38 @@ def home(D, f2w):
     m = D["metrics"]["393 reliable texts"]; o = D["metrics"]["other"]; est, nam = m["established_tokens_pct"][1], m["names_tokens_pct"][1]
     prop = round(m["established_plus_published_proposals_pct"][1] - est, 1); rest = round(100 - est - nam - prop, 1)
     won = o["new_word_meanings_established"]; pend = [c for c in D["claims"] if c["type"] == "semantic" and c["class"] == "D" and c["status"].startswith("open")]
-    T = {t["id"]: t for t in D["texts"]}; s = T["REM_0018"] if "REM_0018" in T else D["texts"][0]; st = D["tok"][s["id"]]
+    T = {t["id"]: t for t in D["texts"]}
+    s = T["REM_0018"]
+    st = D["tok"][s["id"]]
     feat = [("REM_0289", "Epitaph of a woman with a long list of priestly relatives"), ("REM_1003", "The great stela of Queen Amanirenas and Prince Akinidad"),
             ("REM_0018", "A short royal prayer"), ("REM_0094", "King Kharamadoye at Kalabsha")]
     feat = "".join(f'<a class="card" href="t/{i}.html"><span class="mer" dir="rtl" lang="xmr">{esc(script_line(D["tok"][i][:6]))}</span><strong>{label(i)}</strong><span>{d}</span>{bar(D["tok"][i])}</a>' for i, d in feat if i in T)
     ups = "".join(f'<li><time>{u["date"]}</time><span>{inline(u["text"])}</span></li>' for u in D["updates"][:3])
-    ex = T["REM_0289"] if "REM_0289" in T else s; et = D["tok"][ex["id"]][:26]
-    body = f"""<section class="hero"><div class="wrap hero-inner"><div><p class="kick">Open Meroitic</p>
-<h1>Reading the lost language of Kush</h1>
-<p class="lead">Explore the inscriptions of ancient Sudan, word by word. The script was read in 1911. Most of the words are still unknown.</p>
-<p class="cta"><a class="btn" href="t/{s["id"]}.html">Explore an inscription</a><a class="btn ghost" href="findings.html">See the evidence</a><a class="btn ghost" href="contribute.html">Contribute</a></p></div>
-<a class="exhibit" href="t/{ex["id"]}.html" aria-label="Open {label(ex["id"])}"><span class="mer" dir="rtl" lang="xmr" aria-hidden="true">{esc(script_line(et))}</span>
-<span class="cap"><b>{label(ex["id"])} · {esc(ex["site"])}</b>{esc(ex["object"])}. The opening of an epitaph, set in Meroitic cursive from the printed reading. It is not a photograph of the stone.</span></a></div>{SKY}</section>
-<section class="goal"><div class="wrap"><strong>{won} of {GOAL_N}</strong><span>new word meanings established. The goal is {GOAL_N} by {GOAL_BY}.</span>
+
+    body = f"""<section class="hero"><div class="wrap hero-inner">
+<div class="intro"><p class="kick">Ancient Sudan &nbsp; / &nbsp; Meroitic inscriptions</p>
+<h1>Reading the lost<br>language of <em>Kush</em></h1>
+<p class="lead">Explore {len(T):,} inscriptions from ancient Sudan. We can read the script, but much of the language remains unknown.</p>
+<div class="cta"><a class="btn" href="texts.html">Explore the texts <span aria-hidden="true">→</span></a>
+<a class="btn ghost" href="words.html">Browse words</a></div></div>
+<figure class="lion"><img src="static/apedemak.webp" fetchpriority="high" width="1536" height="1024"
+alt="Gold illustration of the lion-headed Apedemak in profile, with a rosette mane and distant pyramids">
+<figcaption>Apedemak &nbsp; · &nbsp; Modern illustration</figcaption></figure></div></section>
+<section class="prayer"><div class="wrap">
+<div class="prayer-head"><div><p class="kick">{label(s["id"])} &nbsp; / &nbsp; Naga, Lion Temple</p>
+<h2>A prayer to Apedemak</h2></div><a href="t/{s["id"]}.html">Read the inscription <span aria-hidden="true">→</span></a></div>
+<p class="merline" dir="rtl" lang="xmr" data-reader>{script_html(st)}</p>
+<p class="tr">{esc(s["reconstruction"])}</p>
+<div class="toks" data-reader>{"".join(tok_html(x, f2w, "", k) for k, x in enumerate(st))}</div>
+</div></section>
+<section class="goal"><div class="wrap"><strong>{won} of {GOAL_N}</strong><span>new word meanings established toward our goal for {GOAL_BY}.</span>
 <span class="meter" role="img" aria-label="{won} of {GOAL_N}"><i style="width:{100 * won / GOAL_N:.0f}%"></i></span><a href="method.html">What counts</a></div></section>
 <section class="score"><div class="wrap grid3">
-<div><span class="big">{won}<small> of {GOAL_N}</small></span><h2>New meanings established</h2><p>{len(pend)} reading{"s are" if len(pend) != 1 else " is"} waiting for a specialist and a photograph. <a href="findings.html#C13">See them</a>.</p></div>
+<div><span class="big">{len(pend)}</span><h2>Pending reading{"s" if len(pend) != 1 else ""}</h2><p>See the evidence and outstanding questions for <a href="findings.html">current findings</a>.</p></div>
 <div><span class="big">{est}<small>%</small></span><h2>Of running words understood</h2><p>In the {o["used_for_inference"]} texts with a reliable reading. Another {prop}% have a published proposal and {nam}% are personal names.</p></div>
 <div><span class="big">{o["hypotheses_rejected"]}</span><h2>Ideas tested and rejected</h2><p>Kept on record so nobody has to try them again. <a href="closed.html">Closed routes</a>.</p></div></div>
 <div class="wrap"><span class="bar tall" role="img" aria-label="Share of running words in the reliable texts: {est}% established, {nam}% names, {prop}% proposed, {rest}% unknown or damaged"><i class="est" style="width:{est}%"></i><i class="name" style="width:{nam}%"></i><i class="prop" style="width:{prop}%"></i><i class="unk" style="width:{rest}%"></i></span>
 <p class="legend"><span class="lg est">Established {est}%</span><span class="lg name">Names {nam}%</span><span class="lg prop">Published proposals {prop}%</span><span class="lg unk">Unknown or damaged {rest}%</span></p></div></section>
-<section><div class="wrap">{ORN}<h2>What a text looks like</h2><p class="sub">{label(s["id"])}, {esc(s["site"])}. Colour shows how far each word is understood. <a href="t/{s["id"]}.html">Open the full entry</a>.</p>
-<p class="merline" dir="rtl" lang="xmr">{script_html(st)}</p><div class="toks">{"".join(tok_html(x, f2w, "") for x in st)}</div>
-<p class="tr">{esc(s["reconstruction"])}</p>{LEGEND}</div></section>
 <section class="alt"><div class="wrap"><h2>What counts as a new meaning</h2><p class="sub">A reading is counted toward the {GOAL_N} only when all four hold.</p>
 <ol class="rules"><li><strong>Sealed first.</strong> The prediction is written down and its hash committed before the test is run.</li>
 <li><strong>Held-out texts.</strong> It holds on texts it was not fitted to, against a stated null.</li>

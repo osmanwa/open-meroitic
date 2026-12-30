@@ -99,7 +99,12 @@
     if (dn) dn.addEventListener("click", function () { var o = tk.classList.toggle("dense"); dn.setAttribute("aria-pressed", o); });
     var more = $(".more");
     if (more) {
-      if (ml.scrollHeight <= ml.clientHeight + 4) more.hidden = true;
+      function updateClamp() {
+        more.hidden = ml.classList.contains("clamp") && ml.scrollHeight <= ml.clientHeight + 4;
+      }
+      updateClamp();
+      if (document.fonts) document.fonts.ready.then(updateClamp);
+      if (window.ResizeObserver) new ResizeObserver(updateClamp).observe(ml);
       more.addEventListener("click", function () { var o = ml.classList.toggle("clamp"); more.textContent = o ? "Show full inscription" : "Show less"; more.setAttribute("aria-expanded", !o); });
     }
     var spans = {}; $$("span[data-i]", ml).forEach(function (s) { spans[s.dataset.i] = s; });
