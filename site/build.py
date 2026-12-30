@@ -140,6 +140,8 @@ MARK = '<img class="mark" width="36" height="36" src="{}static/favicon.svg" alt=
 GH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>'
 
 
+XURL, XHANDLE = "https://x.com/openmeroitic", "@openmeroitic"
+XI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>'
 GA_ID = "G-XXV3EW9XKM"  # Google Analytics measurement ID; loaded by static/consent.js only after consent
 
 def page(path, title, body, desc="", cls=""):
@@ -154,20 +156,20 @@ def page(path, title, body, desc="", cls=""):
                     + "".join(f'<a href="{up}{h}"{" aria-current=page" if h == path else ""}>{t}</a>' for h, t in links) + "</div></div>")
     foot = "".join(f'<div><h2>{name or "Specialists"}</h2>' + "".join(f'<a href="{up}{h}">{"What would help" if name is None else t}</a>' for h, t in links) + "</div>" for name, links in GROUPS if name != "Contribute")
     foot += (f'<div><h2>Contribute</h2><a href="{up}contribute.html">How to contribute</a><a href="{up}tracker.html">Task board</a>'
-             f'<a href="{REPO}">Code and data on GitHub</a><a href="mailto:contact@openmeroitic.org">contact@openmeroitic.org</a></div>')
+             f'<a href="{REPO}">Code and data on GitHub</a><a href="{XURL}">{XHANDLE} on X</a><a href="mailto:contact@openmeroitic.org">contact@openmeroitic.org</a></div>')
     full = f"{title} · Open Meroitic" if path != "index.html" else "Open Meroitic: reading the language of ancient Kush in the open"
     desc = desc or "An open project to read Meroitic, the language of ancient Kush: 773 inscriptions with what is and is not understood, and a public test for every new meaning."
     out = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(full)}</title><meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(full)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
-<meta property="og:url" content="{BASE}/{'' if path == 'index.html' else path}"><meta property="og:image" content="{BASE}/static/social.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{BASE}/{'' if path == 'index.html' else path}"><meta property="og:image" content="{BASE}/static/social.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="{XHANDLE}">
 <link rel="canonical" href="{BASE}/{'' if path == 'index.html' else path}"><link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#10252b"><script>try{{var t=localStorage.getItem("theme");if(t&&t!=="system")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <link rel="preload" href="{up}static/font/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{up}static/style.css"></head>
 <body class="{cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="{up}index.html">{MARK.format(up)}<span>Open Meroitic</span></a>
-<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">{nav}<a class="icon" href="{REPO}" aria-label="Code on GitHub">{GH}</a><button class="theme" type="button" aria-label="Change colour theme">Theme: System</button></nav></div></header>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main">{nav}<a class="icon" href="{XURL}" aria-label="Open Meroitic on X" data-l="On X">{XI}</a><a class="icon" href="{REPO}" aria-label="Code on GitHub" data-l="Code on GitHub">{GH}</a><button class="theme" type="button" aria-label="Change colour theme">Theme: System</button></nav></div></header>
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fcols">{foot}</div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>

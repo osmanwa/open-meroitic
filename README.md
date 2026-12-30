@@ -21,6 +21,7 @@ ______________________________________________________________________________
 [![code MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![data CC BY 4.0](https://img.shields.io/badge/data-CC_BY_4.0-blue)](LICENSING.md)
 [![site](https://img.shields.io/badge/site-openmeroitic.org-d9a441)](https://openmeroitic.org/)
+[![X](https://img.shields.io/badge/X-@openmeroitic-000000)](https://x.com/openmeroitic)
 
 # Open Meroitic
 

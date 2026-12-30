@@ -81,7 +81,7 @@ blockquote{margin:1em 0;padding:.3em 1em;border-left:3px solid var(--terra);back
   .dd{display:block;position:static;background:none;border:0;box-shadow:none;padding:0}
   .top nav a,.dd a{padding:12px 8px!important;min-height:44px;font-size:17px}
   .top nav>a:not(.icon){margin-top:8px}
-  .top nav a.icon{width:auto;justify-content:flex-start;gap:10px;height:auto}.icon:after{content:"Code on GitHub"}
+  .top nav a.icon{width:auto;justify-content:flex-start;gap:10px;height:auto}.icon:after{content:attr(data-l)}
   .top nav .theme{margin-top:10px;align-self:flex-start;min-height:44px}
 }
 
