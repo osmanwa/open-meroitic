@@ -5,6 +5,12 @@ on:
   schedule:
     - cron: "0 18 * * 0"   # Sunday 18:00 UTC, for Monday to Sunday
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "check only looks up the channel in Buffer; send schedules the week"
+        type: choice
+        options: [check, send]
+        default: check
 
 permissions:
   contents: write           # commits social/history.json
@@ -24,7 +30,13 @@ jobs:
       - run: pip install pandas==3.1.2 pyarrow==27.0.0 pillow pytest==9.2.0
       - name: Tests
         run: python -m pytest -q tests/test_social.py
+      - name: Check the Buffer key and channel
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'check'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python social/build_queue.py --check
       - name: Schedule the week
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'send'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python social/build_queue.py --send

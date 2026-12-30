@@ -170,3 +170,9 @@ def test_cards_are_the_size_x_shows_whole(D):
     c = Q.candidates(D)
     for make in (c["word"][0][2], c["text"][0][2], c["question"]["word"][0][2]):
         im = make(); assert im.size == (1200, 675) and len(im.getcolors(100000) or range(99)) > 20
+
+
+def test_check_without_a_key_reads_nothing(monkeypatch, capsys):
+    monkeypatch.delenv("BUFFER_API_KEY", raising=False)
+    assert Q.main(["--check"]) == 1
+    assert "nothing checked" in capsys.readouterr().out

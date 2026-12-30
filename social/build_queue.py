@@ -148,11 +148,20 @@ def next_monday(today): return today + dt.timedelta(days=(7 - today.weekday()) %
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--send", action="store_true", help="schedule in Buffer (default is a dry run)")
+    ap.add_argument("--check", action="store_true", help="only look up the X channel in Buffer; reads, never writes")
     ap.add_argument("--weeks", type=int, help="weeks to build (default 4 for a dry run, 1 with --send)")
     ap.add_argument("--start", help="first day, YYYY-MM-DD (default: next Monday)")
     ap.add_argument("--out", default=str(HERE / "out"), help="where a dry run writes the cards")
     a = ap.parse_args(argv)
-    cfg = config(); start = day(a.start) if a.start else next_monday(dt.date.today()); weeks = a.weeks or (1 if a.send else 4)
+    cfg = config()
+    if a.check:
+        key = os.environ.get("BUFFER_API_KEY", "")
+        if not key: print("BUFFER_API_KEY is not set: nothing checked."); return 1
+        from buffer import Buffer, BufferError
+        try: Buffer(key).channel(cfg["handle"])
+        except BufferError as e: print(f"Buffer check failed: {e}"); return 1
+        print(f"Buffer check passed: the key works and the X channel @{cfg['handle']} is connected and usable. Nothing was sent."); return 0
+    start = day(a.start) if a.start else next_monday(dt.date.today()); weeks = a.weeks or (1 if a.send else 4)
     D = B.load(); history = read_history(); items = plan(D, history, start, weeks, cfg["hour_utc"])
     if a.send:
         key = os.environ.get("BUFFER_API_KEY", "")
