@@ -151,6 +151,8 @@ GH = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 1
 ORN = '<span class="orn" aria-hidden="true">\u205a</span>'
 
 
+GA_ID = "G-XXV3EW9XKM"  # Google Analytics measurement ID; loaded by static/consent.js only after consent
+
 def page(path, title, body, desc="", cls=""):
     up = "../" * path.count("/"); here = "texts.html" if path.startswith("t/") else "words.html" if path.startswith("w/") else path
     nav = ""
@@ -180,8 +182,10 @@ def page(path, title, body, desc="", cls=""):
 <main id="main">{body}</main>
 <footer><div class="wrap"><div class="fcols">{foot}</div>
 <p>Meroitic is not deciphered. Entries here are partial and the gaps are left visible. A specialist should check anything before it is cited.</p>
-<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p></div></footer>
-<script src="{up}static/app.js" defer></script></body></html>"""
+<p>Maintained by Waleed Osman. Scripts, lexicon file and drafts written with Claude, an AI model. Code MIT, data and text CC BY 4.0. Fonts: Noto Sans Meroitic, Source Serif 4, Source Sans 3 and IBM Plex Mono, all under the Open Font Licence. Structure modelled on <a href="https://github.com/HarshInvader/open-indus">Open Indus</a>.</p>
+<p>If you agree, visits are counted with Google Analytics, which sets cookies and sends the page, referring site, rough location and device type to Google. Nothing is sent if you decline. <button class="ck" type="button">Cookie settings</button></p></div></footer>
+<script src="{up}static/app.js" defer></script>
+<script src="{up}static/consent.js" data-ga="{GA_ID}"></script></body></html>"""
     f = DIST / path; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(out, encoding="utf-8")
 
 
