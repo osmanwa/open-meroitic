@@ -176,3 +176,37 @@ def test_check_without_a_key_reads_nothing(monkeypatch, capsys):
     monkeypatch.delenv("BUFFER_API_KEY", raising=False)
     assert Q.main(["--check"]) == 1
     assert "nothing checked" in capsys.readouterr().out
+
+
+def test_drafts_go_once_as_drafts_and_a_refusal_is_not_repeated():
+    calls = []
+    class Fake:
+        def channel(self, handle): return "org", "chan"
+        def draft(self, channel, texts):
+            if texts[0] == "no": raise BUF.BufferError("refused")
+            calls.append(texts); return f"id{len(calls)}"
+    items = [{"id": "a", "texts": ["one", "two"]}, {"id": "long", "texts": ["x" * 281]}, {"id": "b", "texts": ["three"]}]
+    sent = {}
+    assert Q.drafts(Fake(), "h", items, sent, save=lambda s: None) == 0
+    assert calls == [["one", "two"], ["three"]] and set(sent) == {"a", "b"}
+    assert Q.drafts(Fake(), "h", items, sent, save=lambda s: None) == 0 and len(calls) == 2
+    assert Q.drafts(Fake(), "h", [{"id": "c", "texts": ["no"]}, {"id": "d", "texts": ["later"]}], sent, save=lambda s: None) == 1
+    assert "c" not in sent and "d" not in sent
+
+
+def test_campaign_drafts_fit_and_link_to_built_pages():
+    items = json.loads((Q.HERE / "drafts/campaign.json").read_text(encoding="utf-8"))
+    assert len({i["id"] for i in items}) == len(items)
+    for i in items:
+        for t in i["texts"]:
+            assert T.weight(t) <= T.LIMIT and "\u2014" not in t and "@" not in t, i["id"]
+
+
+def test_thread_draft_payload():
+    seen = {}
+    def transport(method, url, headers, body):
+        seen.update(json.loads(body)); return 200, json.dumps({"data": {"createPost": {"post": {"id": "p1", "status": "draft"}}}}).encode()
+    assert BUF.Buffer("k", transport).draft("chan", ["a", "b"]) == "p1"
+    inp = seen["variables"]["input"]
+    assert inp["saveToDraft"] is True and "dueAt" not in inp and inp["text"] == "a"
+    assert inp["metadata"]["twitter"]["thread"] == [{"text": "a"}, {"text": "b"}]

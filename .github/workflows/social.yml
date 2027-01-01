@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check only looks up the channel in Buffer; send schedules the week"
+        description: "check only looks up the channel in Buffer; send schedules the week; drafts puts the written drafts in Buffer as drafts"
         type: choice
-        options: [check, send]
+        options: [check, send, drafts]
         default: check
 
 permissions:
@@ -35,6 +35,11 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python social/build_queue.py --check
+      - name: Put the written drafts in Buffer
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'drafts'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python social/build_queue.py --drafts
       - name: Schedule the week
         if: github.event_name != 'workflow_dispatch' || inputs.mode == 'send'
         env:
@@ -43,10 +48,10 @@ jobs:
       - name: Record what was scheduled
         if: always()
         run: |
-          if ! git diff --quiet social/history.json; then
+          if ! git diff --quiet social/history.json social/drafts/sent.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add social/history.json
-            git commit -m "Record the week's scheduled posts"
+            git add social/history.json social/drafts/sent.json
+            git commit -m "Record what went to Buffer"
             git push
           fi

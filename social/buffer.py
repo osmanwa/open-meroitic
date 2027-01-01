@@ -63,3 +63,11 @@ class Buffer:
         res = self.gql(CREATE, {"input": inp})["createPost"]
         if not res.get("post"): raise BufferError(res.get("message") or "Buffer refused the post")
         return res["post"]["id"]
+
+    def draft(self, channel, texts):
+        """A draft in Buffer for a person to review: one post, or a thread when there are several texts. Never scheduled."""
+        inp = {"channelId": channel, "text": texts[0], "schedulingType": "automatic", "mode": "addToQueue", "saveToDraft": True}
+        if len(texts) > 1: inp["metadata"] = {"twitter": {"thread": [{"text": t} for t in texts]}}
+        res = self.gql(CREATE, {"input": inp})["createPost"]
+        if not res.get("post"): raise BufferError(res.get("message") or "Buffer refused the draft")
+        return res["post"]["id"]

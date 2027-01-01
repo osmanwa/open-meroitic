@@ -145,10 +145,33 @@ def send(items, client, handle, history, now=None, save=None):
 def next_monday(today): return today + dt.timedelta(days=(7 - today.weekday()) % 7 or 7)
 
 
+DRAFTS, SENT = HERE / "drafts/campaign.json", HERE / "drafts/sent.json"
+
+
+def drafts(client, handle, items=None, sent=None, save=None):
+    """Written drafts go to Buffer as drafts, never scheduled. Each id goes once; a refusal stops the run and is not retried."""
+    from buffer import BufferError
+    items = json.loads(DRAFTS.read_text(encoding="utf-8")) if items is None else items
+    sent = json.loads(SENT.read_text(encoding="utf-8")) if sent is None else sent
+    save = save or (lambda s: SENT.write_text(json.dumps(s, indent=1) + "\n", encoding="utf-8"))
+    for it in items:
+        bad = [t for t in it["texts"] if T.weight(t) > T.LIMIT or "\u2014" in t]
+        if bad: print(f"{it['id']}: a text is too long or has an em dash, left out"); continue
+    todo = [it for it in items if it["id"] not in sent and all(T.weight(t) <= T.LIMIT and "\u2014" not in t for t in it["texts"])]
+    if not todo: print("No new drafts."); return 0
+    _, channel = client.channel(handle)
+    for it in todo:
+        try: sent[it["id"]] = client.draft(channel, it["texts"])
+        except BufferError as e: print(f"{it['id']}: Buffer refused, stopping: {e}"); save(sent); return 1
+        save(sent); print(f"{it['id']}: draft in Buffer ({len(it['texts'])} post(s))")
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--send", action="store_true", help="schedule in Buffer (default is a dry run)")
     ap.add_argument("--check", action="store_true", help="only look up the X channel in Buffer; reads, never writes")
+    ap.add_argument("--drafts", action="store_true", help="put the written drafts of social/drafts/campaign.json in Buffer as drafts, each once")
     ap.add_argument("--weeks", type=int, help="weeks to build (default 4 for a dry run, 1 with --send)")
     ap.add_argument("--start", help="first day, YYYY-MM-DD (default: next Monday)")
     ap.add_argument("--out", default=str(HERE / "out"), help="where a dry run writes the cards")
@@ -161,6 +184,11 @@ def main(argv=None):
         try: Buffer(key).channel(cfg["handle"])
         except BufferError as e: print(f"Buffer check failed: {e}"); return 1
         print(f"Buffer check passed: the key works and the X channel @{cfg['handle']} is connected and usable. Nothing was sent."); return 0
+    if a.drafts:
+        key = os.environ.get("BUFFER_API_KEY", "")
+        if not key: print("BUFFER_API_KEY is not set: nothing sent."); return 1
+        from buffer import Buffer
+        return drafts(Buffer(key), cfg["handle"])
     start = day(a.start) if a.start else next_monday(dt.date.today()); weeks = a.weeks or (1 if a.send else 4)
     D = B.load(); history = read_history(); items = plan(D, history, start, weeks, cfg["hour_utc"])
     if a.send:
