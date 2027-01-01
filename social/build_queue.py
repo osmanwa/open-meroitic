@@ -167,11 +167,33 @@ def drafts(client, handle, items=None, sent=None, save=None):
     return 0
 
 
+def publish(client, handle, ident, items=None, sent=None, save=None):
+    """One approved item goes out now. It is marked before the call, so an unclear answer is never followed by a second try."""
+    from buffer import BufferError
+    items = json.loads(DRAFTS.read_text(encoding="utf-8")) if items is None else items
+    sent = json.loads(SENT.read_text(encoding="utf-8")) if sent is None else sent
+    save = save or (lambda s: SENT.write_text(json.dumps(s, indent=1) + "\n", encoding="utf-8"))
+    it = next((i for i in items if i["id"] == ident), None); mark = ident + ":published"
+    if not it: print(f"no item {ident}"); return 1
+    if mark in sent: print(f"{ident} was already sent for publishing: nothing done."); return 0
+    _, channel = client.channel(handle)
+    sent[mark] = "unconfirmed"; save(sent)
+    try: sent[mark] = client.draft(channel, it["texts"], now=True)
+    except BufferError as e: print(f"{ident}: not confirmed, will not retry: {e}"); return 1
+    save(sent); print(f"{ident}: published through Buffer ({len(it['texts'])} post(s))")
+    old = sent.get(ident)
+    if old:
+        try: client.delete(old); sent[ident] = "draft removed after publishing"; save(sent); print("its draft was removed")
+        except BufferError as e: print(f"its draft is still in Buffer, remove it by hand: {e}")
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--send", action="store_true", help="schedule in Buffer (default is a dry run)")
     ap.add_argument("--check", action="store_true", help="only look up the X channel in Buffer; reads, never writes")
     ap.add_argument("--drafts", action="store_true", help="put the written drafts of social/drafts/campaign.json in Buffer as drafts, each once")
+    ap.add_argument("--publish", metavar="ID", help="publish one approved item of social/drafts/campaign.json now, once, and remove its draft")
     ap.add_argument("--weeks", type=int, help="weeks to build (default 4 for a dry run, 1 with --send)")
     ap.add_argument("--start", help="first day, YYYY-MM-DD (default: next Monday)")
     ap.add_argument("--out", default=str(HERE / "out"), help="where a dry run writes the cards")
@@ -189,6 +211,11 @@ def main(argv=None):
         if not key: print("BUFFER_API_KEY is not set: nothing sent."); return 1
         from buffer import Buffer
         return drafts(Buffer(key), cfg["handle"])
+    if a.publish:
+        key = os.environ.get("BUFFER_API_KEY", "")
+        if not key: print("BUFFER_API_KEY is not set: nothing sent."); return 1
+        from buffer import Buffer
+        return publish(Buffer(key), cfg["handle"], a.publish)
     start = day(a.start) if a.start else next_monday(dt.date.today()); weeks = a.weeks or (1 if a.send else 4)
     D = B.load(); history = read_history(); items = plan(D, history, start, weeks, cfg["hour_utc"])
     if a.send:

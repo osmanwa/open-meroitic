@@ -210,3 +210,23 @@ def test_thread_draft_payload():
     inp = seen["variables"]["input"]
     assert inp["saveToDraft"] is True and "dueAt" not in inp and inp["text"] == "a"
     assert inp["metadata"]["twitter"]["thread"] == [{"text": "a"}, {"text": "b"}]
+
+
+def test_publish_goes_once_and_an_unclear_answer_is_never_retried():
+    log = []
+    class Fake:
+        fail = False
+        def channel(self, handle): return "org", "chan"
+        def draft(self, channel, texts, now=False):
+            log.append(("post", now))
+            if self.fail: raise BUF.BufferError("timeout")
+            return "live1"
+        def delete(self, post): log.append(("delete", post))
+    items = [{"id": "a", "texts": ["one", "two"]}, {"id": "b", "texts": ["x"]}]
+    sent = {"a": "draft9"}
+    assert Q.publish(Fake(), "h", "a", items, sent, save=lambda s: None) == 0
+    assert log == [("post", True), ("delete", "draft9")] and sent["a:published"] == "live1"
+    assert Q.publish(Fake(), "h", "a", items, sent, save=lambda s: None) == 0 and len(log) == 2
+    f = Fake(); f.fail = True
+    assert Q.publish(f, "h", "b", items, sent, save=lambda s: None) == 1 and sent["b:published"] == "unconfirmed"
+    assert Q.publish(f, "h", "b", items, sent, save=lambda s: None) == 0 and len(log) == 3

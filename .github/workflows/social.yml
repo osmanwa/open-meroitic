@@ -9,8 +9,11 @@ on:
       mode:
         description: "check only looks up the channel in Buffer; send schedules the week; drafts puts the written drafts in Buffer as drafts"
         type: choice
-        options: [check, send, drafts]
+        options: [check, send, drafts, publish]
         default: check
+      item:
+        description: "for publish: the id of one approved item in social/drafts/campaign.json"
+        type: string
 
 permissions:
   contents: write           # commits social/history.json
@@ -40,6 +43,12 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python social/build_queue.py --drafts
+      - name: Publish one approved item now
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'publish'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ITEM: ${{ inputs.item }}
+        run: python social/build_queue.py --publish "$ITEM"
       - name: Schedule the week
         if: github.event_name != 'workflow_dispatch' || inputs.mode == 'send'
         env:
