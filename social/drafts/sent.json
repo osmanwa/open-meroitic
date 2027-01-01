@@ -1,5 +1,5 @@
 {
- "launch-thread": "6b37d8625871fb99d5824566",
+ "launch-thread": "draft removed after publishing",
  "2027-01-w1-S1": "6b37d86285d68a419c4bc897",
  "2027-01-w2-S2": "6b37d863bb0f54f22d86ffbf",
  "2027-01-w3-S3": "6b37d8635871fb99d5824569",
@@ -11,5 +11,6 @@
  "2027-01-w1-P1": "6b37d8647dc5efb27352705f",
  "2027-01-w2-P2": "6b37d8645491fab3503d0c6b",
  "2027-01-w3-P3": "6b37d8645871fb99d58245f2",
- "2027-01-w4-P4": "6b37d8647dc5efb273527060"
+ "2027-01-w4-P4": "6b37d8647dc5efb273527060",
+ "launch-thread:published": "6b37dbc05491fab3503e86a9"
 }
